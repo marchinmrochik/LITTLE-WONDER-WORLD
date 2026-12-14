@@ -1,14 +1,48 @@
 # Little Wonder World
 
-**Offline learning through play for ages 3–5** · **v0.33.0** · **English and Ukrainian**
+**A calm, offline learning game for children aged 3–5** · **v0.33.0** · **English and Ukrainian** · **Android tablets and desktop**
 
-Choose an animal companion and explore a meadow full of short games, drawing activities and music. Spoken instructions and vocabulary are available offline.
+Little Wonder World is a small world of short games where a young child learns words, letters, numbers and shapes, thinks, draws and makes music, together with an animal friend they choose themselves. It is made for the age when a child cannot read yet: every instruction is spoken, every button is a picture, and a helping hand shows what to do.
 
-Every day starts with a short path of four games picked for the child, with a surprise at the end; every game is still in the catalog. Each skill has its own level from Easy to Expert that grows with the child.
+![Home: the child's friend, today's path and all games](docs/screenshots/home.png)
 
-![Home screen with the fox companion and animal picker](docs/screenshots/home.png)
+## The idea
 
-## Game catalog
+- **Learning through play, a little every day.** Each day brings a short path of six games: learn something new, think, practise what was hard, create. A surprise waits at the end. Every game is still one tap away in the catalog.
+- **It grows with the child.** Words, letters, numbers, logic, memory and creativity each have their own level, from Easy to Expert. Two good days raise a level, two hard ones lower it; parents can also fix the level.
+- **A friend, not a score.** The child's own animal walks the path with them, cheers after a right answer, and lives on its own meadow where it can be fed, bathed, dressed up and put to sleep.
+- **Gentle by design.** No ads, no accounts, no purchases, no internet and no Android permissions. Mistakes get a kind "let's try again", progress is a little garden that blooms, and an optional time limit ends play with the friend falling asleep to a lullaby.
+- **Two languages.** The whole game, including all speech, is available in English and Ukrainian; English mode can show Ukrainian translations for parents.
+
+## Is it for you?
+
+It fits if you want a quiet game for a 3–5-year-old that teaches early literacy, numeracy and thinking skills, works without internet, keeps everything on the device and lets a child play on their own. It is not a game for older children, has no online features and is not in app stores yet: it installs from an APK file.
+
+## A look inside
+
+| Today's path | All games, grouped into clearings |
+| --- | --- |
+| ![Today's path with six stones, two already done, and a gift at the end](docs/screenshots/daily-path.png) | ![Games catalog with clearings for words, letters, numbers, thinking and creating](docs/screenshots/catalog.png) |
+
+| The friends' meadow | Bath time |
+| --- | --- |
+| ![The fox in a crown and scarf with a tray of treats](docs/screenshots/pet-corner.png) | ![Rubbing foam onto the friend with a sponge](docs/screenshots/pet-bath.png) |
+
+| A game round with the blooming garden | Foxie's picture books |
+| --- | --- |
+| ![What comes next? pattern game with the round garden starting to bloom](docs/screenshots/game-patterns.png) | ![A page from Foxie's snowy day, read aloud](docs/screenshots/books.png) |
+
+| Music | For grown-ups |
+| --- | --- |
+| ![Magic xylophone with the next key highlighted](docs/screenshots/xylophone.png) | ![Grown-ups area with skill levels and what goes well](docs/screenshots/parents.png) |
+
+| Living drawings: follow the guide | …then play with the scene |
+| --- | --- |
+| ![Dotted guide for tracing a tree](docs/screenshots/spring-tracing.png) | ![Finished spring garden with animals, flowers and a rainbow](docs/screenshots/spring-garden.png) |
+
+## What is inside
+
+About thirty activities in three groups. All of them are spoken aloud, and most have four levels.
 
 ### Words and discovery
 
@@ -54,18 +88,14 @@ Every day starts with a short path of four games picked for the child, with a su
 | **Make a friend** | Choose an animal, a colour and something to wear for a new friend who says hello. |
 | **Friends’ meadow** | Look after your own friend: stroke and tickle it, feed it treats, give it a bath, throw it a ball, dress it up and put it to sleep. It remembers its clothes and how it feels. |
 
-## Stickers and rest time
+## For parents
 
-Finishing a game for the first time adds its sticker to the album, and the games map shows how many stickers each clearing holds. In the grown-ups area, families can see today's play time and the last week, each skill's level, what goes well and what is worth practising, an idea for the week without a screen, and set an optional 15, 20 or 30 minute limit after which the companion falls asleep to a lullaby until a grown-up continues. Up to three children can play on one tablet, each with their own friend and progress.
+The grown-ups area opens with a long press, so a child cannot wander in by accident. It shows today's play time and the last week, each skill's level, what goes well and what is worth practising, and an idea for the week to play without a screen. Parents choose the language, starting level and sound, set an optional 15, 20 or 30 minute limit, and can let up to three children share one tablet, each with their own friend, progress and drawings. Drawings can be exported as pictures.
 
-## A closer look at Living drawings
+Settings, progress and artwork stay on the device.
 
-| Follow the guide | Play in the spring garden | Explore the house at night |
-| --- | --- | --- |
-| ![Dotted guide for tracing a tree](docs/screenshots/spring-tracing.png) | ![Finished spring garden with animals, flowers and a rainbow](docs/screenshots/spring-garden.png) | ![Interactive house and yard at night](docs/screenshots/living-drawings.png) |
+## Install and build
 
-![Magic xylophone in melody practice with a highlighted key](docs/screenshots/xylophone.png)
+Ask the maintainer for the current APK and allow installing apps from unknown sources on the tablet. Updates install over the previous version and keep the child's progress. To run or build the project yourself, see [Development](docs/DEVELOPMENT.md).
 
-Settings, progress and artwork stay on the device. Grown-ups can choose the language, adjust difficulty and sound, or enable Ukrainian vocabulary translations in English mode.
-
-[Run or build the project](docs/DEVELOPMENT.md) · [Architecture](docs/ARCHITECTURE.md) · [Version history](CHANGELOG.md) · [Asset credits](assets/PROVENANCE.md)
+[Architecture](docs/ARCHITECTURE.md) · [Version history](CHANGELOG.md) · [Asset credits](assets/PROVENANCE.md)

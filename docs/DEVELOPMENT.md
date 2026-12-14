@@ -36,6 +36,8 @@ godot --headless --path . --scene tests/release_tests.tscn
 
 Automated audio checks cover coverage, routing, file integrity and signal bounds. Listen to any changed recording before accepting it. For UI changes, verify desktop layouts and touch behavior on Android where applicable.
 
+README screenshots in `docs/screenshots` are rendered in English at 1280x800 by `tests/readme_screens.tscn` (run it with `--resolution 1280x800`, not headless).
+
 ## Build for Android locally
 
 Install matching Godot export templates, JDK 17 and the Android SDK. The PowerShell helper expects the portable layout described by [the toolchain lock](../tools/toolchain-lock.json), including Android API 36 and Build Tools 36.0.0. Configure SDK and Java paths in Godot's Android export settings.
