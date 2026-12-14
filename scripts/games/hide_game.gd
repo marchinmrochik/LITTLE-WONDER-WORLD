@@ -51,16 +51,8 @@ func _ready() -> void:
 	target_picture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	target_picture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	status.add_child(target_picture)
-	stars = UiKit.row(12)
+	stars = PictureCard.star_row(HideRound.FINDS)
 	status.add_child(stars)
-	for index: int in range(HideRound.FINDS):
-		var star := TextureRect.new()
-		star.name = "Star_%d" % index
-		star.texture = preload("res://assets/ui/star.svg")
-		star.custom_minimum_size = Vector2(40, 40)
-		star.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		star.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		stars.add_child(star)
 	stage.name = "HideStage"
 	stage.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	stage.custom_minimum_size = Vector2(520, 300)
@@ -77,8 +69,7 @@ func start_variant(id: String, seed_value: int = -1) -> void:
 	variant_id = id
 	title.text = LocalizationManager.text(value.title).trim_suffix(".")
 	finish_actions.hide()
-	for star: Control in stars.get_children():
-		star.modulate = Color(0.62, 0.66, 0.64, 0.7)
+	PictureCard.fill_stars(stars, 0)
 	begin_find()
 
 func replay() -> void:
@@ -206,8 +197,7 @@ func pick(cover: int) -> void:
 		AudioManager.play_sfx("correct")
 		AudioManager.say("HIDE_FOUND")
 		hint.text = LocalizationManager.text("HIDE_FOUND")
-		var star := stars.get_child(model.found - 1) as Control
-		star.modulate = Color.WHITE
+		PictureCard.fill_stars(stars, model.found)
 		finish_find(generation)
 	else:
 		AudioManager.play_sfx("try")

@@ -58,13 +58,13 @@ func run() -> void:
 
 func check_plan() -> void:
 	var stops: Array = DailyPlan.make_stops("2026-12-20")
-	expect(stops.size() == 4 and stops.map(func(s: Dictionary) -> String: return s.kind) == ["learn", "think", "again", "create"], "A day has four stops: learn, think, again, create")
+	expect(stops.size() == 6 and stops.map(func(s: Dictionary) -> String: return s.kind) == ["learn", "think", "again", "create", "learn", "think"], "A day has six stops: learn, think, again, create, learn, think")
 	expect(stops == DailyPlan.make_stops("2026-12-20"), "The same day always gets the same path")
 	var routes := {}
 	for stop: Dictionary in stops:
 		routes[stop.route] = true
 		expect(GameManager.games.has(stop.route) and DailyPlan.ART.has(stop.route), "A stop is a real game with a picture: " + str(stop.route))
-	expect(routes.size() == 4, "No game twice on one path")
+	expect(routes.size() == 6, "No game twice on one path")
 	var different := false
 	for day: int in range(21, 28):
 		if DailyPlan.make_stops("2026-12-%d" % day) != stops:
@@ -73,7 +73,7 @@ func check_plan() -> void:
 	for route: String in DailyPlan.LEARN + DailyPlan.THINK + DailyPlan.CREATE:
 		expect(GameManager.games.has(route), "Path games exist: " + route)
 	SettingsManager.set_value("session_minutes", 15)
-	expect(DailyPlan.make_stops("2026-12-20").size() == 3, "A 15-minute limit makes a shorter path")
+	expect(DailyPlan.make_stops("2026-12-20").size() == 4, "A 15-minute limit makes a shorter path of four")
 	SettingsManager.set_value("session_minutes", 0)
 	ProgressManager.document.games["memory"] = {"attempts": 10, "correct": 4, "topics": {}}
 	ProgressManager.document.games["counting"] = {"attempts": 10, "correct": 9, "topics": {}}
@@ -82,8 +82,16 @@ func check_plan() -> void:
 	ProgressManager.document.games.erase("memory")
 	ProgressManager.document.games.erase("counting")
 	var plan := DailyPlan.current()
-	expect(plan.day == DailyPlan.today() and plan.stops.size() == 4 and not plan.surprise, "Today's plan is made once and kept")
+	expect(plan.day == DailyPlan.today() and plan.stops.size() == 6 and not plan.surprise, "Today's plan is made once and kept")
 	expect(DailyPlan.current().stops == plan.stops, "Opening the path again keeps the plan")
+	var short: Dictionary = ProgressManager.document.daily.duplicate(true)
+	short.stops = short.stops.slice(0, 4)
+	ProgressManager.document.daily = short
+	var grown := DailyPlan.current()
+	var grown_routes := {}
+	for stop: Dictionary in grown.stops:
+		grown_routes[stop.route] = true
+	expect(grown.stops.size() == 6 and grown_routes.size() == 6, "Today's older four-stop path grows to six without repeats")
 	expect(DailyPlan.open_surprise().is_empty(), "No surprise before the path is walked")
 	var broken := ProgressManager.document.duplicate(true)
 	broken.daily = {"day": "x", "stops": [{"kind": "dance", "route": "a", "done": false}], "surprise": false}
@@ -161,7 +169,7 @@ func check_path() -> void:
 	ProgressManager.reload()
 	expect(ProgressManager.document.get("rewards", []) == ["flowers"], "The meadow keeps its surprises after a restart")
 	GameManager.navigate("home"); await frames(3)
-	expect(str(app.current_view.find_child("DailyButton", true, false).text).contains("4"), "Home shows how much of the path is done")
+	expect(str(app.current_view.find_child("DailyButton", true, false).text).contains("6"), "Home shows how much of the path is done")
 
 func check_break_and_map() -> void:
 	GameManager.navigate("activities"); await frames(4)

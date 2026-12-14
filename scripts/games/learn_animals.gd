@@ -166,15 +166,8 @@ func _show_question() -> void:
 	repeat_prompt()
 
 func _star_row(filled: int) -> HBoxContainer:
-	var stars := UiKit.row(14)
-	stars.alignment = BoxContainer.ALIGNMENT_CENTER
-	for index: int in range(AnimalRound.ROUND_COUNT):
-		var star := TextureRect.new()
-		star.texture = preload("res://assets/ui/star.svg")
-		star.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		star.custom_minimum_size = Vector2(34, 34)
-		star.modulate.a = 1.0 if index < filled else 0.24
-		stars.add_child(star)
+	var stars := PictureCard.star_row(AnimalRound.ROUND_COUNT)
+	PictureCard.fill_stars(stars, filled)
 	return stars
 
 func repeat_prompt() -> void:

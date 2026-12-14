@@ -110,14 +110,9 @@ func _show_question() -> void:
 	var footer := UiKit.row(16)
 	footer.alignment = BoxContainer.ALIGNMENT_CENTER
 	body.add_child(footer)
-	for index: int in range(FeedingRound.ROUND_COUNT):
-		var star := TextureRect.new()
-		star.texture = preload("res://assets/ui/star.svg")
-		star.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		star.custom_minimum_size = Vector2(30, 30)
-		star.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-		star.modulate.a = 1.0 if index < model.solved else 0.24
-		footer.add_child(star)
+	var garden := PictureCard.star_row(FeedingRound.ROUND_COUNT)
+	PictureCard.fill_stars(garden, model.solved)
+	footer.add_child(garden)
 	word_button = UiKit.button("", repeat_word, UiKit.MINT, "speaker")
 	word_button.name = "RepeatWord"
 	word_button.text = LocalizationManager.object_name(_entry(selected_id))

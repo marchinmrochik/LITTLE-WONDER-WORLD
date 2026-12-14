@@ -8,9 +8,9 @@ func _ready() -> void:
 	var layout := UiKit.column(12)
 	add_child(layout)
 	layout.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	var title := UiKit.label("BOOK_CHOOSE_PICTURE", 36, UiKit.GREEN)
-	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	layout.add_child(title)
+	var top := UiKit.row(12)
+	layout.add_child(top)
+	top.add_child(UiKit.title("BOOK_CHOOSE_PICTURE"))
 	notice = UiKit.label("", 19, UiKit.GREEN)
 	notice.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	notice.hide()

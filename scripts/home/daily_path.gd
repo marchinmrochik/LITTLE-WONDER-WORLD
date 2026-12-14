@@ -4,7 +4,7 @@ extends Control
 # stays on the friends' meadow. Only the next stop can be swapped (once) for another game of the
 # same kind, so there is one small extra button on the screen, not one under every stone.
 
-const STOP_SIDE := 170.0
+const STOP_SIDE := 132.0
 
 var stage := Control.new()
 var stops_box: Array[Control] = []
@@ -86,8 +86,8 @@ func build() -> void:
 	fox.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	fox.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	fox.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	fox.custom_minimum_size = Vector2(96, 96)
-	fox.size = Vector2(96, 96)
+	fox.custom_minimum_size = Vector2(88, 88)
+	fox.size = Vector2(88, 88)
 	stage.add_child(fox)
 	surprise = PictureCard.make("res://assets/illustrations/stories/gift.svg", STOP_SIDE, "Surprise", Color("fff1c9"))
 	surprise.pressed.connect(open_surprise)
@@ -104,17 +104,18 @@ func layout() -> void:
 	var count := stops_box.size()
 	if count == 0 or stage.size.x <= 0:
 		return
-	var span := stage.size.x - 2 * 110.0
+	var margin := 90.0
+	var span := stage.size.x - 2 * margin
 	for index: int in range(count):
-		var x := 110.0 + span * index / float(count)
-		var y := stage.size.y * (0.38 if index % 2 == 0 else 0.62)
+		var x := margin + span * index / float(count)
+		var y := stage.size.y * (0.3 if index % 2 == 0 else 0.62)
 		stops_box[index].position = Vector2(x - STOP_SIDE * 0.5, y - STOP_SIDE * 0.5)
 	if is_instance_valid(surprise):
-		surprise.position = Vector2(110.0 + span - STOP_SIDE * 0.5, stage.size.y * (0.38 if count % 2 == 0 else 0.62) - STOP_SIDE * 0.5)
+		surprise.position = Vector2(margin + span - STOP_SIDE * 0.5, stage.size.y * (0.3 if count % 2 == 0 else 0.62) - STOP_SIDE * 0.5)
 	var next := next_stop()
 	if is_instance_valid(fox):
 		# The friend waits on the path just below the next stone (or the surprise).
-		var anchor: Vector2 = (stops_box[next].position if next >= 0 else surprise.position) + Vector2(STOP_SIDE * 0.5 - 48, STOP_SIDE + 2)
+		var anchor: Vector2 = (stops_box[next].position if next >= 0 else surprise.position) + Vector2(STOP_SIDE * 0.5 - 44, STOP_SIDE + 2)
 		fox.position = anchor
 	_pulse(next)
 	if is_instance_valid(reward_view):

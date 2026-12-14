@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Today's path has six stops (learn, think, practise again, create, learn, think); four with a 15-minute limit. A path already started today grows to six.
+- Round progress is a little garden: each right answer makes a seed bloom, and the last one opens a gift.
+- The world map, living drawings and colouring galleries share the one-line game header.
+
 - Games get one header line instead of two: Back, the friend and the grown-ups button sit in the game's own title row, so the play area is taller.
 - Less reading for the child: a shorter greeting and a larger friend on home, no sticker counters on the games map (grown-ups still see them), and the helping hand appears after four seconds on a new screen.
 - Today's path shows one swap button, on the next stone only; the next stone glows and gently pulses, and the friend waits on the path below it.

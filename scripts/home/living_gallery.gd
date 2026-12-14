@@ -8,7 +8,7 @@ const COLORS := [Color("ffdcac"), Color("c2eab8"), Color("ffd0ab"), Color("bce3f
 var scroll := TouchScroll.new()
 func _ready() -> void:
  var column := UiKit.column(18);add_child(column);column.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
- var title := UiKit.label("LIVE_GALLERY",38,UiKit.GREEN);title.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;column.add_child(title)
+ var top := UiKit.row(12);column.add_child(top);top.add_child(UiKit.title("LIVE_GALLERY"))
  scroll.size_flags_vertical=Control.SIZE_EXPAND_FILL;scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED;column.add_child(scroll)
  var grid := GridContainer.new();grid.columns=4;grid.size_flags_horizontal=Control.SIZE_EXPAND_FILL;grid.add_theme_constant_override("h_separation",16);scroll.add_child(grid)
  for i: int in range(STORIES.size()):

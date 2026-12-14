@@ -7,6 +7,8 @@ extends RefCounted
 # Nothing is lost for a missed day: tomorrow simply brings a new path.
 
 const KINDS := ["learn", "think", "again", "create"]
+# The order of a full day's six stops; a 15-minute limit keeps the first four.
+const DAY := ["learn", "think", "again", "create", "learn", "think"]
 const LEARN := ["animals", "colors", "feeding", "first_sound", "syllable_claps", "syllables", "trace_shapes", "fox_books"]
 const THINK := ["counting", "shapes", "patterns", "sequences", "memory", "puzzles", "hide_game", "place_game",
 	"clothes_pairs", "fox_van", "color_trails", "feelings"]
@@ -41,7 +43,7 @@ static func reward_art(id: String) -> String:
 	return "res://assets/illustrations/stories/" + id + ".svg"
 
 static func stop_count() -> int:
-	return 3 if int(SettingsManager.values.get("session_minutes", 0)) == 15 else 4
+	return 4 if int(SettingsManager.values.get("session_minutes", 0)) == 15 else DAY.size()
 
 # The plan for today, made once and kept in the progress document.
 static func current() -> Dictionary:
@@ -51,6 +53,21 @@ static func current() -> Dictionary:
 		daily = {"day": day, "stops": make_stops(day), "surprise": false}
 		ProgressManager.document["daily"] = daily
 		ProgressManager.save()
+	elif not daily.surprise and daily.stops.size() < stop_count():
+		# A path made before the day grew to six stops gets its missing stops.
+		var fuller := make_stops(day)
+		var used: Array[String] = []
+		for stop: Dictionary in daily.stops:
+			used.append(str(stop.route))
+		for index: int in range(daily.stops.size(), fuller.size()):
+			var stop: Dictionary = fuller[index]
+			if used.has(str(stop.route)):
+				var rng := RandomNumberGenerator.new()
+				rng.seed = hash(day) + index
+				stop.route = pick(stop.kind, rng, used)
+			used.append(str(stop.route))
+			daily.stops.append(stop)
+		ProgressManager.save()
 	return daily
 
 static func make_stops(day: String) -> Array:
@@ -58,10 +75,7 @@ static func make_stops(day: String) -> Array:
 	rng.seed = hash(day)
 	var used: Array[String] = []
 	var stops: Array = []
-	var kinds: Array = KINDS.duplicate()
-	if stop_count() == 3:
-		kinds.erase("again")
-	for kind: String in kinds:
+	for kind: String in DAY.slice(0, stop_count()):
 		var route := pick(kind, rng, used)
 		used.append(route)
 		stops.append({"kind": kind, "route": route, "done": false})

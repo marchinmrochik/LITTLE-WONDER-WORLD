@@ -112,15 +112,9 @@ func _show_question() -> void:
 	var footer := UiKit.row(14)
 	footer.alignment = BoxContainer.ALIGNMENT_CENTER
 	body.add_child(footer)
-	for index: int in range(CountingRound.ROUND_COUNT):
-		var star := TextureRect.new()
-		star.texture = preload("res://assets/ui/star.svg")
-		star.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		star.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		star.custom_minimum_size = Vector2(30, 30)
-		star.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-		star.modulate.a = 1.0 if index < model.solved else 0.24
-		footer.add_child(star)
+	var garden := PictureCard.star_row(CountingRound.ROUND_COUNT)
+	PictureCard.fill_stars(garden, model.solved)
+	footer.add_child(garden)
 	if model.mode == "basket":
 		var check := UiKit.button("COUNT_CHECK", check_basket, UiKit.MINT, "star")
 		check.name = "CheckBasket"

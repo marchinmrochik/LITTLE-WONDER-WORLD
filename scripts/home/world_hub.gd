@@ -3,8 +3,8 @@ const TOPIC_COLORS := {"animals": Color("c8ebca"), "body": Color("ffe0bc"), "pla
 var body := UiKit.column(18)
 func _ready() -> void:
 	add_child(body);body.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	var title := UiKit.label("WORLD_TITLE",38,UiKit.GREEN)
-	title.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;body.add_child(title)
+	# The title sits in one row with the app's Back button (see app_root._float_header).
+	var top := UiKit.row(12);body.add_child(top);top.add_child(UiKit.title("WORLD_TITLE"))
 	var center := CenterContainer.new();center.size_flags_vertical=Control.SIZE_EXPAND_FILL;body.add_child(center)
 	var row := UiKit.row(24);center.add_child(row)
 	for topic: Dictionary in WorldCatalog.topics():

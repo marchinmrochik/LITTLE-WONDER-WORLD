@@ -47,21 +47,42 @@ static func pop(node: Control) -> void:
 	motion.tween_property(node, "scale", Vector2.ONE, 0.2)
 
 # A row of stars that fill as rounds are won.
+# Round progress as a little garden: every right answer makes a seed bloom into a flower, and the
+# last one opens a gift. It reads as a story ("my garden grows") instead of a row of grey stars.
+const SEED := "res://assets/objects/world/seed.svg"
+const BLOOMS := ["res://assets/objects/world/flower.svg", "res://assets/objects/coloring/flower.svg", "res://assets/illustrations/stories/flowers.svg"]
+const GOAL := "res://assets/illustrations/stories/gift.svg"
+
 static func star_row(count: int) -> HBoxContainer:
-	var row := UiKit.row(10)
+	var row := UiKit.row(8)
 	row.name = "RoundStars"
 	row.alignment = BoxContainer.ALIGNMENT_CENTER
 	for index: int in range(count):
-		var star := TextureRect.new()
-		star.name = "Star_%d" % index
-		star.texture = UiKit.trimmed("res://assets/ui/star.svg")
-		star.custom_minimum_size = Vector2(38, 38)
-		star.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		star.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		star.modulate = Color(1, 1, 1, 0.25)
-		row.add_child(star)
+		var slot := TextureRect.new()
+		slot.name = "Star_%d" % index
+		slot.custom_minimum_size = Vector2(46, 46) if index == count - 1 else Vector2(40, 40)
+		slot.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		slot.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		slot.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		slot.set_meta("bloom", BLOOMS[index % BLOOMS.size()] if index < count - 1 else GOAL)
+		_show_slot(slot, false)
+		row.add_child(slot)
 	return row
+
+static func _show_slot(slot: TextureRect, on: bool) -> void:
+	slot.set_meta("on", on)
+	slot.texture = UiKit.trimmed(str(slot.get_meta("bloom")) if on else SEED)
+	slot.modulate = Color.WHITE if on else Color(1, 1, 1, 0.55)
 
 static func fill_stars(row: HBoxContainer, won: int) -> void:
 	for index: int in range(row.get_child_count()):
-		(row.get_child(index) as CanvasItem).modulate = Color(1, 1, 1, 1.0 if index < won else 0.25)
+		var slot := row.get_child(index) as TextureRect
+		if slot == null:
+			continue
+		var on := index < won
+		var was: bool = slot.get_meta("on", false)
+		_show_slot(slot, on)
+		if on and not was and slot.is_inside_tree() and not SettingsManager.values.reduced_motion:
+			slot.pivot_offset = slot.custom_minimum_size * 0.5
+			slot.scale = Vector2.ONE * 0.3
+			slot.create_tween().tween_property(slot, "scale", Vector2.ONE, 0.4).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
