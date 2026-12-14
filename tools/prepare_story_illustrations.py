@@ -55,8 +55,6 @@ for name in ['pond','puddle']:
  if name=='pond':body+=ellipse(98,154,35,19,'#8ab58c')+path('M98 154l33-12-7 29Z','#cae0ad')+ellipse(190,178,27,14,'url(#gold)')+path('M169 179l-21-15 1 29Z','#dfad65')+ellipse(202,176,3,4,'#293d39')
  add(name,body)
 add('rainbow',shadow(276,110)+''.join(path(f'M{46+i*20} 230A{104-i*20} {160-i*25} 0 0 1 {254-i*20} 230','none',c,20) for i,c in enumerate(['#df9cae','#e7ba7e','#efd688','#aaca9b','#a2cad8']))+ellipse(43,237,38,27,'url(#cloud)')+ellipse(257,237,38,27,'url(#cloud)'))
-add('leaves',shadow(277,88)+''.join(f'<g transform="translate({x} {y}) rotate({angle})">'+path('M0-63Q61-20 8 58Q-55 28-24-20Z',fill)+path('M0-47L2 76M1 0l-22-15m24 37 22-20','none','#a17d54',4)+'</g>' for x,y,angle,fill in [(87,176,-30,'#e8b66e'),(190,151,24,'url(#autumn)'),(149,217,2,'#df9272')]))
-add('mushrooms',shadow(279,106)+''.join(rect(x-19,y,38,93,'url(#cream)',17)+path(f'M{x-65} {y+7}Q{x-70} {y-66} {x} {y-73}Q{x+70} {y-66} {x+65} {y+7}Q{x} {y+26} {x-65} {y+7}','url(#pink)')+''.join(ellipse(x+dx,y+dy,10,8,'#fff4df') for dx,dy in [(-26,-30),(9,-48),(34,-15)])+face(x,y+42,.4) for x,y in [(87,170),(214,142)]))
 add('pumpkin',shadow(276,106)+path('M142 84q-17-43 10-49q25-2 14 46','url(#leaf)')+path('M167 73q55-26 61 12q-1 28-25 9','none','#8cab78',6)+''.join(ellipse(x,177,52,89,'url(#autumn)' if x!=150 else 'url(#gold)') for x in [93,207,150])+face(150,170,1.05))
 add('basket',shadow(276,108)+path('M70 155Q57 25 151 29Q241 28 229 155','none','#bb8b61',15)+''.join(ellipse(x,y,35,36,c)+path(f'M{x} {y-28}l4-17','none','#8c9b67',5) for x,y,c in [(91,139,'#d98778'),(150,121,'#e9c181'),(212,139,'#d98778')])+path('M38 154Q150 179 262 154L238 247Q150 286 62 247Z','url(#fur)')+path('M45 164q105 31 210 0','none','#d3a577',16)+''.join(path(f'M{72+i*32} 181l9 68','none','#e6c29a',6) for i in range(6))+path('M58 205h184m-176 28h168','none','#ae815a',5))
 add('kite',shadow(280,72)+path('M150 26Q155 24 160 32L242 127Q247 135 240 143L158 221Q150 227 143 220L59 141Q53 134 59 127Z','url(#pink)')+path('M150 30v188M61 135h180','none','#fff0d6',5)+path('M151 223q-40 13-4 32q32 20 3 36','none','#b69879',4)+path('M122 246l25 8-20 12m44 9-19 6 20 10','none','#b5ccac',9)+face(151,133,.7))
@@ -94,6 +92,7 @@ for story in ['house','spring','autumn','winter']:
   else:target='res://assets/illustrations/stories/'+name+'.svg'
   if not (R/target.removeprefix('res://')).exists():raise ValueError('Missing story art '+target)
   entry={'texture':target,'source_note':'Project-original companion-style SVG artwork; tools/prepare_story_illustrations.py'}
+  if name in ['leaves', 'mushrooms']:entry['source_note']='Project-original hand-authored SVG artwork'
   if story=='house' and key not in ['sun','cloud','dog','flowers']:entry['fit']='stretch'
   if key=='sun':entry['variants']={'night':'res://assets/illustrations/stories/moon.svg'}
   if key in ['left_window','right_window']:entry['variants']={'active':'res://assets/illustrations/stories/window_active.svg','night':'res://assets/illustrations/stories/window_active.svg'}

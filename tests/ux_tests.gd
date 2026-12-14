@@ -98,6 +98,12 @@ func _run() -> void:
 	app.idle_guide.contacts[6]=true
 	app.idle_guide._process(12)
 	expect(app.idle_guide.action.is_empty(),"A held contact never shows a competing guide")
+	var canceled_touch := InputEventScreenTouch.new()
+	canceled_touch.index = 6
+	canceled_touch.pressed = true
+	canceled_touch.canceled = true
+	app.idle_guide._input(canceled_touch)
+	expect(app.idle_guide.contacts.is_empty(), "A canceled touch releases the idle guide")
 	app.idle_guide.contacts.clear()
 	# Fresh menu clears inertial touch scroll before programmatic stress traversal.
 	GameManager.return_home()
@@ -137,7 +143,15 @@ func _run() -> void:
 	stroke.index=9;stroke.position=app.current_view.canvas.get_global_rect().get_center()
 	get_viewport().push_input(stroke,true)
 	app.idle_guide._process(10.1)
-	expect(not app.idle_guide.action.is_empty(),"A consumed canvas release does not disable later idle help")
+	expect(app.idle_guide.contacts.is_empty(), "A consumed canvas release clears held contact")
+	expect(app.idle_guide.action.is_empty(), "A drawing in progress is left free of gesture hints")
+	app.current_view.undo()
+	app.idle_guide.reset()
+	app.idle_guide._process(10.1)
+	var paper: Rect2 = app.current_view.canvas.image_rect()
+	var inverse: Transform2D = app.current_view.canvas.get_global_transform_with_canvas().affine_inverse()
+	var cue: Dictionary = app.idle_guide.action
+	expect(cue.has("to") and paper.has_point(inverse * cue.from) and paper.has_point(inverse * cue.to), "First drawing hint stays on the actual sheet")
 	for key: String in ContentManager.manifest.voice:
 		var path: String=ContentManager.voice_path(key,"uk")
 		var lesson_locale: String=ContentManager.manifest.get("study_locales",{}).get(key,"uk")

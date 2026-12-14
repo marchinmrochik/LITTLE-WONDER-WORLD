@@ -29,11 +29,13 @@ func _ready() -> void:
 	for page: Dictionary in ColoringDocument.catalog():
 		documents[page.id] = ColoringDocument.new(page.id)
 	var draft := ArtworkManager.load_color_draft()
+	var requested := GameManager.coloring_picture
+	GameManager.coloring_picture = ""
 	for id: String in draft.get("pages", {}):
 		documents[id].restore(draft.pages[id])
 		dirty_pages[id] = not documents[id].is_blank()
 	for i: int in range(book_pages.size()):
-		if book_pages[i].id == draft.get("last_page", ""):
+		if book_pages[i].id == (draft.get("last_page", "") if requested.is_empty() else requested):
 			page_index = i
 	add_child(column)
 	column.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -45,11 +47,26 @@ func _ready() -> void:
 	next=UiKit.compact_tool_button("NEXT",change_page.bind(1),"next");next.name="NextPicture";navigation.add_child(next)
 	var repeat := UiKit.compact_tool_button("SAY_HELLO",repeat_word,"speaker");repeat.name="RepeatWord";navigation.add_child(repeat)
 	reference_button=UiKit.compact_tool_button("BOOK_EXAMPLE",toggle_reference,"palette");reference_button.name="ToggleReference";navigation.add_child(reference_button)
+	var picker := UiKit.compact_tool_button("BOOK_CHOOSE_PICTURE", func() -> void: GameManager.navigate("coloring_gallery"), "gallery")
+	picker.name = "ChooseColoringPicture"
+	navigation.add_child(picker)
 	canvas.size_flags_vertical=Control.SIZE_EXPAND_FILL;canvas.size_flags_horizontal=Control.SIZE_EXPAND_FILL;workspace.add_child(canvas)
-	reference_panel=UiKit.column(8);reference_panel.custom_minimum_size.x=180;workspace.add_child(reference_panel)
-	reference_panel.add_child(UiKit.label("BOOK_EXAMPLE",22,UiKit.GREEN))
-	reference_picture=TextureRect.new();reference_picture.expand_mode=TextureRect.EXPAND_IGNORE_SIZE;reference_picture.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED;reference_picture.custom_minimum_size=Vector2(180,130);reference_picture.mouse_filter=Control.MOUSE_FILTER_IGNORE;reference_panel.add_child(reference_picture)
-	var freedom := UiKit.paragraph("BOOK_EXAMPLE_HINT",18);freedom.custom_minimum_size.x=180;reference_panel.add_child(freedom)
+	var example := UiKit.card(Color("fff5dd"))
+	canvas.add_child(example)
+	example.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
+	example.offset_left = -200
+	example.offset_right = -12
+	example.offset_top = 12
+	example.offset_bottom = 150
+	reference_panel = UiKit.column(3)
+	example.add_child(reference_panel)
+	reference_panel.add_child(UiKit.label("BOOK_EXAMPLE", 17, UiKit.GREEN))
+	reference_picture = TextureRect.new()
+	reference_picture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	reference_picture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	reference_picture.custom_minimum_size = Vector2(112, 86)
+	reference_picture.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	reference_panel.add_child(reference_picture)
 	var right_center := CenterContainer.new();workspace.add_child(right_center)
 	var right := UiKit.column(8);right.custom_minimum_size.x=104;right_center.add_child(right)
 	palette.side_layout=true;palette.side_swatch_size=Vector2(44,40);right.add_child(palette);palette.paint_selected.connect(select_paint)
@@ -93,6 +110,7 @@ func toggle_reference() -> void:
 
 func _update_reference() -> void:
 	reference_panel.visible=SettingsManager.values.coloring_reference
+	(reference_panel.get_parent() as Control).visible = reference_panel.visible
 	if reference_panel.visible:
 		var image := ColoringDocument.reference_image(document().page.id)
 		reference_picture.texture=ImageTexture.create_from_image(image) if image!=null else null
@@ -178,6 +196,8 @@ func save_picture() -> void:
 		status.text = LocalizationManager.text("BOOK_SAVED")
 		return
 	var id := ArtworkManager.save_artwork(canvas.image, document().state())
+	if not id.is_empty():
+		ProgressManager.record_creation("coloring")
 	if id.is_empty():
 		status.text = LocalizationManager.text("DRAW_FULL" if ArtworkManager.last_error == ERR_OUT_OF_MEMORY else "SAVE_ERROR")
 	else:

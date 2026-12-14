@@ -199,6 +199,8 @@ func play_object(id: String) -> void:
  effects[id]=4.0;effect_count+=1
  if id in ["sun","moon"]:night=not night
  AudioManager.play_sfx("sparkle" if id in ["star","gift","rainbow","snowflake"] else "tap");queue_redraw()
+func interaction_point(part: Dictionary) -> Vector2:
+ return actor_position(part)
 func object_at(point: Vector2) -> String:
  for i: int in range(game.parts.size()-1,-1,-1):
   if not game.completed[i]:continue

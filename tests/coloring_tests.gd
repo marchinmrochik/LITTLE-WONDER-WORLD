@@ -113,6 +113,9 @@ func _run() -> void:
 		await _frames()
 		app.current_view.find_child("ColoringButton", true, false).pressed.emit()
 		await _frames()
+		_expect(GameManager.current_route == "coloring_gallery", "Free coloring opens the picture chooser")
+		app.current_view.find_child("ColoringPicture_cat", true, false).pressed.emit()
+		await _frames()
 		var game: Variant = app.current_view
 		game.focus_paused = false
 		game._update_pause()

@@ -1704,6 +1704,1206 @@
       "key": "TRACE_NUMBER_ZERO",
       "text": "Zero",
       "file": "assets/audio/voice/en/trace_number_zero.wav"
+    },
+    {
+      "key": "PLACE_HINT_BUILD",
+      "text": "Put each part in its place.",
+      "file": "assets/audio/voice/en/place_hint_build.wav"
+    },
+    {
+      "key": "PLACE_HINT_SORT",
+      "text": "Put each picture where it belongs.",
+      "file": "assets/audio/voice/en/place_hint_sort.wav"
+    },
+    {
+      "key": "PLACE_HINT_SIZE",
+      "text": "Line them up from smallest to biggest.",
+      "file": "assets/audio/voice/en/place_hint_size.wav"
+    },
+    {
+      "key": "PLACE_HINT_PATTERN",
+      "text": "What comes next? Finish the row.",
+      "file": "assets/audio/voice/en/place_hint_pattern.wav"
+    },
+    {
+      "key": "PLACE_HINT_COLOR",
+      "text": "Put each one on its color.",
+      "file": "assets/audio/voice/en/place_hint_color.wav"
+    },
+    {
+      "key": "PLACE_TRY",
+      "text": "Let's try another place.",
+      "file": "assets/audio/voice/en/place_try.wav"
+    },
+    {
+      "key": "PLACE_DONE",
+      "text": "Well done! Everything is in place!",
+      "file": "assets/audio/voice/en/place_done.wav"
+    },
+    {
+      "key": "HIDE_WATCH",
+      "text": "Watch closely!",
+      "file": "assets/audio/voice/en/hide_watch.wav"
+    },
+    {
+      "key": "HIDE_REMEMBER",
+      "text": "Remember who hides where.",
+      "file": "assets/audio/voice/en/hide_remember.wav"
+    },
+    {
+      "key": "HIDE_FIND",
+      "text": "Where is it hiding?",
+      "file": "assets/audio/voice/en/hide_find.wav"
+    },
+    {
+      "key": "HIDE_FOUND",
+      "text": "You found it!",
+      "file": "assets/audio/voice/en/hide_found.wav"
+    },
+    {
+      "key": "HIDE_TRY",
+      "text": "Not here. Try again!",
+      "file": "assets/audio/voice/en/hide_try.wav"
+    },
+    {
+      "key": "HIDE_DONE",
+      "text": "You found them all!",
+      "file": "assets/audio/voice/en/hide_done.wav"
+    },
+    {
+      "key": "GRID_HINT_NUMBER",
+      "text": "Pick a color and tap the squares with its number.",
+      "file": "assets/audio/voice/en/grid_hint_number.wav"
+    },
+    {
+      "key": "GRID_HINT_COPY",
+      "text": "Make the same picture as the sample.",
+      "file": "assets/audio/voice/en/grid_hint_copy.wav"
+    },
+    {
+      "key": "GRID_TRY",
+      "text": "Look at the number and pick its color.",
+      "file": "assets/audio/voice/en/grid_try.wav"
+    },
+    {
+      "key": "GRID_DONE",
+      "text": "What a picture!",
+      "file": "assets/audio/voice/en/grid_done.wav"
+    },
+    {
+      "key": "WONDER_ZONE_FARM",
+      "text": "Farm.",
+      "file": "assets/audio/voice/en/wonder_zone_farm.wav"
+    },
+    {
+      "key": "WONDER_ZONE_FOREST",
+      "text": "Forest.",
+      "file": "assets/audio/voice/en/wonder_zone_forest.wav"
+    },
+    {
+      "key": "WONDER_ZONE_FRUIT",
+      "text": "Fruit.",
+      "file": "assets/audio/voice/en/wonder_zone_fruit.wav"
+    },
+    {
+      "key": "WONDER_ZONE_VEGETABLES",
+      "text": "Vegetables.",
+      "file": "assets/audio/voice/en/wonder_zone_vegetables.wav"
+    },
+    {
+      "key": "WONDER_ZONE_SKY",
+      "text": "In the sky.",
+      "file": "assets/audio/voice/en/wonder_zone_sky.wav"
+    },
+    {
+      "key": "WONDER_ZONE_WATER",
+      "text": "In the water.",
+      "file": "assets/audio/voice/en/wonder_zone_water.wav"
+    },
+    {
+      "key": "WONDER_ZONE_SUMMER",
+      "text": "Summer.",
+      "file": "assets/audio/voice/en/wonder_zone_summer.wav"
+    },
+    {
+      "key": "WONDER_ZONE_WINTER",
+      "text": "Winter.",
+      "file": "assets/audio/voice/en/wonder_zone_winter.wav"
+    },
+    {
+      "key": "WONDER_WORD_HEDGEHOG",
+      "text": "Hedgehog.",
+      "file": "assets/audio/voice/en/wonder_word_hedgehog.wav"
+    },
+    {
+      "key": "WONDER_WORD_SQUIRREL",
+      "text": "Squirrel.",
+      "file": "assets/audio/voice/en/wonder_word_squirrel.wav"
+    },
+    {
+      "key": "WONDER_WORD_RACCOON",
+      "text": "Raccoon.",
+      "file": "assets/audio/voice/en/wonder_word_raccoon.wav"
+    },
+    {
+      "key": "WONDER_WORD_BIRD",
+      "text": "Bird.",
+      "file": "assets/audio/voice/en/wonder_word_bird.wav"
+    },
+    {
+      "key": "WONDER_WORD_BEE",
+      "text": "Bee.",
+      "file": "assets/audio/voice/en/wonder_word_bee.wav"
+    },
+    {
+      "key": "WONDER_WORD_KITE",
+      "text": "Kite.",
+      "file": "assets/audio/voice/en/wonder_word_kite.wav"
+    },
+    {
+      "key": "WONDER_WORD_WHALE",
+      "text": "Whale.",
+      "file": "assets/audio/voice/en/wonder_word_whale.wav"
+    },
+    {
+      "key": "WONDER_WORD_TURTLE",
+      "text": "Turtle.",
+      "file": "assets/audio/voice/en/wonder_word_turtle.wav"
+    },
+    {
+      "key": "WONDER_WORD_FROG",
+      "text": "Frog.",
+      "file": "assets/audio/voice/en/wonder_word_frog.wav"
+    },
+    {
+      "key": "WONDER_WORD_PENGUIN",
+      "text": "Penguin.",
+      "file": "assets/audio/voice/en/wonder_word_penguin.wav"
+    },
+    {
+      "key": "WONDER_WORD_SUN",
+      "text": "Sun.",
+      "file": "assets/audio/voice/en/wonder_word_sun.wav"
+    },
+    {
+      "key": "WONDER_WORD_MOON",
+      "text": "Moon.",
+      "file": "assets/audio/voice/en/wonder_word_moon.wav"
+    },
+    {
+      "key": "WONDER_WORD_SNOWMAN",
+      "text": "Snowman.",
+      "file": "assets/audio/voice/en/wonder_word_snowman.wav"
+    },
+    {
+      "key": "WONDER_WORD_SLED",
+      "text": "Sled.",
+      "file": "assets/audio/voice/en/wonder_word_sled.wav"
+    },
+    {
+      "key": "WONDER_WORD_SNOWFLAKE",
+      "text": "Snowflake.",
+      "file": "assets/audio/voice/en/wonder_word_snowflake.wav"
+    },
+    {
+      "key": "WONDER_WORD_BOOTS",
+      "text": "Boots.",
+      "file": "assets/audio/voice/en/wonder_word_boots.wav"
+    },
+    {
+      "key": "WONDER_WORD_ICE_CREAM",
+      "text": "Ice cream.",
+      "file": "assets/audio/voice/en/wonder_word_ice_cream.wav"
+    },
+    {
+      "key": "WONDER_WORD_MUSHROOM",
+      "text": "Mushroom.",
+      "file": "assets/audio/voice/en/wonder_word_mushroom.wav"
+    },
+    {
+      "key": "WONDER_WORD_PUMPKIN",
+      "text": "Pumpkin.",
+      "file": "assets/audio/voice/en/wonder_word_pumpkin.wav"
+    },
+    {
+      "key": "WONDER_WORD_GIFT",
+      "text": "Gift.",
+      "file": "assets/audio/voice/en/wonder_word_gift.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_LINE",
+      "text": "A straight line.",
+      "file": "assets/audio/voice/en/trace_shape_line.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_RAINBOW",
+      "text": "A rainbow.",
+      "file": "assets/audio/voice/en/trace_shape_rainbow.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_SMILE",
+      "text": "A smile.",
+      "file": "assets/audio/voice/en/trace_shape_smile.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_ZIGZAG",
+      "text": "A zigzag line.",
+      "file": "assets/audio/voice/en/trace_shape_zigzag.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_WAVE",
+      "text": "A wave.",
+      "file": "assets/audio/voice/en/trace_shape_wave.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_CROSS",
+      "text": "A cross.",
+      "file": "assets/audio/voice/en/trace_shape_cross.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_LOOPS",
+      "text": "Little loops.",
+      "file": "assets/audio/voice/en/trace_shape_loops.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_SPIRAL",
+      "text": "A spiral.",
+      "file": "assets/audio/voice/en/trace_shape_spiral.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_CLOUD",
+      "text": "A cloud.",
+      "file": "assets/audio/voice/en/trace_shape_cloud.wav"
+    },
+    {
+      "key": "PRAISE_1",
+      "text": "You worked hard on that!",
+      "file": "assets/audio/voice/en/praise_1.wav"
+    },
+    {
+      "key": "PRAISE_2",
+      "text": "You kept trying, and you did it!",
+      "file": "assets/audio/voice/en/praise_2.wav"
+    },
+    {
+      "key": "PRAISE_3",
+      "text": "Careful work! Well done.",
+      "file": "assets/audio/voice/en/praise_3.wav"
+    },
+    {
+      "key": "PRAISE_4",
+      "text": "You looked closely. Great!",
+      "file": "assets/audio/voice/en/praise_4.wav"
+    },
+    {
+      "key": "PRAISE_5",
+      "text": "Slow and careful. Lovely!",
+      "file": "assets/audio/voice/en/praise_5.wav"
+    },
+    {
+      "key": "PRAISE_6",
+      "text": "Nice and neat!",
+      "file": "assets/audio/voice/en/praise_6.wav"
+    },
+    {
+      "key": "PRAISE_7",
+      "text": "You tried again, and it worked!",
+      "file": "assets/audio/voice/en/praise_7.wav"
+    },
+    {
+      "key": "PRAISE_8",
+      "text": "Good thinking!",
+      "file": "assets/audio/voice/en/praise_8.wav"
+    },
+    {
+      "key": "PRAISE_9",
+      "text": "Step by step. Well done!",
+      "file": "assets/audio/voice/en/praise_9.wav"
+    },
+    {
+      "key": "PRAISE_10",
+      "text": "That was a good try, and you got it!",
+      "file": "assets/audio/voice/en/praise_10.wav"
+    },
+    {
+      "key": "RETRY_SOFT_1",
+      "text": "Let's look again.",
+      "file": "assets/audio/voice/en/retry_soft_1.wav"
+    },
+    {
+      "key": "RETRY_SOFT_2",
+      "text": "Almost! Try another one.",
+      "file": "assets/audio/voice/en/retry_soft_2.wav"
+    },
+    {
+      "key": "RETRY_SOFT_3",
+      "text": "Not this one. Look again.",
+      "file": "assets/audio/voice/en/retry_soft_3.wav"
+    },
+    {
+      "key": "RETRY_SOFT_4",
+      "text": "Good try! Let's try again.",
+      "file": "assets/audio/voice/en/retry_soft_4.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_CAT",
+      "text": "The cat says meow!",
+      "file": "assets/audio/voice/en/animal_say_cat.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_DOG",
+      "text": "The dog says woof woof!",
+      "file": "assets/audio/voice/en/animal_say_dog.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_COW",
+      "text": "The cow says moo!",
+      "file": "assets/audio/voice/en/animal_say_cow.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_PIG",
+      "text": "The pig says oink oink!",
+      "file": "assets/audio/voice/en/animal_say_pig.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_SHEEP",
+      "text": "The sheep says baa!",
+      "file": "assets/audio/voice/en/animal_say_sheep.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_HORSE",
+      "text": "The horse says neigh!",
+      "file": "assets/audio/voice/en/animal_say_horse.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_DUCK",
+      "text": "The duck says quack quack!",
+      "file": "assets/audio/voice/en/animal_say_duck.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_CHICKEN",
+      "text": "The hen says cluck cluck!",
+      "file": "assets/audio/voice/en/animal_say_chicken.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_RABBIT",
+      "text": "The bunny goes sniff sniff!",
+      "file": "assets/audio/voice/en/animal_say_rabbit.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_BEAR",
+      "text": "The bear growls!",
+      "file": "assets/audio/voice/en/animal_say_bear.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_LION",
+      "text": "The lion says roar!",
+      "file": "assets/audio/voice/en/animal_say_lion.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_ELEPHANT",
+      "text": "The elephant trumpets!",
+      "file": "assets/audio/voice/en/animal_say_elephant.wav"
+    },
+    {
+      "key": "STICKERS_TITLE",
+      "text": "My stickers",
+      "file": "assets/audio/voice/en/stickers_title.wav"
+    },
+    {
+      "key": "STICKER_NEW",
+      "text": "You got a new sticker!",
+      "file": "assets/audio/voice/en/sticker_new.wav"
+    },
+    {
+      "key": "STICKERS_LOCKED",
+      "text": "Play this game to get this sticker.",
+      "file": "assets/audio/voice/en/stickers_locked.wav"
+    },
+    {
+      "key": "FIRST_SOUND_TITLE",
+      "text": "Sound meadow",
+      "file": "assets/audio/voice/en/first_sound_title.wav"
+    },
+    {
+      "key": "FIRST_SOUND_ASK",
+      "text": "Find a picture that starts with the same sound as",
+      "file": "assets/audio/voice/en/first_sound_ask.wav"
+    },
+    {
+      "key": "FIRST_SOUND_DONE",
+      "text": "You can hear the first sounds!",
+      "file": "assets/audio/voice/en/first_sound_done.wav"
+    },
+    {
+      "key": "CLAPS_TITLE",
+      "text": "Clap the syllables",
+      "file": "assets/audio/voice/en/claps_title.wav"
+    },
+    {
+      "key": "CLAPS_ASK",
+      "text": "Tap the drum for every part of this word.",
+      "file": "assets/audio/voice/en/claps_ask.wav"
+    },
+    {
+      "key": "CLAPS_LISTEN",
+      "text": "Listen and count with the drum.",
+      "file": "assets/audio/voice/en/claps_listen.wav"
+    },
+    {
+      "key": "CLAPS_DONE",
+      "text": "Great clapping!",
+      "file": "assets/audio/voice/en/claps_done.wav"
+    },
+    {
+      "key": "PATTERN_TITLE",
+      "text": "What comes next?",
+      "file": "assets/audio/voice/en/pattern_title.wav"
+    },
+    {
+      "key": "PATTERN_ASK",
+      "text": "What comes next? Finish the pattern.",
+      "file": "assets/audio/voice/en/pattern_ask.wav"
+    },
+    {
+      "key": "PATTERN_DONE",
+      "text": "You finished every pattern!",
+      "file": "assets/audio/voice/en/pattern_done.wav"
+    },
+    {
+      "key": "SEQ_TITLE",
+      "text": "What happens first?",
+      "file": "assets/audio/voice/en/seq_title.wav"
+    },
+    {
+      "key": "SEQ_ASK",
+      "text": "What happens first? Tap the pictures in order.",
+      "file": "assets/audio/voice/en/seq_ask.wav"
+    },
+    {
+      "key": "SEQ_DONE",
+      "text": "Every story is in order!",
+      "file": "assets/audio/voice/en/seq_done.wav"
+    },
+    {
+      "key": "SEQ_STORY_PLANT",
+      "text": "First a seed, then a sprout, and then a flower!",
+      "file": "assets/audio/voice/en/seq_story_plant.wav"
+    },
+    {
+      "key": "SEQ_STORY_SNOWMAN",
+      "text": "One snowball, two snowballs, and a snowman!",
+      "file": "assets/audio/voice/en/seq_story_snowman.wav"
+    },
+    {
+      "key": "SEQ_STORY_DAY",
+      "text": "Morning, day, evening, and night!",
+      "file": "assets/audio/voice/en/seq_story_day.wav"
+    },
+    {
+      "key": "SEQ_STORY_ICECREAM",
+      "text": "Three scoops, two, one, and all gone. Yum!",
+      "file": "assets/audio/voice/en/seq_story_icecream.wav"
+    },
+    {
+      "key": "SEQ_STORY_EGG",
+      "text": "An egg cracks, and out comes a little chick!",
+      "file": "assets/audio/voice/en/seq_story_egg.wav"
+    },
+    {
+      "key": "SEQ_STORY_BALLOON",
+      "text": "Blow and blow, and the balloon gets bigger!",
+      "file": "assets/audio/voice/en/seq_story_balloon.wav"
+    },
+    {
+      "key": "SEQ_STORY_CAKE",
+      "text": "Blow out the candle, cut a slice, and eat it all!",
+      "file": "assets/audio/voice/en/seq_story_cake.wav"
+    },
+    {
+      "key": "MOVE_TITLE",
+      "text": "Move with the fox",
+      "file": "assets/audio/voice/en/move_title.wav"
+    },
+    {
+      "key": "MOVE_INTRO",
+      "text": "Let's move! Stand up and do what I show.",
+      "file": "assets/audio/voice/en/move_intro.wav"
+    },
+    {
+      "key": "MOVE_JUMP",
+      "text": "Jump like a bunny! Hop, hop, hop!",
+      "file": "assets/audio/voice/en/move_jump.wav"
+    },
+    {
+      "key": "MOVE_STRETCH",
+      "text": "Stretch up high like a tall tree!",
+      "file": "assets/audio/voice/en/move_stretch.wav"
+    },
+    {
+      "key": "MOVE_STOMP",
+      "text": "Stomp like a big elephant!",
+      "file": "assets/audio/voice/en/move_stomp.wav"
+    },
+    {
+      "key": "MOVE_FLAP",
+      "text": "Flap your wings like a duck!",
+      "file": "assets/audio/voice/en/move_flap.wav"
+    },
+    {
+      "key": "MOVE_SPIN",
+      "text": "Turn around slowly like a leaf!",
+      "file": "assets/audio/voice/en/move_spin.wav"
+    },
+    {
+      "key": "MOVE_REST",
+      "text": "Now curl up and rest like a cat.",
+      "file": "assets/audio/voice/en/move_rest.wav"
+    },
+    {
+      "key": "MOVE_DONE",
+      "text": "Great moving! Well done.",
+      "file": "assets/audio/voice/en/move_done.wav"
+    },
+    {
+      "key": "BREATHE_TITLE",
+      "text": "Breathe with the balloon",
+      "file": "assets/audio/voice/en/breathe_title.wav"
+    },
+    {
+      "key": "BREATHE_INTRO",
+      "text": "Let's breathe slowly together. Press start.",
+      "file": "assets/audio/voice/en/breathe_intro.wav"
+    },
+    {
+      "key": "BREATHE_IN",
+      "text": "Breathe in slowly.",
+      "file": "assets/audio/voice/en/breathe_in.wav"
+    },
+    {
+      "key": "BREATHE_OUT",
+      "text": "And now breathe out.",
+      "file": "assets/audio/voice/en/breathe_out.wav"
+    },
+    {
+      "key": "BREATHE_DONE",
+      "text": "You feel calm and cozy. Well done!",
+      "file": "assets/audio/voice/en/breathe_done.wav"
+    },
+    {
+      "key": "REST_TIME",
+      "text": "Time for a little rest. Let's play again later!",
+      "file": "assets/audio/voice/en/rest_time.wav"
+    },
+    {
+      "key": "FEEL_TITLE",
+      "text": "How do friends feel?",
+      "file": "assets/audio/voice/en/feel_title.wav"
+    },
+    {
+      "key": "FEEL_FIND_HAPPY",
+      "text": "Who feels happy?",
+      "file": "assets/audio/voice/en/feel_find_happy.wav"
+    },
+    {
+      "key": "FEEL_FIND_SAD",
+      "text": "Who feels sad?",
+      "file": "assets/audio/voice/en/feel_find_sad.wav"
+    },
+    {
+      "key": "FEEL_FIND_ANGRY",
+      "text": "Who feels angry?",
+      "file": "assets/audio/voice/en/feel_find_angry.wav"
+    },
+    {
+      "key": "FEEL_FIND_SCARED",
+      "text": "Who feels scared?",
+      "file": "assets/audio/voice/en/feel_find_scared.wav"
+    },
+    {
+      "key": "FEEL_FIND_SURPRISED",
+      "text": "Who is surprised?",
+      "file": "assets/audio/voice/en/feel_find_surprised.wav"
+    },
+    {
+      "key": "FEEL_FIND_SLEEPY",
+      "text": "Who feels sleepy?",
+      "file": "assets/audio/voice/en/feel_find_sleepy.wav"
+    },
+    {
+      "key": "FEEL_NAME_HAPPY",
+      "text": "This friend is happy!",
+      "file": "assets/audio/voice/en/feel_name_happy.wav"
+    },
+    {
+      "key": "FEEL_NAME_SAD",
+      "text": "This friend is sad.",
+      "file": "assets/audio/voice/en/feel_name_sad.wav"
+    },
+    {
+      "key": "FEEL_NAME_ANGRY",
+      "text": "This friend is angry!",
+      "file": "assets/audio/voice/en/feel_name_angry.wav"
+    },
+    {
+      "key": "FEEL_NAME_SCARED",
+      "text": "This friend is scared.",
+      "file": "assets/audio/voice/en/feel_name_scared.wav"
+    },
+    {
+      "key": "FEEL_NAME_SURPRISED",
+      "text": "This friend is surprised!",
+      "file": "assets/audio/voice/en/feel_name_surprised.wav"
+    },
+    {
+      "key": "FEEL_NAME_SLEEPY",
+      "text": "This friend is sleepy.",
+      "file": "assets/audio/voice/en/feel_name_sleepy.wav"
+    },
+    {
+      "key": "FEEL_HELP_SAD",
+      "text": "When someone is sad, a hug helps.",
+      "file": "assets/audio/voice/en/feel_help_sad.wav"
+    },
+    {
+      "key": "FEEL_HELP_SCARED",
+      "text": "When we are scared, we hold hands. You are safe.",
+      "file": "assets/audio/voice/en/feel_help_scared.wav"
+    },
+    {
+      "key": "FEEL_HELP_ANGRY",
+      "text": "When we are angry, we breathe slowly, in and out.",
+      "file": "assets/audio/voice/en/feel_help_angry.wav"
+    },
+    {
+      "key": "FEEL_STORY_ICECREAM",
+      "text": "The bunny dropped its ice cream. How does the bunny feel?",
+      "file": "assets/audio/voice/en/feel_story_icecream.wav"
+    },
+    {
+      "key": "FEEL_STORY_GIFT",
+      "text": "The kitten got a present! How does the kitten feel?",
+      "file": "assets/audio/voice/en/feel_story_gift.wav"
+    },
+    {
+      "key": "FEEL_STORY_THUNDER",
+      "text": "Boom! Loud thunder! How does the puppy feel?",
+      "file": "assets/audio/voice/en/feel_story_thunder.wav"
+    },
+    {
+      "key": "FEEL_STORY_TOY",
+      "text": "Someone took the bear's toy. How does the bear feel?",
+      "file": "assets/audio/voice/en/feel_story_toy.wav"
+    },
+    {
+      "key": "FEEL_STORY_POP",
+      "text": "Pop! The balloon burst. How does the duck feel?",
+      "file": "assets/audio/voice/en/feel_story_pop.wav"
+    },
+    {
+      "key": "FEEL_STORY_NIGHT",
+      "text": "It is late in the evening. How does the piggy feel?",
+      "file": "assets/audio/voice/en/feel_story_night.wav"
+    },
+    {
+      "key": "FEEL_DONE",
+      "text": "You understand feelings so well!",
+      "file": "assets/audio/voice/en/feel_done.wav"
+    },
+    {
+      "key": "BOOKS_TITLE",
+      "text": "Foxie's books",
+      "file": "assets/audio/voice/en/books_title.wav"
+    },
+    {
+      "key": "BOOKS_PICK",
+      "text": "Pick a book, and let's read together!",
+      "file": "assets/audio/voice/en/books_pick.wav"
+    },
+    {
+      "key": "BOOKS_END",
+      "text": "The end. Shall we read another one?",
+      "file": "assets/audio/voice/en/books_end.wav"
+    },
+    {
+      "key": "BOOK_RAIN_1",
+      "text": "One sunny morning, Foxie went for a walk.",
+      "file": "assets/audio/voice/en/book_rain_1.wav"
+    },
+    {
+      "key": "BOOK_RAIN_2",
+      "text": "Then a big grey cloud came, and it started to rain.",
+      "file": "assets/audio/voice/en/book_rain_2.wav"
+    },
+    {
+      "key": "BOOK_RAIN_3",
+      "text": "Drip, drop! Foxie opened an umbrella.",
+      "file": "assets/audio/voice/en/book_rain_3.wav"
+    },
+    {
+      "key": "BOOK_RAIN_4",
+      "text": "Splash! Big boots are best for puddles!",
+      "file": "assets/audio/voice/en/book_rain_4.wav"
+    },
+    {
+      "key": "BOOK_RAIN_5",
+      "text": "The rain stopped, and a rainbow came out!",
+      "file": "assets/audio/voice/en/book_rain_5.wav"
+    },
+    {
+      "key": "BOOK_RAIN_6",
+      "text": "What a lovely walk! And that is the end.",
+      "file": "assets/audio/voice/en/book_rain_6.wav"
+    },
+    {
+      "key": "BOOK_SEED_1",
+      "text": "A little seed was sleeping in the ground.",
+      "file": "assets/audio/voice/en/book_seed_1.wav"
+    },
+    {
+      "key": "BOOK_SEED_2",
+      "text": "The rain gave it a drink.",
+      "file": "assets/audio/voice/en/book_seed_2.wav"
+    },
+    {
+      "key": "BOOK_SEED_3",
+      "text": "The sun kept it warm.",
+      "file": "assets/audio/voice/en/book_seed_3.wav"
+    },
+    {
+      "key": "BOOK_SEED_4",
+      "text": "Look! A tiny sprout popped up!",
+      "file": "assets/audio/voice/en/book_seed_4.wav"
+    },
+    {
+      "key": "BOOK_SEED_5",
+      "text": "It grew into a flower, and a bee came to say hello.",
+      "file": "assets/audio/voice/en/book_seed_5.wav"
+    },
+    {
+      "key": "BOOK_SEED_6",
+      "text": "Thank you, rain and sun! And that is the end.",
+      "file": "assets/audio/voice/en/book_seed_6.wav"
+    },
+    {
+      "key": "BOOK_PARTY_1",
+      "text": "Today is Foxie's birthday! What is in the box?",
+      "file": "assets/audio/voice/en/book_party_1.wav"
+    },
+    {
+      "key": "BOOK_PARTY_2",
+      "text": "Friends came to visit: a kitten, a puppy and a duck.",
+      "file": "assets/audio/voice/en/book_party_2.wav"
+    },
+    {
+      "key": "BOOK_PARTY_3",
+      "text": "They blew up big balloons.",
+      "file": "assets/audio/voice/en/book_party_3.wav"
+    },
+    {
+      "key": "BOOK_PARTY_4",
+      "text": "Here is a cake with a candle.",
+      "file": "assets/audio/voice/en/book_party_4.wav"
+    },
+    {
+      "key": "BOOK_PARTY_5",
+      "text": "Make a wish and blow!",
+      "file": "assets/audio/voice/en/book_party_5.wav"
+    },
+    {
+      "key": "BOOK_PARTY_6",
+      "text": "Happy birthday, Foxie! And that is the end.",
+      "file": "assets/audio/voice/en/book_party_6.wav"
+    },
+    {
+      "key": "FRIEND_TITLE",
+      "text": "Make a friend",
+      "file": "assets/audio/voice/en/friend_title.wav"
+    },
+    {
+      "key": "FRIEND_HINT",
+      "text": "Choose an animal, a colour and something to wear.",
+      "file": "assets/audio/voice/en/friend_hint.wav"
+    },
+    {
+      "key": "FRIEND_INTRO",
+      "text": "Let's make a new friend!",
+      "file": "assets/audio/voice/en/friend_intro.wav"
+    },
+    {
+      "key": "FRIEND_HELLO",
+      "text": "Hello! Let's be friends!",
+      "file": "assets/audio/voice/en/friend_hello.wav"
+    },
+    {
+      "key": "MAP_SAY_ALL",
+      "text": "All the games",
+      "file": "assets/audio/voice/en/map_say_all.wav"
+    },
+    {
+      "key": "MAP_SAY_WORDS",
+      "text": "Games with English words",
+      "file": "assets/audio/voice/en/map_say_words.wav"
+    },
+    {
+      "key": "MAP_SAY_LETTERS",
+      "text": "Letters, sounds and numbers",
+      "file": "assets/audio/voice/en/map_say_letters.wav"
+    },
+    {
+      "key": "MAP_SAY_THINKING",
+      "text": "Games for thinking",
+      "file": "assets/audio/voice/en/map_say_thinking.wav"
+    },
+    {
+      "key": "MAP_SAY_CREATING",
+      "text": "Let's create together",
+      "file": "assets/audio/voice/en/map_say_creating.wav"
+    },
+    {
+      "key": "LEVEL_UP_WORDS",
+      "text": "You know your words so well!",
+      "file": "assets/audio/voice/en/level_up_words.wav"
+    },
+    {
+      "key": "LEVEL_UP_LETTERS",
+      "text": "You know letters and sounds so well!",
+      "file": "assets/audio/voice/en/level_up_letters.wav"
+    },
+    {
+      "key": "LEVEL_UP_NUMBERS",
+      "text": "You count so well!",
+      "file": "assets/audio/voice/en/level_up_numbers.wav"
+    },
+    {
+      "key": "LEVEL_UP_LOGIC",
+      "text": "You think so cleverly!",
+      "file": "assets/audio/voice/en/level_up_logic.wav"
+    },
+    {
+      "key": "LEVEL_UP_MEMORY",
+      "text": "You have a great memory!",
+      "file": "assets/audio/voice/en/level_up_memory.wav"
+    },
+    {
+      "key": "LEVEL_UP_CREATIVE",
+      "text": "You create so beautifully!",
+      "file": "assets/audio/voice/en/level_up_creative.wav"
+    },
+    {
+      "key": "LEVEL_UP_MORE",
+      "text": "Now the games will be a little more interesting.",
+      "file": "assets/audio/voice/en/level_up_more.wav"
+    },
+    {
+      "key": "DAILY_TITLE",
+      "text": "Today's path",
+      "file": "assets/audio/voice/en/daily_title.wav"
+    },
+    {
+      "key": "DAILY_HELLO",
+      "text": "Hello! Here is our little path for today. Shall we go?",
+      "file": "assets/audio/voice/en/daily_hello.wav"
+    },
+    {
+      "key": "DAILY_NEXT",
+      "text": "Well done! Let's go to the next stone.",
+      "file": "assets/audio/voice/en/daily_next.wav"
+    },
+    {
+      "key": "DAILY_SWAP",
+      "text": "All right, let's play something else.",
+      "file": "assets/audio/voice/en/daily_swap.wav"
+    },
+    {
+      "key": "DAILY_OPEN_SURPRISE",
+      "text": "We walked the whole path! Open the surprise!",
+      "file": "assets/audio/voice/en/daily_open_surprise.wav"
+    },
+    {
+      "key": "DAILY_SURPRISE",
+      "text": "Look what appeared on our meadow!",
+      "file": "assets/audio/voice/en/daily_surprise.wav"
+    },
+    {
+      "key": "BREAK_TITLE",
+      "text": "A little break",
+      "file": "assets/audio/voice/en/break_title.wav"
+    },
+    {
+      "key": "BREAK_HELLO",
+      "text": "Time for a little break! Shall we move or breathe?",
+      "file": "assets/audio/voice/en/break_hello.wav"
+    },
+    {
+      "key": "MAP_SAY_NUMBERS",
+      "text": "Numbers and shapes",
+      "file": "assets/audio/voice/en/map_say_numbers.wav"
+    },
+    {
+      "key": "DAILY_ALL_DONE",
+      "text": "Our path is done for today. See you tomorrow!",
+      "file": "assets/audio/voice/en/daily_all_done.wav"
+    },
+    {
+      "key": "CLOTHES_SCARVES",
+      "text": "Scarves",
+      "file": "assets/audio/voice/en/clothes_scarves.wav"
+    },
+    {
+      "key": "CLOTHES_BOOTS",
+      "text": "Boots",
+      "file": "assets/audio/voice/en/clothes_boots.wav"
+    },
+    {
+      "key": "CLOTHES_HINT",
+      "text": "Put each item next to its match",
+      "file": "assets/audio/voice/en/clothes_hint.wav"
+    },
+    {
+      "key": "CLOTHES_RETRY",
+      "text": "Try a matching color and pattern",
+      "file": "assets/audio/voice/en/clothes_retry.wav"
+    },
+    {
+      "key": "CLOTHES_DONE",
+      "text": "All the pairs are ready!",
+      "file": "assets/audio/voice/en/clothes_done.wav"
+    },
+    {
+      "key": "TRAIL_BEE",
+      "text": "Bee",
+      "file": "assets/audio/voice/en/trail_bee.wav"
+    },
+    {
+      "key": "TRAIL_FROG",
+      "text": "Frog",
+      "file": "assets/audio/voice/en/trail_frog.wav"
+    },
+    {
+      "key": "TRAIL_BUTTERFLY",
+      "text": "Butterfly",
+      "file": "assets/audio/voice/en/trail_butterfly.wav"
+    },
+    {
+      "key": "TRAIL_HINT",
+      "text": "Start at your friend and follow the dots",
+      "file": "assets/audio/voice/en/trail_hint.wav"
+    },
+    {
+      "key": "TRAIL_RESUME",
+      "text": "Start again at the last dot you reached",
+      "file": "assets/audio/voice/en/trail_resume.wav"
+    },
+    {
+      "key": "TRAIL_DONE",
+      "text": "Your friend made it!",
+      "file": "assets/audio/voice/en/trail_done.wav"
+    },
+    {
+      "key": "BOOK_SNOW_1",
+      "text": "One winter morning, soft snow fell on the meadow.",
+      "file": "assets/audio/voice/en/book_snow_1.wav"
+    },
+    {
+      "key": "BOOK_SNOW_2",
+      "text": "Foxie rolled a big snowball, and then another one.",
+      "file": "assets/audio/voice/en/book_snow_2.wav"
+    },
+    {
+      "key": "BOOK_SNOW_3",
+      "text": "A carrot nose and a warm hat. Hello, snowman!",
+      "file": "assets/audio/voice/en/book_snow_3.wav"
+    },
+    {
+      "key": "BOOK_SNOW_4",
+      "text": "Whee! Foxie slid down the hill on a sled.",
+      "file": "assets/audio/voice/en/book_snow_4.wav"
+    },
+    {
+      "key": "BOOK_SNOW_5",
+      "text": "A little penguin came to play too.",
+      "file": "assets/audio/voice/en/book_snow_5.wav"
+    },
+    {
+      "key": "BOOK_SNOW_6",
+      "text": "In the evening the stars came out. Good night! And that is the end.",
+      "file": "assets/audio/voice/en/book_snow_6.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_1",
+      "text": "Autumn came, and the leaves turned red and yellow.",
+      "file": "assets/audio/voice/en/book_autumn_1.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_2",
+      "text": "A little hedgehog was looking for something to eat.",
+      "file": "assets/audio/voice/en/book_autumn_2.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_3",
+      "text": "Look! Mushrooms under the tree.",
+      "file": "assets/audio/voice/en/book_autumn_3.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_4",
+      "text": "A squirrel shared some nuts with him.",
+      "file": "assets/audio/voice/en/book_autumn_4.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_5",
+      "text": "The basket is full: a pumpkin, apples and nuts!",
+      "file": "assets/audio/voice/en/book_autumn_5.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_6",
+      "text": "The hedgehog made a cozy bed of leaves. And that is the end.",
+      "file": "assets/audio/voice/en/book_autumn_6.wav"
+    },
+    {
+      "key": "BOOK_NEST_1",
+      "text": "In spring, a little bird came back home.",
+      "file": "assets/audio/voice/en/book_nest_1.wav"
+    },
+    {
+      "key": "BOOK_NEST_2",
+      "text": "She built a nest from little twigs.",
+      "file": "assets/audio/voice/en/book_nest_2.wav"
+    },
+    {
+      "key": "BOOK_NEST_3",
+      "text": "Soon there was an egg in the nest.",
+      "file": "assets/audio/voice/en/book_nest_3.wav"
+    },
+    {
+      "key": "BOOK_NEST_4",
+      "text": "Crack! A little chick came out!",
+      "file": "assets/audio/voice/en/book_nest_4.wav"
+    },
+    {
+      "key": "BOOK_NEST_5",
+      "text": "The meadow filled with flowers and butterflies.",
+      "file": "assets/audio/voice/en/book_nest_5.wav"
+    },
+    {
+      "key": "BOOK_NEST_6",
+      "text": "Hello, spring! And that is the end.",
+      "file": "assets/audio/voice/en/book_nest_6.wav"
+    },
+    {
+      "key": "ECHO_LISTEN",
+      "text": "Listen to my tune.",
+      "file": "assets/audio/voice/en/echo_listen.wav"
+    },
+    {
+      "key": "ECHO_YOUR_TURN",
+      "text": "Now you play it!",
+      "file": "assets/audio/voice/en/echo_your_turn.wav"
+    },
+    {
+      "key": "ECHO_AGAIN",
+      "text": "Let's listen once more.",
+      "file": "assets/audio/voice/en/echo_again.wav"
+    },
+    {
+      "key": "ECHO_LONGER",
+      "text": "Yes! Now a longer one.",
+      "file": "assets/audio/voice/en/echo_longer.wav"
+    },
+    {
+      "key": "ECHO_DONE",
+      "text": "You are a real musician!",
+      "file": "assets/audio/voice/en/echo_done.wav"
+    },
+    {
+      "key": "WHO_PLAYS_SAY",
+      "text": "Who is playing today? Tap your friend.",
+      "file": "assets/audio/voice/en/who_plays_say.wav"
+    },
+    {
+      "key": "MEADOW_HINT",
+      "text": "Stroke your friend, or pick something to do together.",
+      "file": "assets/audio/voice/en/meadow_hint.wav"
+    },
+    {
+      "key": "PET_MISSED",
+      "text": "Hi! You're here at last!",
+      "file": "assets/audio/voice/en/pet_missed.wav"
+    },
+    {
+      "key": "PET_TICKLE",
+      "text": "Hee hee, that tickles!",
+      "file": "assets/audio/voice/en/pet_tickle.wav"
+    },
+    {
+      "key": "PET_LOVE",
+      "text": "That feels so nice!",
+      "file": "assets/audio/voice/en/pet_love.wav"
+    },
+    {
+      "key": "PET_FEED_HINT",
+      "text": "Drag a treat to your friend.",
+      "file": "assets/audio/voice/en/pet_feed_hint.wav"
+    },
+    {
+      "key": "PET_YUM",
+      "text": "Yum yum, tasty!",
+      "file": "assets/audio/voice/en/pet_yum.wav"
+    },
+    {
+      "key": "PET_FAVORITE",
+      "text": "My favourite!",
+      "file": "assets/audio/voice/en/pet_favorite.wav"
+    },
+    {
+      "key": "PET_FULL",
+      "text": "My tummy is full. Thank you!",
+      "file": "assets/audio/voice/en/pet_full.wav"
+    },
+    {
+      "key": "PET_WASH_SOAP",
+      "text": "Rub your friend with the sponge to make bubbles.",
+      "file": "assets/audio/voice/en/pet_wash_soap.wav"
+    },
+    {
+      "key": "PET_WASH_RINSE",
+      "text": "Now rinse the bubbles off with the shower.",
+      "file": "assets/audio/voice/en/pet_wash_rinse.wav"
+    },
+    {
+      "key": "PET_WASH_DONE",
+      "text": "All clean and fluffy!",
+      "file": "assets/audio/voice/en/pet_wash_done.wav"
+    },
+    {
+      "key": "PET_BALL_HINT",
+      "text": "Throw the ball with your finger.",
+      "file": "assets/audio/voice/en/pet_ball_hint.wav"
+    },
+    {
+      "key": "PET_CATCH",
+      "text": "Got it! Throw it again!",
+      "file": "assets/audio/voice/en/pet_catch.wav"
+    },
+    {
+      "key": "PET_DRESS_HINT",
+      "text": "Pick something for your friend to wear.",
+      "file": "assets/audio/voice/en/pet_dress_hint.wav"
+    },
+    {
+      "key": "PET_DRESS_NICE",
+      "text": "So pretty!",
+      "file": "assets/audio/voice/en/pet_dress_nice.wav"
+    },
+    {
+      "key": "PET_SLEEP",
+      "text": "Shh... your friend is falling asleep. Tap the sun to wake up.",
+      "file": "assets/audio/voice/en/pet_sleep.wav"
+    },
+    {
+      "key": "PET_WAKE",
+      "text": "Good morning!",
+      "file": "assets/audio/voice/en/pet_wake.wav"
     }
   ],
   "uk": [
@@ -3551,6 +4751,1206 @@
       "key": "TRACE_NUMBER_ZERO",
       "text": "Нуль",
       "file": "assets/audio/voice/uk/trace_number_zero.wav"
+    },
+    {
+      "key": "PLACE_HINT_BUILD",
+      "text": "Постав кожну частинку на своє місце.",
+      "file": "assets/audio/voice/uk/place_hint_build.wav"
+    },
+    {
+      "key": "PLACE_HINT_SORT",
+      "text": "Поклади кожну картинку туди, де їй місце.",
+      "file": "assets/audio/voice/uk/place_hint_sort.wav"
+    },
+    {
+      "key": "PLACE_HINT_SIZE",
+      "text": "Розстав від найменшого до найбільшого.",
+      "file": "assets/audio/voice/uk/place_hint_size.wav"
+    },
+    {
+      "key": "PLACE_HINT_PATTERN",
+      "text": "Що далі? Продовж ряд.",
+      "file": "assets/audio/voice/uk/place_hint_pattern.wav"
+    },
+    {
+      "key": "PLACE_HINT_COLOR",
+      "text": "Постав кожне на свій колір.",
+      "file": "assets/audio/voice/uk/place_hint_color.wav"
+    },
+    {
+      "key": "PLACE_TRY",
+      "text": "Спробуймо інше місце.",
+      "file": "assets/audio/voice/uk/place_try.wav"
+    },
+    {
+      "key": "PLACE_DONE",
+      "text": "Молодець! Усе на місці!",
+      "file": "assets/audio/voice/uk/place_done.wav"
+    },
+    {
+      "key": "HIDE_WATCH",
+      "text": "Дивись уважно!",
+      "file": "assets/audio/voice/uk/hide_watch.wav"
+    },
+    {
+      "key": "HIDE_REMEMBER",
+      "text": "Запам’ятай, хто де сховався.",
+      "file": "assets/audio/voice/uk/hide_remember.wav"
+    },
+    {
+      "key": "HIDE_FIND",
+      "text": "Де воно сховалося?",
+      "file": "assets/audio/voice/uk/hide_find.wav"
+    },
+    {
+      "key": "HIDE_FOUND",
+      "text": "Знайшли!",
+      "file": "assets/audio/voice/uk/hide_found.wav"
+    },
+    {
+      "key": "HIDE_TRY",
+      "text": "Не тут. Спробуй ще!",
+      "file": "assets/audio/voice/uk/hide_try.wav"
+    },
+    {
+      "key": "HIDE_DONE",
+      "text": "Усе знайдено!",
+      "file": "assets/audio/voice/uk/hide_done.wav"
+    },
+    {
+      "key": "GRID_HINT_NUMBER",
+      "text": "Обери колір і торкайся клітинок з його числом.",
+      "file": "assets/audio/voice/uk/grid_hint_number.wav"
+    },
+    {
+      "key": "GRID_HINT_COPY",
+      "text": "Зроби таку саму картинку, як на зразку.",
+      "file": "assets/audio/voice/uk/grid_hint_copy.wav"
+    },
+    {
+      "key": "GRID_TRY",
+      "text": "Подивись на число й обери його колір.",
+      "file": "assets/audio/voice/uk/grid_try.wav"
+    },
+    {
+      "key": "GRID_DONE",
+      "text": "Яка гарна картинка!",
+      "file": "assets/audio/voice/uk/grid_done.wav"
+    },
+    {
+      "key": "WONDER_ZONE_FARM",
+      "text": "Ферма.",
+      "file": "assets/audio/voice/uk/wonder_zone_farm.wav"
+    },
+    {
+      "key": "WONDER_ZONE_FOREST",
+      "text": "Ліс.",
+      "file": "assets/audio/voice/uk/wonder_zone_forest.wav"
+    },
+    {
+      "key": "WONDER_ZONE_FRUIT",
+      "text": "Фрукти.",
+      "file": "assets/audio/voice/uk/wonder_zone_fruit.wav"
+    },
+    {
+      "key": "WONDER_ZONE_VEGETABLES",
+      "text": "Овочі.",
+      "file": "assets/audio/voice/uk/wonder_zone_vegetables.wav"
+    },
+    {
+      "key": "WONDER_ZONE_SKY",
+      "text": "У небі.",
+      "file": "assets/audio/voice/uk/wonder_zone_sky.wav"
+    },
+    {
+      "key": "WONDER_ZONE_WATER",
+      "text": "У воді.",
+      "file": "assets/audio/voice/uk/wonder_zone_water.wav"
+    },
+    {
+      "key": "WONDER_ZONE_SUMMER",
+      "text": "Літо.",
+      "file": "assets/audio/voice/uk/wonder_zone_summer.wav"
+    },
+    {
+      "key": "WONDER_ZONE_WINTER",
+      "text": "Зима.",
+      "file": "assets/audio/voice/uk/wonder_zone_winter.wav"
+    },
+    {
+      "key": "WONDER_WORD_HEDGEHOG",
+      "text": "Їжак.",
+      "file": "assets/audio/voice/uk/wonder_word_hedgehog.wav"
+    },
+    {
+      "key": "WONDER_WORD_SQUIRREL",
+      "text": "Білочка.",
+      "file": "assets/audio/voice/uk/wonder_word_squirrel.wav"
+    },
+    {
+      "key": "WONDER_WORD_RACCOON",
+      "text": "Єнот.",
+      "file": "assets/audio/voice/uk/wonder_word_raccoon.wav"
+    },
+    {
+      "key": "WONDER_WORD_BIRD",
+      "text": "Пташка.",
+      "file": "assets/audio/voice/uk/wonder_word_bird.wav"
+    },
+    {
+      "key": "WONDER_WORD_BEE",
+      "text": "Бджілка.",
+      "file": "assets/audio/voice/uk/wonder_word_bee.wav"
+    },
+    {
+      "key": "WONDER_WORD_KITE",
+      "text": "Повітряний змій.",
+      "file": "assets/audio/voice/uk/wonder_word_kite.wav"
+    },
+    {
+      "key": "WONDER_WORD_WHALE",
+      "text": "Кит.",
+      "file": "assets/audio/voice/uk/wonder_word_whale.wav"
+    },
+    {
+      "key": "WONDER_WORD_TURTLE",
+      "text": "Черепаха.",
+      "file": "assets/audio/voice/uk/wonder_word_turtle.wav"
+    },
+    {
+      "key": "WONDER_WORD_FROG",
+      "text": "Жабка.",
+      "file": "assets/audio/voice/uk/wonder_word_frog.wav"
+    },
+    {
+      "key": "WONDER_WORD_PENGUIN",
+      "text": "Пінгвін.",
+      "file": "assets/audio/voice/uk/wonder_word_penguin.wav"
+    },
+    {
+      "key": "WONDER_WORD_SUN",
+      "text": "Сонечко.",
+      "file": "assets/audio/voice/uk/wonder_word_sun.wav"
+    },
+    {
+      "key": "WONDER_WORD_MOON",
+      "text": "Місяць.",
+      "file": "assets/audio/voice/uk/wonder_word_moon.wav"
+    },
+    {
+      "key": "WONDER_WORD_SNOWMAN",
+      "text": "Сніговик.",
+      "file": "assets/audio/voice/uk/wonder_word_snowman.wav"
+    },
+    {
+      "key": "WONDER_WORD_SLED",
+      "text": "Санчата.",
+      "file": "assets/audio/voice/uk/wonder_word_sled.wav"
+    },
+    {
+      "key": "WONDER_WORD_SNOWFLAKE",
+      "text": "Сніжинка.",
+      "file": "assets/audio/voice/uk/wonder_word_snowflake.wav"
+    },
+    {
+      "key": "WONDER_WORD_BOOTS",
+      "text": "Чобітки.",
+      "file": "assets/audio/voice/uk/wonder_word_boots.wav"
+    },
+    {
+      "key": "WONDER_WORD_ICE_CREAM",
+      "text": "Морозиво.",
+      "file": "assets/audio/voice/uk/wonder_word_ice_cream.wav"
+    },
+    {
+      "key": "WONDER_WORD_MUSHROOM",
+      "text": "Грибочок.",
+      "file": "assets/audio/voice/uk/wonder_word_mushroom.wav"
+    },
+    {
+      "key": "WONDER_WORD_PUMPKIN",
+      "text": "Гарбуз.",
+      "file": "assets/audio/voice/uk/wonder_word_pumpkin.wav"
+    },
+    {
+      "key": "WONDER_WORD_GIFT",
+      "text": "Подарунок.",
+      "file": "assets/audio/voice/uk/wonder_word_gift.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_LINE",
+      "text": "Пряма лінія.",
+      "file": "assets/audio/voice/uk/trace_shape_line.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_RAINBOW",
+      "text": "Веселка.",
+      "file": "assets/audio/voice/uk/trace_shape_rainbow.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_SMILE",
+      "text": "Усмішка.",
+      "file": "assets/audio/voice/uk/trace_shape_smile.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_ZIGZAG",
+      "text": "Зигзаг.",
+      "file": "assets/audio/voice/uk/trace_shape_zigzag.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_WAVE",
+      "text": "Хвилька.",
+      "file": "assets/audio/voice/uk/trace_shape_wave.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_CROSS",
+      "text": "Хрестик.",
+      "file": "assets/audio/voice/uk/trace_shape_cross.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_LOOPS",
+      "text": "Петельки.",
+      "file": "assets/audio/voice/uk/trace_shape_loops.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_SPIRAL",
+      "text": "Спіраль.",
+      "file": "assets/audio/voice/uk/trace_shape_spiral.wav"
+    },
+    {
+      "key": "TRACE_SHAPE_CLOUD",
+      "text": "Хмаринка.",
+      "file": "assets/audio/voice/uk/trace_shape_cloud.wav"
+    },
+    {
+      "key": "PRAISE_1",
+      "text": "Яке старання! Чудово!",
+      "file": "assets/audio/voice/uk/praise_1.wav"
+    },
+    {
+      "key": "PRAISE_2",
+      "text": "Ти не здаєшся, і все вийшло!",
+      "file": "assets/audio/voice/uk/praise_2.wav"
+    },
+    {
+      "key": "PRAISE_3",
+      "text": "Акуратна робота! Молодець!",
+      "file": "assets/audio/voice/uk/praise_3.wav"
+    },
+    {
+      "key": "PRAISE_4",
+      "text": "Ти уважно дивишся. Чудово!",
+      "file": "assets/audio/voice/uk/praise_4.wav"
+    },
+    {
+      "key": "PRAISE_5",
+      "text": "Повільно і точно. Гарно!",
+      "file": "assets/audio/voice/uk/praise_5.wav"
+    },
+    {
+      "key": "PRAISE_6",
+      "text": "Рівно і гарно!",
+      "file": "assets/audio/voice/uk/praise_6.wav"
+    },
+    {
+      "key": "PRAISE_7",
+      "text": "Ще одна спроба, і вийшло!",
+      "file": "assets/audio/voice/uk/praise_7.wav"
+    },
+    {
+      "key": "PRAISE_8",
+      "text": "Гарна думка!",
+      "file": "assets/audio/voice/uk/praise_8.wav"
+    },
+    {
+      "key": "PRAISE_9",
+      "text": "Крок за кроком. Молодець!",
+      "file": "assets/audio/voice/uk/praise_9.wav"
+    },
+    {
+      "key": "PRAISE_10",
+      "text": "Гарна спроба, і правильно!",
+      "file": "assets/audio/voice/uk/praise_10.wav"
+    },
+    {
+      "key": "RETRY_SOFT_1",
+      "text": "Подивімося ще раз.",
+      "file": "assets/audio/voice/uk/retry_soft_1.wav"
+    },
+    {
+      "key": "RETRY_SOFT_2",
+      "text": "Майже! Спробуй інше.",
+      "file": "assets/audio/voice/uk/retry_soft_2.wav"
+    },
+    {
+      "key": "RETRY_SOFT_3",
+      "text": "Не це. Подивися ще.",
+      "file": "assets/audio/voice/uk/retry_soft_3.wav"
+    },
+    {
+      "key": "RETRY_SOFT_4",
+      "text": "Гарна спроба! Ще раз?",
+      "file": "assets/audio/voice/uk/retry_soft_4.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_CAT",
+      "text": "Кіт каже: мяу!",
+      "file": "assets/audio/voice/uk/animal_say_cat.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_DOG",
+      "text": "Песик каже: гав-гав!",
+      "file": "assets/audio/voice/uk/animal_say_dog.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_COW",
+      "text": "Корова каже: му-у!",
+      "file": "assets/audio/voice/uk/animal_say_cow.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_PIG",
+      "text": "Свинка каже: хрю-хрю!",
+      "file": "assets/audio/voice/uk/animal_say_pig.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_SHEEP",
+      "text": "Овечка каже: бе-е!",
+      "file": "assets/audio/voice/uk/animal_say_sheep.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_HORSE",
+      "text": "Конячка каже: і-го-го!",
+      "file": "assets/audio/voice/uk/animal_say_horse.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_DUCK",
+      "text": "Качечка каже: кря-кря!",
+      "file": "assets/audio/voice/uk/animal_say_duck.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_CHICKEN",
+      "text": "Курочка каже: ко-ко-ко!",
+      "file": "assets/audio/voice/uk/animal_say_chicken.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_RABBIT",
+      "text": "Зайчик нюхає: нюх-нюх!",
+      "file": "assets/audio/voice/uk/animal_say_rabbit.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_BEAR",
+      "text": "Ведмідь гарчить!",
+      "file": "assets/audio/voice/uk/animal_say_bear.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_LION",
+      "text": "Лев гарчить: р-р-р!",
+      "file": "assets/audio/voice/uk/animal_say_lion.wav"
+    },
+    {
+      "key": "ANIMAL_SAY_ELEPHANT",
+      "text": "Слон сурмить: ту-ру-ру!",
+      "file": "assets/audio/voice/uk/animal_say_elephant.wav"
+    },
+    {
+      "key": "STICKERS_TITLE",
+      "text": "Мої наліпки",
+      "file": "assets/audio/voice/uk/stickers_title.wav"
+    },
+    {
+      "key": "STICKER_NEW",
+      "text": "У тебе нова наліпка!",
+      "file": "assets/audio/voice/uk/sticker_new.wav"
+    },
+    {
+      "key": "STICKERS_LOCKED",
+      "text": "Зіграй у цю гру, і наліпка буде твоя.",
+      "file": "assets/audio/voice/uk/stickers_locked.wav"
+    },
+    {
+      "key": "FIRST_SOUND_TITLE",
+      "text": "Звукова галявина",
+      "file": "assets/audio/voice/uk/first_sound_title.wav"
+    },
+    {
+      "key": "FIRST_SOUND_ASK",
+      "text": "Знайди малюнок, що починається з того ж звуку, що й",
+      "file": "assets/audio/voice/uk/first_sound_ask.wav"
+    },
+    {
+      "key": "FIRST_SOUND_DONE",
+      "text": "Ти чуєш перші звуки!",
+      "file": "assets/audio/voice/uk/first_sound_done.wav"
+    },
+    {
+      "key": "CLAPS_TITLE",
+      "text": "Плескаємо склади",
+      "file": "assets/audio/voice/uk/claps_title.wav"
+    },
+    {
+      "key": "CLAPS_ASK",
+      "text": "Стукни в барабан на кожен склад цього слова.",
+      "file": "assets/audio/voice/uk/claps_ask.wav"
+    },
+    {
+      "key": "CLAPS_LISTEN",
+      "text": "Послухай і порахуй разом із барабаном.",
+      "file": "assets/audio/voice/uk/claps_listen.wav"
+    },
+    {
+      "key": "CLAPS_DONE",
+      "text": "Чудово стукаєш!",
+      "file": "assets/audio/voice/uk/claps_done.wav"
+    },
+    {
+      "key": "PATTERN_TITLE",
+      "text": "Що далі?",
+      "file": "assets/audio/voice/uk/pattern_title.wav"
+    },
+    {
+      "key": "PATTERN_ASK",
+      "text": "Що буде далі? Продовж візерунок.",
+      "file": "assets/audio/voice/uk/pattern_ask.wav"
+    },
+    {
+      "key": "PATTERN_DONE",
+      "text": "Усі візерунки складено!",
+      "file": "assets/audio/voice/uk/pattern_done.wav"
+    },
+    {
+      "key": "SEQ_TITLE",
+      "text": "Що спочатку?",
+      "file": "assets/audio/voice/uk/seq_title.wav"
+    },
+    {
+      "key": "SEQ_ASK",
+      "text": "Що буває спочатку? Натискай малюнки по порядку.",
+      "file": "assets/audio/voice/uk/seq_ask.wav"
+    },
+    {
+      "key": "SEQ_DONE",
+      "text": "Усі історії складено!",
+      "file": "assets/audio/voice/uk/seq_done.wav"
+    },
+    {
+      "key": "SEQ_STORY_PLANT",
+      "text": "Спочатку насінинка, потім паросток, а потім квітка!",
+      "file": "assets/audio/voice/uk/seq_story_plant.wav"
+    },
+    {
+      "key": "SEQ_STORY_SNOWMAN",
+      "text": "Одна грудка, дві грудки, і ось сніговик!",
+      "file": "assets/audio/voice/uk/seq_story_snowman.wav"
+    },
+    {
+      "key": "SEQ_STORY_DAY",
+      "text": "Ранок, день, вечір і ніч!",
+      "file": "assets/audio/voice/uk/seq_story_day.wav"
+    },
+    {
+      "key": "SEQ_STORY_ICECREAM",
+      "text": "Три кульки, дві, одна, і все. Смакота!",
+      "file": "assets/audio/voice/uk/seq_story_icecream.wav"
+    },
+    {
+      "key": "SEQ_STORY_EGG",
+      "text": "Яйце тріснуло, і вилупилося курчатко!",
+      "file": "assets/audio/voice/uk/seq_story_egg.wav"
+    },
+    {
+      "key": "SEQ_STORY_BALLOON",
+      "text": "Дмухаємо, і кулька стає дедалі більшою!",
+      "file": "assets/audio/voice/uk/seq_story_balloon.wav"
+    },
+    {
+      "key": "SEQ_STORY_CAKE",
+      "text": "Задмухнули свічку, відрізали шматочок, і все з’їли!",
+      "file": "assets/audio/voice/uk/seq_story_cake.wav"
+    },
+    {
+      "key": "MOVE_TITLE",
+      "text": "Рухайся з лисичкою",
+      "file": "assets/audio/voice/uk/move_title.wav"
+    },
+    {
+      "key": "MOVE_INTRO",
+      "text": "Рухаймося! Встань і роби, як я покажу.",
+      "file": "assets/audio/voice/uk/move_intro.wav"
+    },
+    {
+      "key": "MOVE_JUMP",
+      "text": "Стрибай, як зайчик! Стриб, стриб!",
+      "file": "assets/audio/voice/uk/move_jump.wav"
+    },
+    {
+      "key": "MOVE_STRETCH",
+      "text": "Потягнися вгору, як високе дерево!",
+      "file": "assets/audio/voice/uk/move_stretch.wav"
+    },
+    {
+      "key": "MOVE_STOMP",
+      "text": "Тупай, як великий слон!",
+      "file": "assets/audio/voice/uk/move_stomp.wav"
+    },
+    {
+      "key": "MOVE_FLAP",
+      "text": "Махай крильцями, як качечка!",
+      "file": "assets/audio/voice/uk/move_flap.wav"
+    },
+    {
+      "key": "MOVE_SPIN",
+      "text": "Покружляй повільно, як листочок!",
+      "file": "assets/audio/voice/uk/move_spin.wav"
+    },
+    {
+      "key": "MOVE_REST",
+      "text": "А тепер згорнися й відпочинь, як котик.",
+      "file": "assets/audio/voice/uk/move_rest.wav"
+    },
+    {
+      "key": "MOVE_DONE",
+      "text": "Чудово порухалися! Молодець!",
+      "file": "assets/audio/voice/uk/move_done.wav"
+    },
+    {
+      "key": "BREATHE_TITLE",
+      "text": "Дихаємо з кулькою",
+      "file": "assets/audio/voice/uk/breathe_title.wav"
+    },
+    {
+      "key": "BREATHE_INTRO",
+      "text": "Подихаймо повільно разом. Натисни кнопку старту.",
+      "file": "assets/audio/voice/uk/breathe_intro.wav"
+    },
+    {
+      "key": "BREATHE_IN",
+      "text": "Повільно вдихай носиком.",
+      "file": "assets/audio/voice/uk/breathe_in.wav"
+    },
+    {
+      "key": "BREATHE_OUT",
+      "text": "А тепер повільно видихай.",
+      "file": "assets/audio/voice/uk/breathe_out.wav"
+    },
+    {
+      "key": "BREATHE_DONE",
+      "text": "Спокійно й затишно. Молодець!",
+      "file": "assets/audio/voice/uk/breathe_done.wav"
+    },
+    {
+      "key": "REST_TIME",
+      "text": "Час трохи відпочити. Пограємо потім!",
+      "file": "assets/audio/voice/uk/rest_time.wav"
+    },
+    {
+      "key": "FEEL_TITLE",
+      "text": "Як почуваються друзі?",
+      "file": "assets/audio/voice/uk/feel_title.wav"
+    },
+    {
+      "key": "FEEL_FIND_HAPPY",
+      "text": "Знайди, хто радіє.",
+      "file": "assets/audio/voice/uk/feel_find_happy.wav"
+    },
+    {
+      "key": "FEEL_FIND_SAD",
+      "text": "Знайди, кому сумно.",
+      "file": "assets/audio/voice/uk/feel_find_sad.wav"
+    },
+    {
+      "key": "FEEL_FIND_ANGRY",
+      "text": "Знайди, хто сердиться.",
+      "file": "assets/audio/voice/uk/feel_find_angry.wav"
+    },
+    {
+      "key": "FEEL_FIND_SCARED",
+      "text": "Знайди, кому страшно.",
+      "file": "assets/audio/voice/uk/feel_find_scared.wav"
+    },
+    {
+      "key": "FEEL_FIND_SURPRISED",
+      "text": "Знайди, хто дивується.",
+      "file": "assets/audio/voice/uk/feel_find_surprised.wav"
+    },
+    {
+      "key": "FEEL_FIND_SLEEPY",
+      "text": "Знайди, хто хоче спати.",
+      "file": "assets/audio/voice/uk/feel_find_sleepy.wav"
+    },
+    {
+      "key": "FEEL_NAME_HAPPY",
+      "text": "Цей друг радіє!",
+      "file": "assets/audio/voice/uk/feel_name_happy.wav"
+    },
+    {
+      "key": "FEEL_NAME_SAD",
+      "text": "Цьому другові сумно.",
+      "file": "assets/audio/voice/uk/feel_name_sad.wav"
+    },
+    {
+      "key": "FEEL_NAME_ANGRY",
+      "text": "Цей друг сердиться!",
+      "file": "assets/audio/voice/uk/feel_name_angry.wav"
+    },
+    {
+      "key": "FEEL_NAME_SCARED",
+      "text": "Цьому другові страшно.",
+      "file": "assets/audio/voice/uk/feel_name_scared.wav"
+    },
+    {
+      "key": "FEEL_NAME_SURPRISED",
+      "text": "Цей друг дивується!",
+      "file": "assets/audio/voice/uk/feel_name_surprised.wav"
+    },
+    {
+      "key": "FEEL_NAME_SLEEPY",
+      "text": "Цей друг хоче спати.",
+      "file": "assets/audio/voice/uk/feel_name_sleepy.wav"
+    },
+    {
+      "key": "FEEL_HELP_SAD",
+      "text": "Коли комусь сумно, допомагають обійми.",
+      "file": "assets/audio/voice/uk/feel_help_sad.wav"
+    },
+    {
+      "key": "FEEL_HELP_SCARED",
+      "text": "Коли страшно, тримаємося за руки. Ти в безпеці.",
+      "file": "assets/audio/voice/uk/feel_help_scared.wav"
+    },
+    {
+      "key": "FEEL_HELP_ANGRY",
+      "text": "Коли сердимося, дихаємо повільно: вдих і видих.",
+      "file": "assets/audio/voice/uk/feel_help_angry.wav"
+    },
+    {
+      "key": "FEEL_STORY_ICECREAM",
+      "text": "У зайчика впало морозиво. Як почувається зайчик?",
+      "file": "assets/audio/voice/uk/feel_story_icecream.wav"
+    },
+    {
+      "key": "FEEL_STORY_GIFT",
+      "text": "Котик отримав подарунок! Як почувається котик?",
+      "file": "assets/audio/voice/uk/feel_story_gift.wav"
+    },
+    {
+      "key": "FEEL_STORY_THUNDER",
+      "text": "Бах! Гучний грім! Як почувається песик?",
+      "file": "assets/audio/voice/uk/feel_story_thunder.wav"
+    },
+    {
+      "key": "FEEL_STORY_TOY",
+      "text": "Хтось забрав у ведмедика іграшку. Як почувається ведмедик?",
+      "file": "assets/audio/voice/uk/feel_story_toy.wav"
+    },
+    {
+      "key": "FEEL_STORY_POP",
+      "text": "Бах! Кулька лопнула. Як почувається качечка?",
+      "file": "assets/audio/voice/uk/feel_story_pop.wav"
+    },
+    {
+      "key": "FEEL_STORY_NIGHT",
+      "text": "Уже пізній вечір. Як почувається свинка?",
+      "file": "assets/audio/voice/uk/feel_story_night.wav"
+    },
+    {
+      "key": "FEEL_DONE",
+      "text": "Ти так добре розумієш почуття!",
+      "file": "assets/audio/voice/uk/feel_done.wav"
+    },
+    {
+      "key": "BOOKS_TITLE",
+      "text": "Книжки лисички",
+      "file": "assets/audio/voice/uk/books_title.wav"
+    },
+    {
+      "key": "BOOKS_PICK",
+      "text": "Обери книжку, і почитаймо разом!",
+      "file": "assets/audio/voice/uk/books_pick.wav"
+    },
+    {
+      "key": "BOOKS_END",
+      "text": "Кінець. Почитаємо ще одну?",
+      "file": "assets/audio/voice/uk/books_end.wav"
+    },
+    {
+      "key": "BOOK_RAIN_1",
+      "text": "Одного сонячного ранку лисичка пішла гуляти.",
+      "file": "assets/audio/voice/uk/book_rain_1.wav"
+    },
+    {
+      "key": "BOOK_RAIN_2",
+      "text": "Аж ось припливла велика хмара, і пішов дощ.",
+      "file": "assets/audio/voice/uk/book_rain_2.wav"
+    },
+    {
+      "key": "BOOK_RAIN_3",
+      "text": "Кап-кап! Лисичка розкрила парасольку.",
+      "file": "assets/audio/voice/uk/book_rain_3.wav"
+    },
+    {
+      "key": "BOOK_RAIN_4",
+      "text": "Хлюп! У великих чоботах можна стрибати по калюжах!",
+      "file": "assets/audio/voice/uk/book_rain_4.wav"
+    },
+    {
+      "key": "BOOK_RAIN_5",
+      "text": "Дощ закінчився, і з’явилася веселка!",
+      "file": "assets/audio/voice/uk/book_rain_5.wav"
+    },
+    {
+      "key": "BOOK_RAIN_6",
+      "text": "Яка гарна прогулянка! Кінець.",
+      "file": "assets/audio/voice/uk/book_rain_6.wav"
+    },
+    {
+      "key": "BOOK_SEED_1",
+      "text": "У землі спала маленька насінинка.",
+      "file": "assets/audio/voice/uk/book_seed_1.wav"
+    },
+    {
+      "key": "BOOK_SEED_2",
+      "text": "Дощик дав їй попити.",
+      "file": "assets/audio/voice/uk/book_seed_2.wav"
+    },
+    {
+      "key": "BOOK_SEED_3",
+      "text": "Сонечко її зігріло.",
+      "file": "assets/audio/voice/uk/book_seed_3.wav"
+    },
+    {
+      "key": "BOOK_SEED_4",
+      "text": "Дивись! З’явився крихітний паросток!",
+      "file": "assets/audio/voice/uk/book_seed_4.wav"
+    },
+    {
+      "key": "BOOK_SEED_5",
+      "text": "Виросла квітка, і прилетіла бджілка привітатися.",
+      "file": "assets/audio/voice/uk/book_seed_5.wav"
+    },
+    {
+      "key": "BOOK_SEED_6",
+      "text": "Дякуємо, дощику й сонечку! Кінець.",
+      "file": "assets/audio/voice/uk/book_seed_6.wav"
+    },
+    {
+      "key": "BOOK_PARTY_1",
+      "text": "Сьогодні в лисички день народження! Що ж у коробці?",
+      "file": "assets/audio/voice/uk/book_party_1.wav"
+    },
+    {
+      "key": "BOOK_PARTY_2",
+      "text": "Прийшли друзі: котик, песик і качечка.",
+      "file": "assets/audio/voice/uk/book_party_2.wav"
+    },
+    {
+      "key": "BOOK_PARTY_3",
+      "text": "Вони надули великі кульки.",
+      "file": "assets/audio/voice/uk/book_party_3.wav"
+    },
+    {
+      "key": "BOOK_PARTY_4",
+      "text": "Ось торт зі свічкою.",
+      "file": "assets/audio/voice/uk/book_party_4.wav"
+    },
+    {
+      "key": "BOOK_PARTY_5",
+      "text": "Загадай бажання і дмухай!",
+      "file": "assets/audio/voice/uk/book_party_5.wav"
+    },
+    {
+      "key": "BOOK_PARTY_6",
+      "text": "З днем народження, лисичко! Кінець.",
+      "file": "assets/audio/voice/uk/book_party_6.wav"
+    },
+    {
+      "key": "FRIEND_TITLE",
+      "text": "Придумай друга",
+      "file": "assets/audio/voice/uk/friend_title.wav"
+    },
+    {
+      "key": "FRIEND_HINT",
+      "text": "Обери звірятко, колір і прикрасу.",
+      "file": "assets/audio/voice/uk/friend_hint.wav"
+    },
+    {
+      "key": "FRIEND_INTRO",
+      "text": "Придумаймо нового друга!",
+      "file": "assets/audio/voice/uk/friend_intro.wav"
+    },
+    {
+      "key": "FRIEND_HELLO",
+      "text": "Привіт! Давай дружити!",
+      "file": "assets/audio/voice/uk/friend_hello.wav"
+    },
+    {
+      "key": "MAP_SAY_ALL",
+      "text": "Усі наші ігри",
+      "file": "assets/audio/voice/uk/map_say_all.wav"
+    },
+    {
+      "key": "MAP_SAY_WORDS",
+      "text": "Ігри з англійськими словами",
+      "file": "assets/audio/voice/uk/map_say_words.wav"
+    },
+    {
+      "key": "MAP_SAY_LETTERS",
+      "text": "Букви, звуки й числа",
+      "file": "assets/audio/voice/uk/map_say_letters.wav"
+    },
+    {
+      "key": "MAP_SAY_THINKING",
+      "text": "Ігри, де треба подумати",
+      "file": "assets/audio/voice/uk/map_say_thinking.wav"
+    },
+    {
+      "key": "MAP_SAY_CREATING",
+      "text": "Творимо разом",
+      "file": "assets/audio/voice/uk/map_say_creating.wav"
+    },
+    {
+      "key": "LEVEL_UP_WORDS",
+      "text": "Ти вже чудово знаєш слова!",
+      "file": "assets/audio/voice/uk/level_up_words.wav"
+    },
+    {
+      "key": "LEVEL_UP_LETTERS",
+      "text": "Ти вже чудово знаєш букви й звуки!",
+      "file": "assets/audio/voice/uk/level_up_letters.wav"
+    },
+    {
+      "key": "LEVEL_UP_NUMBERS",
+      "text": "Ти вже чудово рахуєш!",
+      "file": "assets/audio/voice/uk/level_up_numbers.wav"
+    },
+    {
+      "key": "LEVEL_UP_LOGIC",
+      "text": "Ти так кмітливо міркуєш!",
+      "file": "assets/audio/voice/uk/level_up_logic.wav"
+    },
+    {
+      "key": "LEVEL_UP_MEMORY",
+      "text": "У тебе чудова пам'ять!",
+      "file": "assets/audio/voice/uk/level_up_memory.wav"
+    },
+    {
+      "key": "LEVEL_UP_CREATIVE",
+      "text": "Ти так гарно твориш!",
+      "file": "assets/audio/voice/uk/level_up_creative.wav"
+    },
+    {
+      "key": "LEVEL_UP_MORE",
+      "text": "Тепер ігри будуть трохи цікавіші.",
+      "file": "assets/audio/voice/uk/level_up_more.wav"
+    },
+    {
+      "key": "DAILY_TITLE",
+      "text": "Стежинка дня",
+      "file": "assets/audio/voice/uk/daily_title.wav"
+    },
+    {
+      "key": "DAILY_HELLO",
+      "text": "Привіт! Ось наша стежинка на сьогодні. Ходімо?",
+      "file": "assets/audio/voice/uk/daily_hello.wav"
+    },
+    {
+      "key": "DAILY_NEXT",
+      "text": "Чудово! Ходімо до наступного камінчика.",
+      "file": "assets/audio/voice/uk/daily_next.wav"
+    },
+    {
+      "key": "DAILY_SWAP",
+      "text": "Добре, пограймо в щось інше.",
+      "file": "assets/audio/voice/uk/daily_swap.wav"
+    },
+    {
+      "key": "DAILY_OPEN_SURPRISE",
+      "text": "Ми пройшли всю стежинку! Відкривай сюрприз!",
+      "file": "assets/audio/voice/uk/daily_open_surprise.wav"
+    },
+    {
+      "key": "DAILY_SURPRISE",
+      "text": "Подивись, що з’явилося на нашій галявині!",
+      "file": "assets/audio/voice/uk/daily_surprise.wav"
+    },
+    {
+      "key": "BREAK_TITLE",
+      "text": "Перерва",
+      "file": "assets/audio/voice/uk/break_title.wav"
+    },
+    {
+      "key": "BREAK_HELLO",
+      "text": "Час на перерву! Порухаємося чи подихаємо?",
+      "file": "assets/audio/voice/uk/break_hello.wav"
+    },
+    {
+      "key": "MAP_SAY_NUMBERS",
+      "text": "Числа й форми",
+      "file": "assets/audio/voice/uk/map_say_numbers.wav"
+    },
+    {
+      "key": "DAILY_ALL_DONE",
+      "text": "На сьогодні стежинку пройдено. До завтра!",
+      "file": "assets/audio/voice/uk/daily_all_done.wav"
+    },
+    {
+      "key": "CLOTHES_SCARVES",
+      "text": "Шарфи",
+      "file": "assets/audio/voice/uk/clothes_scarves.wav"
+    },
+    {
+      "key": "CLOTHES_BOOTS",
+      "text": "Чобітки",
+      "file": "assets/audio/voice/uk/clothes_boots.wav"
+    },
+    {
+      "key": "CLOTHES_HINT",
+      "text": "Поклади кожну річ поруч із такою самою",
+      "file": "assets/audio/voice/uk/clothes_hint.wav"
+    },
+    {
+      "key": "CLOTHES_RETRY",
+      "text": "Пошукай такий самий колір і візерунок",
+      "file": "assets/audio/voice/uk/clothes_retry.wav"
+    },
+    {
+      "key": "CLOTHES_DONE",
+      "text": "Усі пари зібрано!",
+      "file": "assets/audio/voice/uk/clothes_done.wav"
+    },
+    {
+      "key": "TRAIL_BEE",
+      "text": "Бджілка",
+      "file": "assets/audio/voice/uk/trail_bee.wav"
+    },
+    {
+      "key": "TRAIL_FROG",
+      "text": "Жабка",
+      "file": "assets/audio/voice/uk/trail_frog.wav"
+    },
+    {
+      "key": "TRAIL_BUTTERFLY",
+      "text": "Метелик",
+      "file": "assets/audio/voice/uk/trail_butterfly.wav"
+    },
+    {
+      "key": "TRAIL_HINT",
+      "text": "Почни біля друга й веди пальцем по крапках",
+      "file": "assets/audio/voice/uk/trail_hint.wav"
+    },
+    {
+      "key": "TRAIL_RESUME",
+      "text": "Продовж із останньої пройденої крапки",
+      "file": "assets/audio/voice/uk/trail_resume.wav"
+    },
+    {
+      "key": "TRAIL_DONE",
+      "text": "Друг дістався до мети!",
+      "file": "assets/audio/voice/uk/trail_done.wav"
+    },
+    {
+      "key": "BOOK_SNOW_1",
+      "text": "Одного зимового ранку на галявину тихо падав сніг.",
+      "file": "assets/audio/voice/uk/book_snow_1.wav"
+    },
+    {
+      "key": "BOOK_SNOW_2",
+      "text": "Лисичка скачала велику снігову грудку, а потім ще одну.",
+      "file": "assets/audio/voice/uk/book_snow_2.wav"
+    },
+    {
+      "key": "BOOK_SNOW_3",
+      "text": "Морквяний ніс і тепла шапка. Привіт, сніговику!",
+      "file": "assets/audio/voice/uk/book_snow_3.wav"
+    },
+    {
+      "key": "BOOK_SNOW_4",
+      "text": "Ух! Лисичка з’їхала з гірки на санчатах.",
+      "file": "assets/audio/voice/uk/book_snow_4.wav"
+    },
+    {
+      "key": "BOOK_SNOW_5",
+      "text": "Пограти прийшов і маленький пінгвін.",
+      "file": "assets/audio/voice/uk/book_snow_5.wav"
+    },
+    {
+      "key": "BOOK_SNOW_6",
+      "text": "Увечері засвітилися зірочки. На добраніч! Кінець.",
+      "file": "assets/audio/voice/uk/book_snow_6.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_1",
+      "text": "Прийшла осінь, і листя стало червоним і жовтим.",
+      "file": "assets/audio/voice/uk/book_autumn_1.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_2",
+      "text": "Маленький їжачок шукав, що б поїсти.",
+      "file": "assets/audio/voice/uk/book_autumn_2.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_3",
+      "text": "Дивись! Під деревом гриби.",
+      "file": "assets/audio/voice/uk/book_autumn_3.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_4",
+      "text": "Білочка поділилася з ним горішками.",
+      "file": "assets/audio/voice/uk/book_autumn_4.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_5",
+      "text": "Кошик повний: гарбуз, яблука й горішки!",
+      "file": "assets/audio/voice/uk/book_autumn_5.wav"
+    },
+    {
+      "key": "BOOK_AUTUMN_6",
+      "text": "Їжачок зробив собі м’яку постіль із листя. Кінець.",
+      "file": "assets/audio/voice/uk/book_autumn_6.wav"
+    },
+    {
+      "key": "BOOK_NEST_1",
+      "text": "Навесні маленька пташка повернулася додому.",
+      "file": "assets/audio/voice/uk/book_nest_1.wav"
+    },
+    {
+      "key": "BOOK_NEST_2",
+      "text": "Вона збудувала гніздечко з гілочок.",
+      "file": "assets/audio/voice/uk/book_nest_2.wav"
+    },
+    {
+      "key": "BOOK_NEST_3",
+      "text": "Незабаром у гніздечку з’явилося яєчко.",
+      "file": "assets/audio/voice/uk/book_nest_3.wav"
+    },
+    {
+      "key": "BOOK_NEST_4",
+      "text": "Трісь! Вилупилося маленьке пташеня!",
+      "file": "assets/audio/voice/uk/book_nest_4.wav"
+    },
+    {
+      "key": "BOOK_NEST_5",
+      "text": "Галявина наповнилася квітами й метеликами.",
+      "file": "assets/audio/voice/uk/book_nest_5.wav"
+    },
+    {
+      "key": "BOOK_NEST_6",
+      "text": "Привіт, весно! Кінець.",
+      "file": "assets/audio/voice/uk/book_nest_6.wav"
+    },
+    {
+      "key": "ECHO_LISTEN",
+      "text": "Послухай мою мелодію.",
+      "file": "assets/audio/voice/uk/echo_listen.wav"
+    },
+    {
+      "key": "ECHO_YOUR_TURN",
+      "text": "Тепер зіграй ти!",
+      "file": "assets/audio/voice/uk/echo_your_turn.wav"
+    },
+    {
+      "key": "ECHO_AGAIN",
+      "text": "Послухаймо ще раз.",
+      "file": "assets/audio/voice/uk/echo_again.wav"
+    },
+    {
+      "key": "ECHO_LONGER",
+      "text": "Так! А тепер довша.",
+      "file": "assets/audio/voice/uk/echo_longer.wav"
+    },
+    {
+      "key": "ECHO_DONE",
+      "text": "Ти справжній музикант!",
+      "file": "assets/audio/voice/uk/echo_done.wav"
+    },
+    {
+      "key": "WHO_PLAYS_SAY",
+      "text": "Хто сьогодні грає? Торкнися свого друга.",
+      "file": "assets/audio/voice/uk/who_plays_say.wav"
+    },
+    {
+      "key": "MEADOW_HINT",
+      "text": "Погладь друга або вибери, що робитимемо разом.",
+      "file": "assets/audio/voice/uk/meadow_hint.wav"
+    },
+    {
+      "key": "PET_MISSED",
+      "text": "Привіт! Нарешті ти тут!",
+      "file": "assets/audio/voice/uk/pet_missed.wav"
+    },
+    {
+      "key": "PET_TICKLE",
+      "text": "Хі-хі, лоскотно!",
+      "file": "assets/audio/voice/uk/pet_tickle.wav"
+    },
+    {
+      "key": "PET_LOVE",
+      "text": "Як приємно!",
+      "file": "assets/audio/voice/uk/pet_love.wav"
+    },
+    {
+      "key": "PET_FEED_HINT",
+      "text": "Перетягни смаколик до друга.",
+      "file": "assets/audio/voice/uk/pet_feed_hint.wav"
+    },
+    {
+      "key": "PET_YUM",
+      "text": "Ням-ням, смачно!",
+      "file": "assets/audio/voice/uk/pet_yum.wav"
+    },
+    {
+      "key": "PET_FAVORITE",
+      "text": "Моє найулюбленіше!",
+      "file": "assets/audio/voice/uk/pet_favorite.wav"
+    },
+    {
+      "key": "PET_FULL",
+      "text": "Животик повний. Дякую!",
+      "file": "assets/audio/voice/uk/pet_full.wav"
+    },
+    {
+      "key": "PET_WASH_SOAP",
+      "text": "Потри друга губкою, щоб була піна.",
+      "file": "assets/audio/voice/uk/pet_wash_soap.wav"
+    },
+    {
+      "key": "PET_WASH_RINSE",
+      "text": "Тепер змий піну душем.",
+      "file": "assets/audio/voice/uk/pet_wash_rinse.wav"
+    },
+    {
+      "key": "PET_WASH_DONE",
+      "text": "Чисто й пухнасто!",
+      "file": "assets/audio/voice/uk/pet_wash_done.wav"
+    },
+    {
+      "key": "PET_BALL_HINT",
+      "text": "Кинь м’ячик пальцем.",
+      "file": "assets/audio/voice/uk/pet_ball_hint.wav"
+    },
+    {
+      "key": "PET_CATCH",
+      "text": "Є! Кидай ще!",
+      "file": "assets/audio/voice/uk/pet_catch.wav"
+    },
+    {
+      "key": "PET_DRESS_HINT",
+      "text": "Вибери, що вдягнути другові.",
+      "file": "assets/audio/voice/uk/pet_dress_hint.wav"
+    },
+    {
+      "key": "PET_DRESS_NICE",
+      "text": "Яка краса!",
+      "file": "assets/audio/voice/uk/pet_dress_nice.wav"
+    },
+    {
+      "key": "PET_SLEEP",
+      "text": "Тсс... друг засинає. Торкнися сонечка, щоб розбудити.",
+      "file": "assets/audio/voice/uk/pet_sleep.wav"
+    },
+    {
+      "key": "PET_WAKE",
+      "text": "Доброго ранку!",
+      "file": "assets/audio/voice/uk/pet_wake.wav"
     }
   ]
 }

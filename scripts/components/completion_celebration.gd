@@ -106,6 +106,8 @@ func pop_balloon(index: int) -> void:
 	pops.append({"point":balloons[index].global_position+balloons[index].balloon_rect().get_center()-global_position,"age":0.0,"color":COLORS[index]})
 	get_child(1).queue_redraw()
 	AudioManager.play_sfx("balloon_pop")
+	if pops.size()==1:
+		AudioManager.play_sfx("confetti")
 	_update_counter()
 	if popped.size()==balloons.size():
 		finished=true

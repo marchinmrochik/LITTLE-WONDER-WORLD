@@ -24,12 +24,17 @@ func _ready() -> void:
 	add_child(body)
 	body.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var top := UiKit.row(12);body.add_child(top)
-	var title := UiKit.label("BALLOONS_TITLE",28,UiKit.GREEN);top.add_child(title);top.add_child(UiKit.spacer())
+	var title := UiKit.title("BALLOONS_TITLE");top.add_child(title)
 	mode_buttons[false]=UiKit.button("BALLOON_FREE",start_mode.bind(false),UiKit.MINT);mode_buttons[true]=UiKit.button("BALLOON_CHALLENGE",start_mode.bind(true),UiKit.CREAM)
-	for button: ChildButton in mode_buttons.values():button.custom_minimum_size.y=52;button.add_theme_font_size_override("font_size",21);top.add_child(button)
-	var info := UiKit.row(8);body.add_child(info)
-	mode_hint=UiKit.label("BALLOONS_HINT",20,UiKit.MUTED);mode_hint.size_flags_horizontal=Control.SIZE_EXPAND_FILL;mode_hint.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART;info.add_child(mode_hint)
-	counter=UiKit.label("",22,UiKit.GREEN);counter.horizontal_alignment=HORIZONTAL_ALIGNMENT_RIGHT;info.add_child(counter)
+	for button: ChildButton in mode_buttons.values():
+		button.custom_minimum_size.y = 48
+		button.add_theme_font_size_override("font_size", 21)
+		for style: String in ["normal", "hover", "pressed"]:
+			button.add_theme_stylebox_override(style, UiKit.panel(UiKit.CREAM, 18, 8))
+		top.add_child(button)
+
+	mode_hint=UiKit.label("BALLOONS_HINT",20,UiKit.MUTED);mode_hint.size_flags_horizontal=Control.SIZE_EXPAND_FILL;mode_hint.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART;top.add_child(mode_hint);top.move_child(mode_hint,1);mode_hint.size_flags_vertical=Control.SIZE_SHRINK_CENTER
+	counter=UiKit.label("",22,UiKit.GREEN);counter.horizontal_alignment=HORIZONTAL_ALIGNMENT_RIGHT;top.add_child(counter);counter.size_flags_vertical=Control.SIZE_SHRINK_CENTER
 	area.size_flags_vertical=Control.SIZE_EXPAND_FILL
 	area.custom_minimum_size=Vector2(600,240)
 	area.clip_contents=true
@@ -61,7 +66,7 @@ func spawn(index: int,initial: bool=false) -> void:
 	balloon.queue_redraw()
 
 func new_set() -> void:
-	generation+=1;popped=0;remaining=60;age=0;round_over=false;run_difficulty=SettingsManager.values.difficulty
+	generation+=1;popped=0;remaining=60;age=0;round_over=false;run_difficulty=SkillLevels.difficulty()
 	if is_instance_valid(result_panel):result_panel.queue_free()
 	for i: int in range(balloons.size()):
 		if not timed or i<4:spawn(i,true)
@@ -96,7 +101,7 @@ func _process(delta: float) -> void:
 			balloon.queue_redraw()
 			if flight.wait<=0.0:spawn(i)
 			continue
-		var pace: float=1.0 if not timed else (.85+minf(1.0,age/60.0)*.65)*{"easy":.85,"normal":1.0,"advanced":1.15}[run_difficulty]
+		var pace: float=1.0 if not timed else (.85+minf(1.0,age/60.0)*.65)*{"easy":.85,"normal":1.0,"advanced":1.15,"expert":1.3}[run_difficulty]
 		flight.y-=flight.speed*delta*pace
 		var sway := 0.0 if SettingsManager.values.reduced_motion else sin(age*1.1+flight.phase)*12.0
 		balloon.position=Vector2(clampf(flight.x+sway,0.0,maxf(0.0,area.size.x-balloon.size.x)),flight.y)
@@ -131,7 +136,7 @@ func start_mode(challenge: bool) -> void:
 	if overlay_paused or focus_paused:return
 	timed=challenge
 	mode_hint.text=LocalizationManager.text("BALLOON_HINT_CHALLENGE" if timed else "BALLOONS_HINT")
-	for mode: bool in mode_buttons:mode_buttons[mode].add_theme_stylebox_override("normal",UiKit.panel(UiKit.MINT if mode==timed else UiKit.CREAM,18,12))
+	for mode: bool in mode_buttons:mode_buttons[mode].add_theme_stylebox_override("normal",UiKit.panel(UiKit.MINT if mode==timed else UiKit.CREAM,18,8))
 	new_set()
 func update_counter() -> void:
 	counter.text="● "+str(popped)
@@ -151,5 +156,6 @@ func finish_challenge() -> void:
 	var table := UiKit.column(4);table.size_flags_horizontal=Control.SIZE_EXPAND_FILL;table_scroll.add_child(table)
 	for i: int in range(rows.size()):table.add_child(UiKit.label(str(i+1)+".  "+str(int(rows[i].score)),22))
 	if not saved:column.add_child(UiKit.label("BALLOON_SAVE_ERROR",19))
+	ProgressManager.record_creation("balloons")
 	var actions := UiKit.row(10);column.add_child(actions);actions.add_child(UiKit.button("ANIMALS_REPLAY",new_set,UiKit.MINT,"replay"));actions.add_child(UiKit.button("BALLOON_FREE",start_mode.bind(false),UiKit.CREAM))
 	AudioManager.play_sfx("sparkle")

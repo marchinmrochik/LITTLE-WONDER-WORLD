@@ -4,7 +4,7 @@ static var storage_path := "user://balloon_records.json"
 static func valid(value: Dictionary) -> bool:
  if value.get("version")!=1 or not value.get("runs") is Array or value.runs.size()>30:return false
  for row: Variant in value.runs:
-  if not row is Dictionary or row.get("difficulty","") not in ["easy","normal","advanced"]:return false
+  if not row is Dictionary or row.get("difficulty","") not in ["easy","normal","advanced","expert"]:return false
   for key: String in ["score","created"]:
    var n: Variant=row.get(key)
    if not (n is int or n is float) or not is_finite(float(n)) or n<0 or n!=floor(n):return false

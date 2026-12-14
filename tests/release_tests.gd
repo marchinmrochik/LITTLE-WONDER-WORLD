@@ -4,7 +4,8 @@ var checks := 0
 var failures: PackedStringArray = []
 var app: Variant
 const ENTRIES := ["AnimalsButton","ColorsButton","FeedingButton","ShapesButton","PuzzlesButton","MemoryButton","CountingButton","DrawingButton","ColoringButton","XylophoneButton"]
-const ROUTES := ["animals","colors","feeding","shapes","puzzles","memory","counting","drawing","coloring","xylophone"]
+# The coloring book opens its picture gallery first.
+const ROUTES := ["animals","colors","feeding","shapes","puzzles","memory","counting","drawing","coloring_gallery","xylophone"]
 
 func _ready() -> void:
 	get_tree().create_timer(100).timeout.connect(func() -> void: get_tree().quit(1))
@@ -42,7 +43,7 @@ func _run() -> void:
 		for locale: String in ["en","uk"]:
 			expect(LocalizationManager.messages[locale].has(key),"Speech text exists: "+key+":"+locale)
 			expect(AudioManager.local_voice_available(key,locale),"Local speech exists: "+key+":"+locale)
-	expect(GameManager.games.size()==15,"Fifteen registered working games")
+	expect(GameManager.games.size()==34,"Thirty-four registered working games")
 	app = preload("res://scenes/core/app_root.tscn").instantiate()
 	add_child(app)
 	await frames()

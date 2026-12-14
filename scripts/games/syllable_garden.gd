@@ -47,9 +47,13 @@ func prepare_tiles() -> void:
 func show_question() -> void:
 	for child: Node in body.get_children():body.remove_child(child);child.queue_free()
 	var top := UiKit.row(14);body.add_child(top)
-	top.add_child(UiKit.label("BLEND_TITLE",32,UiKit.GREEN));top.add_child(UiKit.spacer());top.add_child(UiKit.button("MATERIAL_CHOOSE",choose_material,UiKit.MINT))
-	top.add_child(UiKit.button("",repeat_prompt,UiKit.MINT,"speaker"))
-	var hint := UiKit.label("BLEND_HINT",22,UiKit.GREEN);hint.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;body.add_child(hint)
+	top.add_child(UiKit.title("BLEND_TITLE"));top.add_child(UiKit.button("MATERIAL_CHOOSE",choose_material,UiKit.MINT))
+	top.add_child(UiKit.compact_tool_button("VOICE_TEST", repeat_prompt, "speaker"))
+	var hint := UiKit.paragraph("BLEND_HINT", 20)
+	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	hint.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	top.add_child(hint)
+	top.move_child(hint, 1)
 	var picture := TextureRect.new();picture.name="WordPicture";picture.texture=load(target().illustration);picture.expand_mode=TextureRect.EXPAND_IGNORE_SIZE;picture.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED;picture.size_flags_vertical=Control.SIZE_EXPAND_FILL;picture.custom_minimum_size=Vector2(160,135);body.add_child(picture)
 	if not target().get("art_region",[]).is_empty():
 		var region: Array=target().art_region
@@ -66,7 +70,7 @@ func show_question() -> void:
 		var label := UiKit.label("",32,UiKit.GREEN if letter_index<filled else UiKit.MUTED)
 		label.name="Slot_"+str(i);label.custom_minimum_size=Vector2(52 if actual_letter else 20,58);label.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;label.vertical_alignment=VERTICAL_ALIGNMENT_CENTER
 		label.add_theme_stylebox_override("normal",UiKit.panel(UiKit.MINT if letter_index<filled else UiKit.CREAM,12,4))
-		label.text=glyph if not actual_letter or letter_index<filled or SettingsManager.values.difficulty=="easy" else "·"
+		label.text=glyph if not actual_letter or letter_index<filled or SkillLevels.capped()=="easy" else "·"
 		slots.add_child(label)
 		if actual_letter:letter_index+=1
 	options=HFlowContainer.new();options.alignment=FlowContainer.ALIGNMENT_CENTER;options.add_theme_constant_override("h_separation",7);options.add_theme_constant_override("v_separation",7);body.add_child(options)
@@ -93,7 +97,7 @@ func choose(glyph: String,index: int=-1) -> void:
 	if correct:
 		used.append(index)
 		filled+=1
-		AudioManager.play_sfx("sparkle")
+		AudioManager.play_sfx("correct")
 		show_question()
 		if filled==target().letters.size(): repeat_prompt()
 	else: AudioManager.say("ANIMALS_TRY_AGAIN")

@@ -21,7 +21,7 @@ func valid_document(value: Dictionary) -> bool:
 		if not row is Dictionary: return false
 		for key: String in ["id","topic","locale","difficulty","signature","started"]:
 			if not row.get(key) is String or row[key].is_empty() or row[key].length()>240: return false
-		if ids.has(row.id) or row.locale not in ["en","uk"] or row.difficulty not in ["easy","normal","advanced"] or row.get("status") not in ["active","interrupted","completed"]: return false
+		if ids.has(row.id) or row.locale not in ["en","uk"] or row.difficulty not in ["easy","normal","advanced","expert"] or row.get("status") not in ["active","interrupted","completed"]: return false
 		var revision: Variant=row.get("revision")
 		if not (revision is float or revision is int) or not is_finite(revision) or revision<1 or revision!=floor(revision) or row.get("mode")!="check":return false
 		ids[row.id]=true

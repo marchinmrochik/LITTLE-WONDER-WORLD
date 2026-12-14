@@ -48,7 +48,7 @@ class VoiceReviewTests(unittest.TestCase):
   self.assertEqual(voice_review.snapshot(self.root)['clips'][0]['review']['verdict'],'unreviewed')
  def test_real_pack(self):
   data=make_audit(ROOT)
-  self.assertEqual(data['counts'],{'en':341,'uk':369});self.assertEqual(data['errors'],[])
+  self.assertEqual(data['counts'],{'en':581,'uk':609});self.assertEqual(data['errors'],[])
   for locale in ['en','uk']:
    for key in ['WORD_CAT','WORD_SHEEP','WORD_BEAR','COLOR_WORD_RED','FOOD_WORD_BREAD','COUNT_NUMBER_5','WORLD_BODY_FOOT_WORD']:
     row=next(r for r in data['clips'] if r['locale']==locale and r['key']==key)

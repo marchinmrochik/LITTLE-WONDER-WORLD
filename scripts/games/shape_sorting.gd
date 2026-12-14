@@ -44,7 +44,7 @@ func _entry(id: String) -> Dictionary:
 
 func start_session() -> void:
 	session_awarded = false
-	if model.begin(SettingsManager.values.difficulty):
+	if model.begin(SkillLevels.difficulty()):
 		_show_board()
 
 func _clear_body() -> void:
@@ -67,33 +67,26 @@ func _show_board() -> void:
 	selected_id = model.sources[0]
 	var heading := UiKit.row(12)
 	body.add_child(heading)
-	heading.add_child(UiKit.label("SHAPES_TITLE", 30, UiKit.GREEN))
-	heading.add_child(UiKit.spacer())
-	heading.add_child(UiKit.label("SHAPES_HINT", 25))
-	var prompt := UiKit.row(14)
-	prompt.alignment = BoxContainer.ALIGNMENT_CENTER
-	body.add_child(prompt)
+	heading.add_child(UiKit.title("SHAPES_TITLE"))
 	fox = FoxieView.new()
-	fox.custom_minimum_size = Vector2(100, 82)
-	prompt.add_child(fox)
+	fox.custom_minimum_size = Vector2(52, 48)
+	heading.add_child(fox)
 	fox.set_state("thinking")
-	message = UiKit.label("SHAPES_INTRO", 29)
+	message = UiKit.paragraph("SHAPES_HINT", 22)
+	message.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	message.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	prompt.add_child(message)
-	var repeat := UiKit.button("", repeat_instruction, UiKit.MINT, "speaker")
+	heading.add_child(message)
+	var repeat := UiKit.compact_tool_button("VOICE_TEST", repeat_instruction, "speaker")
 	repeat.name = "RepeatPrompt"
-	repeat.custom_minimum_size.x = 76
-	repeat.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	prompt.add_child(repeat)
-	var center := CenterContainer.new()
-	center.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	body.add_child(center)
-	var target_row := UiKit.row(24)
-	center.add_child(target_row)
+	heading.add_child(repeat)
+	var target_row := UiKit.row(16)
+	target_row.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	body.add_child(target_row)
 	for id: String in model.targets:
 		var slot := UiKit.button("", select_word.bind(id), UiKit.CREAM)
 		slot.name = "Slot_" + id
-		slot.custom_minimum_size = Vector2(204, 220)
+		slot.custom_minimum_size = Vector2(160, 214) if model.targets.size() <= 4 else Vector2(140, 180)
+		slot.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		target_row.add_child(slot)
 		var picture := _picture(_entry(id).slot, Vector2(180, 180))
 		slot.add_child(picture)
@@ -112,7 +105,7 @@ func _show_board() -> void:
 		var card := DragCard.new()
 		card.item_id = id
 		card.name = "Shape_" + id
-		card.custom_minimum_size = Vector2(204, 184)
+		card.custom_minimum_size = Vector2(204, 184) if model.sources.size() <= 4 else Vector2(170, 150)
 		card.focus_mode = Control.FOCUS_ALL
 		card.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 		card.add_theme_stylebox_override("panel", UiKit.panel(UiKit.CREAM, 24, 10))
@@ -226,7 +219,7 @@ func _release_piece(position: Vector2, traveled: bool) -> void:
 		source_cards[piece].modulate.a = 0.0
 		source_cards[piece].mouse_filter = Control.MOUSE_FILTER_IGNORE
 		source_cards[piece].focus_mode = Control.FOCUS_NONE
-		AudioManager.play_sfx("sparkle")
+		AudioManager.play_sfx("correct")
 		if SettingsManager.values.reduced_motion:
 			_reveal_placed(piece)
 		else:

@@ -46,7 +46,7 @@ func start_session(mode: String = "") -> void:
 	AudioManager.stop_voice()
 	tracing_mode=false
 	session_awarded = false
-	if model.begin(SettingsManager.values.difficulty, model.mode if mode.is_empty() else mode):
+	if model.begin(SkillLevels.difficulty(), model.mode if mode.is_empty() else mode):
 		_show_question()
 
 func _clear_body() -> void:
@@ -65,6 +65,13 @@ func _clear_body() -> void:
 func _build_modes() -> void:
 	var modes := UiKit.row(14)
 	body.add_child(modes)
+	# Title and range on the left, the mode buttons on the right.
+	modes.add_child(UiKit.title("COUNT_TITLE"))
+	var range_label := UiKit.label("", 23, UiKit.GREEN)
+	range_label.text = "" if tracing_mode else LocalizationManager.text("COUNT_RANGE").format({"limit":model.limit})
+	range_label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	modes.add_child(range_label)
+	modes.add_child(UiKit.spacer())
 	var choice := UiKit.button("COUNT_CHOICE", start_session.bind("choice"), UiKit.MINT if not tracing_mode and model.mode == "choice" else UiKit.CREAM, "search")
 	choice.name = "ChoiceMode"
 	modes.add_child(choice)
@@ -72,12 +79,6 @@ func _build_modes() -> void:
 	basket.name = "BasketMode"
 	modes.add_child(basket)
 	var trace_tab := UiKit.button("COUNT_TRACE",show_tracing,UiKit.MINT if tracing_mode else UiKit.CREAM,"drawing");trace_tab.name="TraceDigitsTab";modes.add_child(trace_tab)
-	modes.add_child(UiKit.spacer())
-	var range_label := UiKit.label("", 23, UiKit.GREEN)
-	range_label.text = "" if tracing_mode else LocalizationManager.text("COUNT_RANGE").format({"limit":model.limit})
-	range_label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	modes.add_child(range_label)
-	modes.add_child(UiKit.label("COUNT_TITLE", 30, UiKit.GREEN))
 func show_tracing() -> void:
 	if overlay_paused or focus_paused:return
 	AudioManager.stop_voice();_clear_body();tracing_mode=true;_build_modes()
@@ -89,7 +90,7 @@ func _show_question() -> void:
 	prompt.alignment = BoxContainer.ALIGNMENT_CENTER
 	body.add_child(prompt)
 	fox = FoxieView.new()
-	fox.custom_minimum_size = Vector2(100, 78)
+	fox.custom_minimum_size = Vector2(56, 48)
 	prompt.add_child(fox)
 	fox.set_state("thinking")
 	message = UiKit.label("", 29)
@@ -98,7 +99,7 @@ func _show_question() -> void:
 	prompt.add_child(message)
 	var repeat := UiKit.button("", repeat_prompt, UiKit.MINT, "speaker")
 	repeat.name = "RepeatPrompt"
-	repeat.custom_minimum_size.x = 76
+	repeat.custom_minimum_size.x = 54
 	repeat.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	prompt.add_child(repeat)
 	var center := CenterContainer.new()
@@ -158,11 +159,13 @@ func _build_choice(center: Control) -> void:
 	center.add_child(column)
 	var object_center := CenterContainer.new()
 	column.add_child(object_center)
-	var objects := _grid(mini(5, model.target), 12)
+	# Up to ten things sit in rows of five; Expert counts up to twenty in rows of ten.
+	var wide := model.target > 10
+	var objects := _grid(10 if wide else mini(5, model.target), 10 if wide else 12)
 	objects.name = "CountedObjects"
 	object_center.add_child(objects)
 	for index: int in range(model.target):
-		var picture := _picture(Vector2(92, 92))
+		var picture := _picture(Vector2(70, 70) if wide else Vector2(92, 92))
 		picture.name = "Object_" + str(index)
 		objects.add_child(picture)
 	var answers := UiKit.row(18)
@@ -264,9 +267,9 @@ func _feedback(result: String, spoken_number: int = -1) -> void:
 	if spoken_number > 0:
 		AudioManager.say("COUNT_NUMBER_" + str(spoken_number))
 	else:
-		AudioManager.say("COUNT_CORRECT" if correct else "COUNT_RETRY")
+		AudioManager.say(Praise.success() if correct else Praise.retry())
 	if correct:
-		AudioManager.play_sfx("sparkle")
+		AudioManager.play_sfx("correct")
 	var duration := 1.0
 	if AudioManager.voice.playing:
 		duration = maxf(duration, AudioManager.voice.stream.get_length() + 0.15)

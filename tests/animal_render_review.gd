@@ -75,12 +75,21 @@ func _capture(label: String, locale: String, resolution: Vector2i) -> void:
 
 func _check_controls(node: Node, context: String) -> void:
 	if node is BaseButton and node.is_visible_in_tree():
-		var rect: Rect2 = node.get_global_rect()
+		var rect := _visible_rect(node)
 		var available := get_viewport().get_visible_rect().grow(1)
-		if not available.encloses(rect):
+		if rect.has_area() and not available.encloses(rect):
 			issues.append(context + ": button outside viewport: " + str(node.name) + " " + str(rect))
 	for child: Node in node.get_children():
 		_check_controls(child, context)
+
+func _visible_rect(control: Control) -> Rect2:
+	var rect := control.get_global_rect()
+	var ancestor := control.get_parent()
+	while ancestor != null and ancestor != app:
+		if ancestor is ScrollContainer:
+			rect = rect.intersection(ancestor.get_global_rect())
+		ancestor = ancestor.get_parent()
+	return rect
 
 func _frames() -> void:
 	for index: int in range(5):

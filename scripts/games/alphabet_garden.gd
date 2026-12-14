@@ -23,7 +23,7 @@ func build() -> void:
 	swipe_owner=-2;card_area=null;grid=null;tracing=null
 	for child: Node in body.get_children():body.remove_child(child);child.queue_free()
 	var top := UiKit.row(12);body.add_child(top)
-	top.add_child(UiKit.label("ALPH_TITLE",32,UiKit.GREEN));top.add_child(UiKit.spacer())
+	top.add_child(UiKit.title("ALPH_TITLE"));top.add_child(UiKit.spacer())
 	for mode: bool in [false,true]:
 		var button := UiKit.button("ALPH_PICTURES" if mode else "ALPH_LETTERS",set_picture_mode.bind(mode),UiKit.MINT if not tracing_mode and picture_mode==mode else UiKit.CREAM,"gallery" if mode else "letters")
 		button.name="PictureTab" if mode else "LettersTab";top.add_child(button)
@@ -36,15 +36,17 @@ func build() -> void:
 
 func build_grid() -> void:
 	var hint := UiKit.label("ALPH_HINT",24,UiKit.GREEN);hint.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;body.add_child(hint)
-	var scroll := ScrollContainer.new();scroll.size_flags_vertical=Control.SIZE_EXPAND_FILL;scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED;body.add_child(scroll)
-	var center := CenterContainer.new();center.size_flags_horizontal=Control.SIZE_EXPAND_FILL;scroll.add_child(center)
-	grid=GridContainer.new();grid.columns=8
-	grid.add_theme_constant_override("h_separation",8);grid.add_theme_constant_override("v_separation",8);center.add_child(grid)
+	var scroll := TouchScroll.new();scroll.size_flags_vertical=Control.SIZE_EXPAND_FILL;scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED;body.add_child(scroll)
+	grid=GridContainer.new();grid.columns=8;grid.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	grid.add_theme_constant_override("h_separation",8);grid.add_theme_constant_override("v_separation",8);scroll.add_child(grid)
 	for i: int in range(entries().size()):
 		var entry: Dictionary=entries()[i]
-		var button := UiKit.button("",select_letter.bind(i),[UiKit.CREAM,UiKit.MINT,Color("f5e2bd"),Color("e8dfee")][i%4])
+		var button := UiKit.button("",func() -> void:
+			if not scroll.dragging:
+				select_letter(i)
+		,[UiKit.CREAM,UiKit.MINT,Color("f5e2bd"),Color("e8dfee")][i%4])
 		button.text=entry.upper+" "+entry.lower;button.name="Letter_"+entry.id
-		button.custom_minimum_size=Vector2(102,78);button.add_theme_font_size_override("font_size",36);grid.add_child(button)
+		button.custom_minimum_size=Vector2(88,88);button.size_flags_horizontal=Control.SIZE_EXPAND_FILL;button.add_theme_font_size_override("font_size",36);grid.add_child(button)
 
 func build_card() -> void:
 	var entry: Dictionary=entries()[card_index]
@@ -55,7 +57,7 @@ func build_card() -> void:
 	var letter := UiKit.button("",speak.bind(entry.word_key),UiKit.MINT)
 	letter.name="CardLetter";letter.text=entry.upper+" "+entry.lower;letter.add_theme_font_size_override("font_size",100);letter.custom_minimum_size=Vector2(250,200);letter.size_flags_vertical=Control.SIZE_EXPAND_FILL;row.add_child(letter)
 	var picture := UiKit.button("",speak.bind(entry.example_key),UiKit.CREAM)
-	picture.name="CardPicture";picture.icon=load(entry.illustration);picture.expand_icon=true;picture.add_theme_constant_override("icon_max_width",340);picture.size_flags_horizontal=Control.SIZE_EXPAND_FILL;picture.size_flags_vertical=Control.SIZE_EXPAND_FILL;picture.custom_minimum_size=Vector2(240,200);row.add_child(picture)
+	picture.name="CardPicture";picture.icon=load(entry.illustration);picture.expand_icon=true;picture.add_theme_constant_override("icon_max_width",430);picture.size_flags_horizontal=Control.SIZE_EXPAND_FILL;picture.size_flags_vertical=Control.SIZE_EXPAND_FILL;picture.custom_minimum_size=Vector2(240,200);row.add_child(picture)
 	picture.icon_alignment=HORIZONTAL_ALIGNMENT_CENTER
 	var word := RichTextLabel.new();word.name="ExampleWord";word.bbcode_enabled=true;word.fit_content=true;word.mouse_filter=Control.MOUSE_FILTER_IGNORE;word.add_theme_font_size_override("normal_font_size",40)
 	word.add_theme_color_override("default_color",UiKit.INK)

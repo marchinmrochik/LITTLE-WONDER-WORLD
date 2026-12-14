@@ -22,7 +22,9 @@ func run() -> void:
   app.current_view.ensure_activity("counting");await frames();var offset: int=app.current_view.scroll.scroll_vertical
   for id: String in GameManager.games:
    if id=="living_drawing":continue
-   GameManager.start_game(id);await frames();await back();expect(GameManager.current_route=="activities","Game returns to catalog: "+id)
+   GameManager.start_game(id);await frames();await back()
+   if id in ["move_with_fox","breathing"]:expect(GameManager.current_route=="break_time","Break exercise returns to the break: "+id);await back()
+   expect(GameManager.current_route=="activities","Game returns to catalog: "+id)
    expect(app.current_view.scroll.scroll_vertical==offset,"Catalog keeps its scrolling position")
   GameManager.navigate("living_gallery");await frames();app.current_view.open_story("house");await frames();app.current_view.completed[0]=true;await back();expect(GameManager.current_route=="living_gallery","Scene returns to story gallery")
   app.current_view.open_story("house");await frames();expect(app.current_view.completed[0],"Back preserves scene draft");await back();await back();expect(GameManager.current_route=="activities","Story gallery returns to categories")

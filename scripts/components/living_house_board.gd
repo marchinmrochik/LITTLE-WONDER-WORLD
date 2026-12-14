@@ -39,7 +39,7 @@ func image_rect() -> Rect2:
 	var fitted := view.size*camera_scale();return Rect2((size-fitted)*.5,fitted)
 func from_world(point: Vector2) -> Vector2:return image_rect().position+(point-view.position)*camera_scale()
 func to_world(point: Vector2) -> Vector2:return view.position+(point-image_rect().position)/camera_scale()
-func tolerance() -> float:return {"easy":52.0,"normal":44.0,"advanced":36.0}[SettingsManager.values.difficulty]/camera_scale()
+func tolerance() -> float:return {"easy":52.0,"normal":44.0,"advanced":36.0}[SkillLevels.capped()]/camera_scale()
 func paused() -> bool:return game.overlay_paused or game.focus_paused
 func _process(delta: float) -> void:
 	if paused() or not is_visible_in_tree():return
@@ -184,8 +184,14 @@ func play_object(id: String) -> void:
 		for window: String in ["left_window","right_window"]:
 			if is_done(window):lit[window]=night
 	if id=="dog":bark.play()
+	else:AudioManager.play_sfx("tap")
 	if id in ["left_window","right_window"]:lit[id]=not lit.get(id,false)
-	AudioManager.play_sfx("tap");queue_redraw()
+	queue_redraw()
+func interaction_point(part: Dictionary) -> Vector2:
+	if part.id == "dog":
+		return dog_position()
+	return part_rect(part).get_center()
+
 func object_at(point: Vector2) -> String:
 	if is_done("dog") and Rect2(dog_position()-Vector2(80,85),Vector2(160,145)).has_point(point):return "dog"
 	for index: int in [6,7,9,3,4,2,5,1,0]:

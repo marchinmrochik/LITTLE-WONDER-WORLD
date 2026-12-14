@@ -23,9 +23,9 @@ func reset() -> void:
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
-		if event.pressed: contacts[event.index] = true
+		if event.pressed and not event.canceled: contacts[event.index] = true
 		else: contacts.erase(event.index)
-	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.device != InputEvent.DEVICE_ID_EMULATION:
 		if event.pressed: contacts[-1] = true
 		else: contacts.erase(-1)
 	if event is InputEventMouseMotion and event.relative.length() < 1:
@@ -75,15 +75,15 @@ func next_action() -> Dictionary:
 	var party: Node = v.get_node_or_null("CompletionParty")
 	if party != null: return party.get_idle_action()
 	if v.has_method("tracing_idle_action") and v.get("tracing_mode")==true:return v.tracing_idle_action()
-	if v.has_method("get_idle_action"): return v.get_idle_action()
+	if v.has_method("get_idle_action"):
+		var gesture: Dictionary = v.get_idle_action()
+		if not gesture.is_empty():
+			return gesture
+		return tap(v.find_child("FinishNext", true, false))
 	if v.get("overlay_paused") == true or v.get("focus_paused") == true: return {}
 	var route: String = GameManager.current_route
 	if route == "home": return tap(v.find_child("PlayButton",true,false))
 	if route in ["settings","gallery"]: return {}
-	if route == "drawing":
-		if is_instance_valid(v.gallery): return {}
-		var rect: Rect2 = v.canvas.get_global_rect()
-		return {"from":rect.get_center()-Vector2(70,0),"to":rect.get_center()+Vector2(70,0)}
 	if route == "coloring":
 		if is_instance_valid(v.gallery): return {}
 		for region: Dictionary in v.document().page.regions:

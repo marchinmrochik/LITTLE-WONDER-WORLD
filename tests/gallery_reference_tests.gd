@@ -76,7 +76,7 @@ func run() -> void:
 			game.toggle_reference();await frames()
 			expect(game.reference_panel.visible and game.reference_picture.texture!=null,"Toggle reveals example")
 			expect(game.document().state()==state and game.document().cursor==0,"Example never recolors or changes undo history")
-			expect(game.canvas.size.x<paper_width and game.canvas.size.x>450,"Example leaves usable coloring area")
+			expect(is_equal_approx(game.canvas.size.x, paper_width) and game.canvas.size.x > 450,"Example floats without shrinking the coloring canvas")
 			game.change_page(1);await frames()
 			expect(game.reference_picture.texture.get_image().get_data()==ColoringDocument.reference_image("dog").get_data(),"Reference follows selected picture")
 			await capture(locale+"_"+str(viewport_size.x)+"_on")

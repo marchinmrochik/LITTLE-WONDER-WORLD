@@ -88,16 +88,26 @@ func show_body(face: bool,mark: bool) -> void:
 	board.part_pressed.connect(choose)
 
 func show_cards(items: Array[Dictionary],columns: int) -> void:
-	var center := CenterContainer.new();center.size_flags_vertical=Control.SIZE_EXPAND_FILL;body.add_child(center)
-	var grid := GridContainer.new();grid.columns=columns
-	grid.add_theme_constant_override("h_separation",14);grid.add_theme_constant_override("v_separation",10);center.add_child(grid)
+	var scroll := TouchScroll.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	body.add_child(scroll)
+	var grid := GridContainer.new()
+	grid.columns = columns
+	grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	grid.add_theme_constant_override("h_separation", 14)
+	grid.add_theme_constant_override("v_separation", 10)
+	scroll.add_child(grid)
 	for entry: Dictionary in items:
-		var button := UiKit.button("",choose.bind(entry.id),UiKit.CREAM)
-		button.name="WorldItem_"+entry.id;button.custom_minimum_size=Vector2(200,130)
+		var button := UiKit.button("", func() -> void:
+			if not scroll.dragging:
+				choose(entry.id)
+		, UiKit.CREAM)
+		button.name="WorldItem_"+entry.id;button.custom_minimum_size=Vector2(160,142);button.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 		grid.add_child(button)
 		var column := UiKit.column(4);button.add_child(column);column.mouse_filter=Control.MOUSE_FILTER_IGNORE
 		column.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);column.offset_top=8;column.offset_bottom=-8;column.offset_left=8;column.offset_right=-8
-		var picture := TextureRect.new();picture.texture=load(entry.illustration);picture.expand_mode=TextureRect.EXPAND_IGNORE_SIZE;picture.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED;picture.custom_minimum_size=Vector2(120,74);picture.mouse_filter=Control.MOUSE_FILTER_IGNORE
+		var picture := TextureRect.new();picture.texture=load(entry.illustration);picture.expand_mode=TextureRect.EXPAND_IGNORE_SIZE;picture.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED;picture.custom_minimum_size=Vector2(120,78);picture.size_flags_vertical=Control.SIZE_EXPAND_FILL;picture.mouse_filter=Control.MOUSE_FILTER_IGNORE
 		column.add_child(picture)
 		var label := UiKit.label("",23);label.text=LocalizationManager.object_name(entry);label.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
 		column.add_child(label)
@@ -105,7 +115,7 @@ func show_cards(items: Array[Dictionary],columns: int) -> void:
 func start_check() -> void:
 	interrupt_check();session_awarded=false;index=0
 	questions.assign(topic.check_items);questions.shuffle()
-	session_id=AssessmentHistory.begin_check(topic.id,int(topic.revision),SettingsManager.values.locale,SettingsManager.values.difficulty,questions)
+	session_id=AssessmentHistory.begin_check(topic.id,int(topic.revision),SettingsManager.values.locale,SkillLevels.difficulty(),questions)
 	show_question()
 
 func target() -> Dictionary:return WorldCatalog.item(topic.id,questions[index])
@@ -117,7 +127,7 @@ func show_question() -> void:
 	var repeat := UiKit.button("",repeat_prompt,UiKit.MINT,"speaker");repeat.name="RepeatPrompt";prompt.add_child(repeat)
 	options=[target().id]
 	var candidates := entries.duplicate();candidates.shuffle()
-	var count: int={"easy":2,"normal":3,"advanced":4}[SettingsManager.values.difficulty]
+	var count: int={"easy":2,"normal":3,"advanced":4,"expert":6}[SkillLevels.difficulty()]
 	for entry: Dictionary in candidates:
 		if options.size()>=count:break
 		if entry.id in options:continue
@@ -145,7 +155,7 @@ func choose(id: String) -> void:
 			if entry.view=="face":explore_face=true;explore_hand=false
 			elif id in ["hand","finger"]:explore_hand=true;explore_face=false
 			else:explore_face=false;explore_hand=false
-		show_explore();AudioManager.say(entry.word_key);return
+		show_explore();AudioManager.say_sequence([entry.word_key, Praise.animal_voice(id) if topic.id=="animals" else ""]);return
 	if state!=State.QUESTION or id not in options:return
 	attempts+=1
 	var correct: bool=id==target().id
@@ -154,9 +164,9 @@ func choose(id: String) -> void:
 	if correct:
 		if index==4:AssessmentHistory.finish(session_id,true)
 		state=State.FEEDBACK
-		AudioManager.play_sfx("sparkle");AudioManager.say("ANIMALS_CORRECT")
+		AudioManager.play_sfx("correct");AudioManager.say(Praise.success())
 		feedback_timer.start()
-	else:AudioManager.say("ANIMALS_TRY_AGAIN")
+	else:AudioManager.play_sfx("try");AudioManager.say(Praise.retry())
 
 func on_idle_hint_shown() -> void:
 	if state!=State.QUESTION:return
@@ -173,6 +183,7 @@ func _show_complete() -> void:
 	if session_awarded:return
 	state=State.COMPLETE;session_awarded=true
 	AssessmentHistory.finish(session_id,true);session_id=""
+	ProgressManager.record_creation("world")  # checks live in AssessmentHistory; this only marks the sticker
 	_clear_body()
 	body.add_child(UiKit.label("PARTY_TITLE",38,UiKit.GREEN))
 	var replay := UiKit.button("WORLD_CHECK",start_check,UiKit.MINT,"replay");replay.name="Replay";body.add_child(replay)

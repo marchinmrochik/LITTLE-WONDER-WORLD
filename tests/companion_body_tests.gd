@@ -16,6 +16,8 @@ func capture(file: String) -> void:
 func run() -> void:
 	var fixture := "user://test-runs/body030-"+str(Time.get_ticks_usec());SettingsManager.storage_path=fixture+"/settings.json";ProgressManager.storage_path=fixture+"/progress.json";ArtworkManager.directory=fixture+"/artwork";AssessmentHistory.storage_path=fixture+"/history.json"
 	SettingsManager.reload();ProgressManager.reload();ArtworkManager.reload();AssessmentHistory.reload();SettingsManager.set_value("music_enabled",false);SettingsManager.set_value("sfx_volume",0.0);SettingsManager.set_value("voice_volume",.5)
+	# The fixture starts in English even if the real settings on this computer are in Ukrainian.
+	SettingsManager.changed.emit("locale")
 	AudioServer.set_bus_mute(AudioServer.get_bus_index("Voice"),true)
 	var manifest: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://assets/audio/voice/manifest.json"))
 	var app := preload("res://scenes/core/app_root.tscn").instantiate();add_child(app)

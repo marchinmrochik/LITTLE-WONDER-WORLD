@@ -22,9 +22,9 @@ func _ready() -> void:
 	add_child(column)
 	column.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var inset := MarginContainer.new();inset.size_flags_vertical=Control.SIZE_EXPAND_FILL
-	inset.add_theme_constant_override("margin_top",10 if compact_inset else 32);inset.add_theme_constant_override("margin_bottom",6 if compact_inset else 16);column.add_child(inset)
+	inset.add_theme_constant_override("margin_top",10 if compact_inset else 12);inset.add_theme_constant_override("margin_bottom",6 if compact_inset else 8);column.add_child(inset)
 	stage.size_flags_vertical=Control.SIZE_EXPAND_FILL;inset.add_child(stage)
-	var right := UiKit.column(14);right.name="DrawingActions";right.custom_minimum_size.x=110
+	var right := UiKit.column(10);right.name="DrawingActions";right.custom_minimum_size.x=110
 	palette.side_layout=true;right.add_child(palette)
 	var actions := GridContainer.new();actions.columns=2;actions.add_theme_constant_override("h_separation",6);actions.add_theme_constant_override("v_separation",6);right.add_child(actions)
 	undo_button = UiKit.compact_tool_button("DRAW_UNDO", undo, "undo");undo_button.name="Undo";actions.add_child(undo_button)
@@ -37,7 +37,7 @@ func _ready() -> void:
 
 	var tools := UiKit.column(6)
 	tools.name="DrawingTools"
-	tools.custom_minimum_size.x = 68
+	tools.custom_minimum_size.x = 58
 	var left_center := CenterContainer.new();left_center.name="LeftToolsRail";stage.add_child(left_center);left_center.add_child(tools)
 	for tool: String in PaintDocument.TOOLS:
 		var button := UiKit.compact_tool_button("DRAW_" + tool.to_upper(), select_tool.bind(tool), tool)
@@ -74,6 +74,17 @@ func _ready() -> void:
 		ArtworkManager.pending_open_id = ""
 		call_deferred("request_open", id)
 	if play_intro:AudioManager.say("DRAW_INTRO")
+
+func get_idle_action() -> Dictionary:
+	if overlay_paused or focus_paused or is_instance_valid(gallery) or not canvas.document.is_blank():
+		return {}
+	var paper := canvas.image_rect()
+	if not paper.has_area():
+		return {}
+	var transform := canvas.get_global_transform_with_canvas()
+	var middle := paper.get_center()
+	var half_stroke := Vector2(minf(70.0, paper.size.x * 0.2), 0)
+	return {"from": transform * (middle - half_stroke), "to": transform * (middle + half_stroke)}
 
 func _app() -> Node:
 	return get_tree().get_first_node_in_group("app_root")
@@ -167,6 +178,8 @@ func save_picture() -> void:
 		status.text = LocalizationManager.text("DRAW_READY")
 		return
 	var id := ArtworkManager.save_artwork(canvas.document.image)
+	if not id.is_empty():
+		ProgressManager.record_creation("drawing")
 	if id.is_empty():
 		status.text = LocalizationManager.text("DRAW_FULL" if ArtworkManager.last_error == ERR_OUT_OF_MEMORY else "SAVE_ERROR")
 	else:

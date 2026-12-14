@@ -135,6 +135,28 @@ func save_color_draft(value: Dictionary) -> bool:
 	last_error = JsonStore.write_document(directory + "/coloring-draft.json", value, _valid_color_draft)
 	return last_error == OK
 
+func _valid_number_coloring_draft(value: Dictionary) -> bool:
+	if value.get("version") != 1 or not value.get("last_page") is String or not value.get("pages") is Dictionary or value.pages.size() > 24:
+		return false
+	for id: Variant in value.pages:
+		var regions: Variant = value.pages[id]
+		if not id is String or not regions is Array or regions.is_empty() or regions.size() > 64:
+			return false
+		for region: Variant in regions:
+			if not region is bool:
+				return false
+	return true
+
+func load_number_coloring_draft() -> Dictionary:
+	return JsonStore.read_document(directory + "/number-coloring-draft.json", _valid_number_coloring_draft).document
+
+func save_number_coloring_draft(value: Dictionary) -> bool:
+	var path := directory + "/number-coloring-draft.json"
+	var existing := JsonStore.read_document(path, _valid_number_coloring_draft)
+	if existing.status == "incompatible":
+		return false
+	return JsonStore.write_document(path, value, _valid_number_coloring_draft) == OK
+
 func save_draft(image: Image,slot: String="") -> bool:
 	if slot not in ["","draw-word"]:return false
 	if status == "incompatible" or not _valid_image(image):

@@ -53,35 +53,34 @@ func _clear_body() -> void:
 
 func start_session() -> void:
 	AudioManager.stop_voice()
-	if not model.begin(SettingsManager.values.difficulty,0,chosen_ids):
+	if not model.begin(SkillLevels.difficulty(),0,chosen_ids):
 		return
 	_clear_body()
 	session_awarded = false
 	selected_id = ""
 	state = State.CHOOSING
-	var title := UiKit.label("MEMORY_TITLE", 32, UiKit.GREEN)
+	var title := UiKit.title("MEMORY_TITLE")
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	var top := UiKit.row(10);body.add_child(top);top.add_child(title);top.add_child(UiKit.spacer());top.add_child(UiKit.button("MATERIAL_CHOOSE",choose_material,UiKit.MINT))
 	var prompt := UiKit.row(14)
 	prompt.alignment = BoxContainer.ALIGNMENT_CENTER
 	body.add_child(prompt)
 	fox = FoxieView.new()
-	fox.custom_minimum_size = Vector2(100, 80)
+	fox.custom_minimum_size = Vector2(56, 48)
 	prompt.add_child(fox)
 	fox.set_state("thinking")
-	message = UiKit.label("MEMORY_INTRO", 29)
+	message = UiKit.label("MEMORY_INTRO", 23)
 	message.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	prompt.add_child(message)
-	var repeat := UiKit.button("", repeat_instruction, UiKit.MINT, "speaker")
+	var repeat := UiKit.compact_tool_button("VOICE_TEST", repeat_instruction, "speaker")
 	repeat.name = "RepeatPrompt"
-	repeat.custom_minimum_size.x = 76
 	repeat.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	prompt.add_child(repeat)
 	var center := CenterContainer.new()
 	center.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	body.add_child(center)
 	var board := GridContainer.new()
-	board.columns = 3 if model.pair_count == 3 else 2 if model.pair_count == 2 else 4
+	board.columns = 3 if model.pair_count == 3 else 2 if model.pair_count == 2 else 6 if model.pair_count >= 6 else 4
 	board.add_theme_constant_override("h_separation", 18)
 	board.add_theme_constant_override("v_separation", 18)
 	center.add_child(board)
@@ -89,12 +88,14 @@ func start_session() -> void:
 		var card := MemoryCard.new()
 		card.name = "Memory_" + str(index)
 		card.front_texture = load(_entry(model.deck[index]).illustration)
-		card.custom_minimum_size = Vector2(214, 178)
+		card.custom_minimum_size = Vector2(180, 128)
 		card.add_theme_stylebox_override("normal", UiKit.panel(UiKit.CREAM, 24, 12))
 		card.pressed.connect(choose.bind(index))
 		card.flip_finished.connect(_on_flip_finished.bind(index, generation))
 		board.add_child(card)
 		cards.append(card)
+	center.resized.connect(_fit_cards.bind(center, board))
+	_fit_cards.call_deferred(center, board)
 	var footer := UiKit.row(18)
 	footer.alignment = BoxContainer.ALIGNMENT_CENTER
 	body.add_child(footer)
@@ -111,6 +112,16 @@ func start_session() -> void:
 	footer.add_child(replay)
 	_update_pause()
 	AudioManager.say("MEMORY_INTRO")
+
+func _fit_cards(area: Control, board: GridContainer) -> void:
+	if not is_instance_valid(area) or not area.is_inside_tree():
+		return
+	var rows := ceili(float(board.get_child_count()) / board.columns)
+	var available := area.size - Vector2(board.columns - 1, rows - 1) * 18
+	var width := clampf(available.x / board.columns, 180, 275)
+	var height := clampf(available.y / rows, 128, 245)
+	for card: Control in board.get_children():
+		card.custom_minimum_size = Vector2(floorf(width), floorf(height))
 
 func choose(index: int) -> void:
 	if state != State.CHOOSING or overlay_paused or focus_paused:
@@ -156,7 +167,7 @@ func _resolve_pair() -> void:
 		return
 	if pending_result == "match":
 		model.resolve()
-		AudioManager.play_sfx("sparkle")
+		AudioManager.play_sfx("correct")
 		_update_progress()
 		if model.completed:
 			_show_complete()
@@ -239,4 +250,4 @@ func _exit_tree() -> void:
 func choose_material() -> void:
 	MaterialPicker.show_for(self,ContentManager.memory,func(ids: Array) -> void:
 		chosen_ids.assign(ids);start_session()
-	,MemoryRound.PAIRS[SettingsManager.values.difficulty])
+	,MemoryRound.PAIRS[SkillLevels.difficulty()])

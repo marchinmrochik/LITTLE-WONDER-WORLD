@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "locales": {
+    "en": [
+      {
+        "word": "Apple",
+        "key": "FOOD_WORD_APPLE",
+        "art": "res://assets/objects/food/apple.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Banana",
+        "key": "FOOD_WORD_BANANA",
+        "art": "res://assets/objects/food/banana.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Bear",
+        "key": "WORD_BEAR",
+        "art": "res://assets/objects/animals/bear.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Bread",
+        "key": "FOOD_WORD_BREAD",
+        "art": "res://assets/objects/food/bread.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Bush",
+        "key": "WORLD_PLANTS_BUSH_WORD",
+        "art": "res://assets/objects/world/bush.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Carrot",
+        "key": "FOOD_WORD_CARROT",
+        "art": "res://assets/objects/food/carrot.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Cat",
+        "key": "WORD_CAT",
+        "art": "res://assets/objects/animals/cat.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Cheese",
+        "key": "FOOD_WORD_CHEESE",
+        "art": "res://assets/objects/food/cheese.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Chicken",
+        "key": "WORD_CHICKEN",
+        "art": "res://assets/objects/animals/chicken.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Circle",
+        "key": "SHAPE_WORD_CIRCLE",
+        "art": "res://assets/objects/shapes/circle.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Cow",
+        "key": "WORD_COW",
+        "art": "res://assets/objects/animals/cow.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Cucumber",
+        "key": "FOOD_WORD_CUCUMBER",
+        "art": "res://assets/objects/food/cucumber.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Dog",
+        "key": "WORD_DOG",
+        "art": "res://assets/objects/animals/dog.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Duck",
+        "key": "WORD_DUCK",
+        "art": "res://assets/objects/animals/duck.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Elephant",
+        "key": "WORD_ELEPHANT",
+        "art": "res://assets/objects/animals/elephant.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Flower",
+        "key": "WORLD_PLANTS_FLOWER_WORD",
+        "art": "res://assets/objects/world/flower.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Goat",
+        "key": "ALPH_WORD_EN_06",
+        "art": "res://assets/objects/alphabet/goat.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Grass",
+        "key": "WORLD_PLANTS_GRASS_WORD",
+        "art": "res://assets/objects/world/grass.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Heart",
+        "key": "SHAPE_WORD_HEART",
+        "art": "res://assets/objects/shapes/heart.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Horse",
+        "key": "WORD_HORSE",
+        "art": "res://assets/objects/animals/horse.svg",
+        "syllables": 1
+      },
+      {
+        "word": "House",
+        "key": "ALPH_WORD_EN_07",
+        "art": "res://assets/objects/alphabet/house.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Ice cream",
+        "key": "ALPH_WORD_EN_08",
+        "art": "res://assets/objects/alphabet/icecream.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Jelly",
+        "key": "ALPH_WORD_EN_09",
+        "art": "res://assets/objects/alphabet/jelly.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Kite",
+        "key": "ALPH_WORD_EN_10",
+        "art": "res://assets/objects/alphabet/kite.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Leaf",
+        "key": "WORLD_PLANTS_LEAF_WORD",
+        "art": "res://assets/objects/world/leaf.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Lion",
+        "key": "WORD_LION",
+        "art": "res://assets/objects/animals/lion.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Milk",
+        "key": "FOOD_WORD_MILK",
+        "art": "res://assets/objects/food/milk.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Moon",
+        "key": "ALPH_WORD_EN_12",
+        "art": "res://assets/objects/alphabet/moon.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Nest",
+        "key": "ALPH_WORD_EN_13",
+        "art": "res://assets/objects/alphabet/nest.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Orange",
+        "key": "FOOD_WORD_ORANGE",
+        "art": "res://assets/objects/food/orange.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Pear",
+        "key": "FOOD_WORD_PEAR",
+        "art": "res://assets/objects/food/pear.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Pig",
+        "key": "WORD_PIG",
+        "art": "res://assets/objects/animals/pig.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Pine",
+        "key": "WORLD_PLANTS_PINE_WORD",
+        "art": "res://assets/objects/world/pine.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Queen",
+        "key": "ALPH_WORD_EN_16",
+        "art": "res://assets/objects/alphabet/queen.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Rabbit",
+        "key": "WORD_RABBIT",
+        "art": "res://assets/objects/animals/rabbit.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Rectangle",
+        "key": "SHAPE_WORD_RECTANGLE",
+        "art": "res://assets/objects/shapes/rectangle.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Root",
+        "key": "WORLD_PLANTS_ROOT_WORD",
+        "art": "res://assets/objects/world/root.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Seed",
+        "key": "WORLD_PLANTS_SEED_WORD",
+        "art": "res://assets/objects/world/seed.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Sheep",
+        "key": "WORD_SHEEP",
+        "art": "res://assets/objects/animals/sheep.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Square",
+        "key": "SHAPE_WORD_SQUARE",
+        "art": "res://assets/objects/shapes/square.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Star",
+        "key": "SHAPE_WORD_STAR",
+        "art": "res://assets/objects/shapes/star.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Strawberry",
+        "key": "FOOD_WORD_STRAWBERRY",
+        "art": "res://assets/objects/food/strawberry.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Sun",
+        "key": "ALPH_WORD_EN_18",
+        "art": "res://assets/objects/alphabet/sun.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Tomato",
+        "key": "FOOD_WORD_TOMATO",
+        "art": "res://assets/objects/food/tomato.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Tree",
+        "key": "WORLD_PLANTS_TREE_WORD",
+        "art": "res://assets/objects/world/tree.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Triangle",
+        "key": "SHAPE_WORD_TRIANGLE",
+        "art": "res://assets/objects/shapes/triangle.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Umbrella",
+        "key": "ALPH_WORD_EN_20",
+        "art": "res://assets/objects/alphabet/umbrella.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Violin",
+        "key": "ALPH_WORD_EN_21",
+        "art": "res://assets/objects/alphabet/violin.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Watermelon",
+        "key": "FOOD_WORD_WATERMELON",
+        "art": "res://assets/objects/food/watermelon.svg",
+        "syllables": 4
+      },
+      {
+        "word": "Whale",
+        "key": "ALPH_WORD_EN_22",
+        "art": "res://assets/objects/alphabet/whale.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Xylophone",
+        "key": "ALPH_WORD_EN_23",
+        "art": "res://assets/ui/xylophone.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Yo-yo",
+        "key": "ALPH_WORD_EN_24",
+        "art": "res://assets/objects/alphabet/yoyo.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Zebra",
+        "key": "ALPH_WORD_EN_25",
+        "art": "res://assets/objects/alphabet/zebra.svg",
+        "syllables": 2
+      }
+    ],
+    "uk": [
+      {
+        "word": "Автобус",
+        "key": "ALPH_WORD_UK_00",
+        "art": "res://assets/objects/alphabet/bus.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Апельсин",
+        "key": "FOOD_WORD_ORANGE",
+        "art": "res://assets/objects/food/orange.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Банан",
+        "key": "FOOD_WORD_BANANA",
+        "art": "res://assets/objects/food/banana.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Ведмідь",
+        "key": "WORD_BEAR",
+        "art": "res://assets/objects/animals/bear.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Вівця",
+        "key": "WORD_SHEEP",
+        "art": "res://assets/objects/animals/sheep.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Гриб",
+        "key": "ALPH_WORD_UK_03",
+        "art": "res://assets/objects/alphabet/mushroom.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Груша",
+        "key": "FOOD_WORD_PEAR",
+        "art": "res://assets/objects/food/pear.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Дерево",
+        "key": "WORLD_PLANTS_TREE_WORD",
+        "art": "res://assets/objects/world/tree.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Екран",
+        "key": "ALPH_WORD_UK_06",
+        "art": "res://assets/objects/alphabet/screen.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Жук",
+        "key": "ALPH_WORD_UK_08",
+        "art": "res://assets/objects/alphabet/beetle.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Заєць",
+        "key": "ALPH_WORD_UK_09",
+        "art": "res://assets/objects/animals/rabbit.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Зірка",
+        "key": "SHAPE_WORD_STAR",
+        "art": "res://assets/objects/shapes/star.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Йогурт",
+        "key": "ALPH_WORD_UK_13",
+        "art": "res://assets/objects/alphabet/yogurt.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Кавун",
+        "key": "FOOD_WORD_WATERMELON",
+        "art": "res://assets/objects/food/watermelon.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Качка",
+        "key": "WORD_DUCK",
+        "art": "res://assets/objects/animals/duck.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Квадрат",
+        "key": "SHAPE_WORD_SQUARE",
+        "art": "res://assets/objects/shapes/square.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Квітка",
+        "key": "WORLD_PLANTS_FLOWER_WORD",
+        "art": "res://assets/objects/world/flower.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Коло",
+        "key": "SHAPE_WORD_CIRCLE",
+        "art": "res://assets/objects/shapes/circle.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Корова",
+        "key": "WORD_COW",
+        "art": "res://assets/objects/animals/cow.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Корінь",
+        "key": "WORLD_PLANTS_ROOT_WORD",
+        "art": "res://assets/objects/world/root.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Курка",
+        "key": "WORD_CHICKEN",
+        "art": "res://assets/objects/animals/chicken.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Кущ",
+        "key": "WORLD_PLANTS_BUSH_WORD",
+        "art": "res://assets/objects/world/bush.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Кінь",
+        "key": "WORD_HORSE",
+        "art": "res://assets/objects/animals/horse.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Кіт",
+        "key": "WORD_CAT",
+        "art": "res://assets/objects/animals/cat.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Лев",
+        "key": "WORD_LION",
+        "art": "res://assets/objects/animals/lion.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Листок",
+        "key": "WORLD_PLANTS_LEAF_WORD",
+        "art": "res://assets/objects/world/leaf.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Молоко",
+        "key": "FOOD_WORD_MILK",
+        "art": "res://assets/objects/food/milk.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Морква",
+        "key": "FOOD_WORD_CARROT",
+        "art": "res://assets/objects/food/carrot.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Намет",
+        "key": "ALPH_WORD_UK_17",
+        "art": "res://assets/objects/alphabet/tent.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Насінина",
+        "key": "WORLD_PLANTS_SEED_WORD",
+        "art": "res://assets/objects/world/seed.svg",
+        "syllables": 4
+      },
+      {
+        "word": "Огірок",
+        "key": "FOOD_WORD_CUCUMBER",
+        "art": "res://assets/objects/food/cucumber.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Полуниця",
+        "key": "FOOD_WORD_STRAWBERRY",
+        "art": "res://assets/objects/food/strawberry.svg",
+        "syllables": 4
+      },
+      {
+        "word": "Помідор",
+        "key": "FOOD_WORD_TOMATO",
+        "art": "res://assets/objects/food/tomato.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Прямокутник",
+        "key": "SHAPE_WORD_RECTANGLE",
+        "art": "res://assets/objects/shapes/rectangle.svg",
+        "syllables": 4
+      },
+      {
+        "word": "Риба",
+        "key": "ALPH_WORD_UK_20",
+        "art": "res://assets/objects/alphabet/fish.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Свинка",
+        "key": "WORD_PIG",
+        "art": "res://assets/objects/animals/pig.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Серце",
+        "key": "SHAPE_WORD_HEART",
+        "art": "res://assets/objects/shapes/heart.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Сир",
+        "key": "FOOD_WORD_CHEESE",
+        "art": "res://assets/objects/food/cheese.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Слон",
+        "key": "WORD_ELEPHANT",
+        "art": "res://assets/objects/animals/elephant.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Собака",
+        "key": "WORD_DOG",
+        "art": "res://assets/objects/animals/dog.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Сосна",
+        "key": "WORLD_PLANTS_PINE_WORD",
+        "art": "res://assets/objects/world/pine.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Трава",
+        "key": "WORLD_PLANTS_GRASS_WORD",
+        "art": "res://assets/objects/world/grass.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Трикутник",
+        "key": "SHAPE_WORD_TRIANGLE",
+        "art": "res://assets/objects/shapes/triangle.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Усмішка",
+        "key": "ALPH_WORD_UK_23",
+        "art": "res://assets/objects/alphabet/smile.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Фонтан",
+        "key": "ALPH_WORD_UK_24",
+        "art": "res://assets/objects/alphabet/fountain.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Хліб",
+        "key": "FOOD_WORD_BREAD",
+        "art": "res://assets/objects/food/bread.svg",
+        "syllables": 1
+      },
+      {
+        "word": "Цибуля",
+        "key": "ALPH_WORD_UK_26",
+        "art": "res://assets/objects/alphabet/onion.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Черепаха",
+        "key": "ALPH_WORD_UK_27",
+        "art": "res://assets/objects/alphabet/turtle.svg",
+        "syllables": 4
+      },
+      {
+        "word": "Шапка",
+        "key": "ALPH_WORD_UK_28",
+        "art": "res://assets/objects/alphabet/hat.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Щітка",
+        "key": "ALPH_WORD_UK_29",
+        "art": "res://assets/objects/alphabet/brush.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Юла",
+        "key": "ALPH_WORD_UK_31",
+        "art": "res://assets/objects/alphabet/top.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Яблуко",
+        "key": "FOOD_WORD_APPLE",
+        "art": "res://assets/objects/food/apple.svg",
+        "syllables": 3
+      },
+      {
+        "word": "Єнот",
+        "key": "ALPH_WORD_UK_07",
+        "art": "res://assets/objects/alphabet/raccoon.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Індик",
+        "key": "ALPH_WORD_UK_11",
+        "art": "res://assets/objects/alphabet/turkey.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Їжак",
+        "key": "ALPH_WORD_UK_12",
+        "art": "res://assets/objects/alphabet/hedgehog.svg",
+        "syllables": 2
+      },
+      {
+        "word": "Ґудзик",
+        "key": "ALPH_WORD_UK_04",
+        "art": "res://assets/objects/alphabet/button.svg",
+        "syllables": 2
+      }
+    ]
+  }
+}

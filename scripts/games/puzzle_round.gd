@@ -2,7 +2,7 @@ class_name PuzzleRound
 extends RefCounted
 
 const PICTURES_PER_SESSION := 3
-const LAYOUTS := {"easy": Vector2i(2, 1), "normal": Vector2i(2, 2), "advanced": Vector2i(3, 2)}
+const LAYOUTS := {"easy": Vector2i(2, 1), "normal": Vector2i(2, 2), "advanced": Vector2i(3, 2), "expert": Vector2i(3, 3)}
 var ids: Array[String] = []
 var pictures: Array[String] = []
 var tray_order: Array[int] = []

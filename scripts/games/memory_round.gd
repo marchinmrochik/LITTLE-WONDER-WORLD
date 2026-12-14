@@ -1,7 +1,7 @@
 class_name MemoryRound
 extends RefCounted
 
-const PAIRS := {"easy": 2, "normal": 3, "advanced": 4}
+const PAIRS := {"easy": 2, "normal": 3, "advanced": 4, "expert": 6}
 var ids: Array[String] = []
 var deck: Array[String] = []
 var matched: Array[int] = []

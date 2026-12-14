@@ -31,19 +31,17 @@ func run() -> void:
 	var app := preload("res://scenes/core/app_root.tscn").instantiate();add_child(app)
 	for locale: String in ["en","uk"]:
 		SettingsManager.set_value("locale",locale);GameManager.navigate("activities");await frames()
-		for level: String in ["easy","normal","advanced"]:
-			var strip: DifficultyStrip=app.current_view.find_child("DifficultyStrip",true,false)
-			strip.buttons[level].pressed.emit();await frames()
+		# The level is chosen by grown-ups (the children's catalog has no switch any more).
+		expect(app.current_view.find_child("DifficultyStrip",true,false)==null,"The catalog has no level switch")
+		for level: String in ["easy","normal","advanced","expert"]:
+			GameManager.parents_unlocked=true;GameManager.navigate("settings");await frames()
+			var choice: Button=app.current_view.find_child("Difficulty_"+level,true,false)
+			choice.pressed.emit();await frames();await frames()
 			expect(SettingsManager.values.difficulty==level,"Actual choice persists: "+level)
-			for id: String in strip.buttons:
-				var button: ChildButton=strip.buttons[id]
-				expect(button.button_pressed==(id==level),"Exactly selected button remains pressed")
-				for state: String in ["normal","hover","pressed"]:
-					var style: StyleBoxFlat=button.get_theme_stylebox(state)
-					expect(style.border_width_left==(3 if id==level else 0),"Selection visible even while hovered/pressed")
-			strip.buttons[level].pressed.emit();await frames();expect(strip.buttons[level].button_pressed,"Repeated tap cannot deselect the level")
+			var picked: StyleBoxFlat=app.current_view.find_child("Difficulty_"+level,true,false).get_theme_stylebox("normal")
+			expect(picked.bg_color==UiKit.MINT,"The chosen level is marked: "+level)
 			SettingsManager.reload();GameManager.start_game("animals");await frames();GameManager.navigate("activities");await frames()
-			expect(app.current_view.find_child("DifficultyStrip",true,false).buttons[level].button_pressed,"Returning from a game keeps the selection")
+			expect(SettingsManager.values.difficulty==level and SkillLevels.difficulty("animals")==level,"Returning from a game keeps the selection")
 		if DisplayServer.get_name()!="headless":
 			await RenderingServer.frame_post_draw
 			var output := ProjectSettings.globalize_path("res://.local/qa/difficulty-art");DirAccess.make_dir_recursive_absolute(output);get_viewport().get_texture().get_image().save_png(output+"/"+locale+"_selection.png");captures+=1

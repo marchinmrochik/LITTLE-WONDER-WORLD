@@ -8,10 +8,18 @@ func run() -> void:
   SettingsManager.set_value("difficulty",level)
   for direction: float in [1.0,-1.0]:
    game.restart();game.completed[0]=true;game.advance_part();game.zoom_part(1);await get_tree().create_timer(.13).timeout;await frames()
-   var path: PackedVector2Array=game.trace.points;var center := Vector2(game.part().marker[0],game.part().marker[1]);var radius: float=center.distance_to(path[0]);mouse(screen(game,path[0]),true)
-   for i: int in range(1,181):
-    var angle: float=direction*i*TAU/180;move(screen(game,center+Vector2(cos(angle),sin(angle))*(radius+sin(i*1.9)*2)))
-   mouse(screen(game,path[0]),false);await get_tree().create_timer(.25).timeout;await frames()
-   expect(game.completed[1],"Actual imperfect mouse circle finishes clockwise/counterclockwise at "+level)
+   # The sun is traced around its rays; an imperfect mouse follows the outline either way round.
+   var path: PackedVector2Array=game.trace.points.duplicate()
+   if direction<0:path.reverse()
+   mouse(screen(game,path[0]),true)
+   var step := 0
+   for i: int in range(path.size()-1):
+    var count: int=maxi(2,ceili(path[i].distance_to(path[i+1])/4.0))
+    var normal: Vector2=(path[i+1]-path[i]).orthogonal().normalized()
+    for k: int in range(1,count+1):
+     step+=1;move(screen(game,path[i].lerp(path[i+1],k/float(count))+normal*sin(step*1.9)*2))
+   mouse(screen(game,path[-1]),false);await get_tree().create_timer(.25).timeout;await frames()
+   expect(game.part().id=="sun" or game.parts[1].id=="sun","Spring part 1 is the sun")
+   expect(game.completed[1],"Actual imperfect mouse trace of the sun finishes clockwise/counterclockwise at "+level)
    expect(game.state==game.State.READY,"Mouse circle returns to drawing selection without getting stuck")
  app.queue_free();await frames();await AudioManager.shutdown();print("MOUSE CIRCLE TESTS: %d checks, %d failures"%[checks,failures.size()]);get_tree().quit(0 if failures.is_empty() else 1)

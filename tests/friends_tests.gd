@@ -37,7 +37,8 @@ func run() -> void:
 			game.find_child("Character_"+character,true,false).pressed.emit();await frames()
 			expect(SettingsManager.values.body_character==character and game.board.texture.resource_path==BodyCharacterCatalog.definition(character).texture,"Boy/girl button selects the corresponding approved sprite")
 			for entry: Dictionary in game.entries:
-				game.explore_face=false;game.explore_hand=false;game.show_explore();await frames()
+				# Face parts live in the close-up face view, fingers in the hand view.
+				game.explore_face=entry.view=="face";game.explore_hand=entry.id in ["hand","finger"];game.show_explore();await frames()
 				var point: Vector2=game.board.anchor(entry.id)
 				expect(game.board.part_at(point-game.board.global_position)==entry.id,"Every character part has an unambiguous visible anchor: "+character+":"+entry.id)
 				touch(point);await frames();expect(game.selected==entry.id,"Actual touch names the selected character part")

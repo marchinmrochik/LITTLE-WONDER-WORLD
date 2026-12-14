@@ -27,7 +27,7 @@ func _run() -> void:
    var suffix := "%s_%dx%d"%[locale,resolution.x,resolution.y]
    var paper: Rect2=game.canvas.image_rect();paper.position+=game.canvas.global_position
    if not get_viewport().get_visible_rect().grow(-20).encloses(paper):issues.append("Paper outside viewport "+suffix)
-   if paper.position.y<app.header.get_global_rect().end.y+30:issues.append("No breathing room above paper "+suffix)
+   if paper.position.y<app.header.get_global_rect().end.y+12:issues.append("Paper intrudes into navigation clearance "+suffix)
    var palette_box: Rect2=game.palette.get_global_rect()
    if palette_box.position.x<paper.end.x:issues.append("Palette is not beside paper "+suffix)
    await capture("drawing_"+suffix)

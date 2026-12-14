@@ -93,10 +93,20 @@ func _check_controls(node: Node, context: String) -> void:
 				break
 			ancestor = ancestor.get_parent()
 	if node is BaseButton and node.is_visible_in_tree():
-		if not get_viewport().get_visible_rect().grow(1).encloses(node.get_global_rect()):
+		var rect := _visible_rect(node)
+		if rect.has_area() and not get_viewport().get_visible_rect().grow(1).encloses(rect):
 			issues.append(context + ": control outside viewport: " + str(node.name))
 	for child: Node in node.get_children():
 		_check_controls(child, context)
+
+func _visible_rect(control: Control) -> Rect2:
+	var rect := control.get_global_rect()
+	var ancestor := control.get_parent()
+	while ancestor != null and ancestor != app:
+		if ancestor is ScrollContainer:
+			rect = rect.intersection(ancestor.get_global_rect())
+		ancestor = ancestor.get_parent()
+	return rect
 
 func _frames() -> void:
 	for index: int in range(5):

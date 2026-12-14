@@ -2,8 +2,10 @@ class_name CountingRound
 extends RefCounted
 
 const ROUND_COUNT := 5
-const LIMITS := {"easy": 5, "normal": 10, "advanced": 10}
-const CHOICES := {"easy": 2, "normal": 3, "advanced": 4}
+const LIMITS := {"easy": 5, "normal": 10, "advanced": 10, "expert": 20}
+# The basket holds at most ten things; Expert asks for the larger numbers instead.
+const BASKET_LIMIT := 10
+const CHOICES := {"easy": 2, "normal": 3, "advanced": 4, "expert": 4}
 var theme_ids: Array[String] = []
 var targets: Array[int] = []
 var options: Array[int] = []
@@ -37,10 +39,13 @@ func begin(difficulty: String, selected_mode: String, random_seed: int = 0) -> b
 	else:
 		rng.seed = random_seed
 	mode = selected_mode
-	limit = LIMITS[difficulty]
+	limit = LIMITS[difficulty] if selected_mode == "choice" else mini(LIMITS[difficulty], BASKET_LIMIT)
 	choice_count = CHOICES[difficulty]
 	targets.clear()
-	for value: int in range(1, limit + 1):
+	var lowest := 1
+	if difficulty == "expert":
+		lowest = 6 if selected_mode == "choice" else 4
+	for value: int in range(lowest, limit + 1):
 		targets.append(value)
 	_shuffle(targets)
 	targets.resize(ROUND_COUNT)

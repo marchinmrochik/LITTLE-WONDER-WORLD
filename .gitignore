@@ -83,3 +83,5 @@ adbkey.pub
 
 # Legacy local catalog review file
 /design_catalog/reviews.json
+# Files the Claude desktop app may save next to the project.
+/Claude outputs/

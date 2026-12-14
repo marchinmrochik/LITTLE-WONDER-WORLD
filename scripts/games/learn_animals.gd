@@ -42,15 +42,14 @@ func _ready() -> void:
 	content.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var modes := UiKit.row(16)
 	content.add_child(modes)
+	modes.add_child(UiKit.title(_key("TITLE")))
+	modes.add_child(UiKit.spacer())
 	var explore := UiKit.button(_key("EXPLORE"), show_explore, UiKit.CREAM, "wave")
 	explore.name = "ExploreMode"
 	modes.add_child(explore)
 	var find := UiKit.button(_key("FIND"), start_quiz, UiKit.MINT, "search")
 	find.name = "FindMode"
 	modes.add_child(find)
-	modes.add_child(UiKit.spacer())
-	var title := UiKit.label(_key("TITLE"), 30, UiKit.GREEN)
-	modes.add_child(title)
 	body.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	content.add_child(body)
 	feedback_timer.one_shot = true
@@ -128,14 +127,14 @@ func _explore_animal(id: String) -> void:
 	last_explored_id = id
 	if is_instance_valid(repeat_word_button):
 		repeat_word_button.text = LocalizationManager.object_name(entry)
-	AudioManager.say(entry.word_key)
+	AudioManager.say_sequence([entry.word_key, Praise.animal_voice(id) if game_id == "animals" else ""])
 	var card := body.find_child("Animal_" + id, true, false) as Control
 	_animate_card(card)
 
 func start_quiz() -> void:
 	AudioManager.stop_voice()
 	session_awarded = false
-	if model.begin(SettingsManager.values.difficulty):
+	if model.begin(SkillLevels.difficulty()):
 		_show_question()
 
 func _show_question() -> void:
@@ -146,16 +145,15 @@ func _show_question() -> void:
 	prompt.alignment = BoxContainer.ALIGNMENT_CENTER
 	body.add_child(prompt)
 	fox = FoxieView.new()
-	fox.custom_minimum_size = Vector2(100, 96)
+	fox.custom_minimum_size = Vector2(56, 48)
 	prompt.add_child(fox)
 	fox.set_state("thinking")
 	message = UiKit.label("", 31)
 	message.text = LocalizationManager.text(entry.prompt_key)
 	message.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	prompt.add_child(message)
-	var repeat := UiKit.button("", repeat_prompt, UiKit.MINT, "speaker")
+	var repeat := UiKit.compact_tool_button("VOICE_TEST", repeat_prompt, "speaker")
 	repeat.name = "RepeatPrompt"
-	repeat.custom_minimum_size = Vector2(80, 72)
 	repeat.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	prompt.add_child(repeat)
 	var cards := UiKit.row(24)
@@ -163,7 +161,7 @@ func _show_question() -> void:
 	cards.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	body.add_child(cards)
 	for id: String in model.options:
-		cards.add_child(_animal_card(_entry(id), choose.bind(id), 280 if model.choice_count == 2 else 220))
+		cards.add_child(_animal_card(_entry(id), choose.bind(id), 280 if model.choice_count == 2 else 220 if model.choice_count <= 4 else 172))
 	body.add_child(_star_row(model.solved))
 	repeat_prompt()
 
@@ -197,14 +195,14 @@ func choose(id: String) -> void:
 		last_card.add_theme_stylebox_override("normal", UiKit.panel(UiKit.MINT, 28, 18))
 		message.text = LocalizationManager.text(_key("CORRECT"))
 		fox.react()
-		AudioManager.play_sfx("sparkle")
-		AudioManager.say(_key("CORRECT"))
+		AudioManager.play_sfx("correct")
+		AudioManager.say(Praise.success())
 		_animate_card(last_card)
 		feedback_timer.start(_feedback_duration(1.0))
 	else:
 		message.text = LocalizationManager.text(_key("TRY_AGAIN"))
 		fox.set_state("encouraging")
-		AudioManager.say(_key("TRY_AGAIN"))
+		AudioManager.say(Praise.retry())
 		feedback_timer.start(_feedback_duration(0.65))
 
 func _feedback_duration(minimum: float) -> float:
@@ -261,8 +259,8 @@ func _show_complete() -> void:
 func _animal_card(entry: Dictionary, action: Callable, width: int) -> ChildButton:
 	var card := UiKit.button("", action, UiKit.CREAM)
 	card.name = "Animal_" + entry.id
-	card.custom_minimum_size = Vector2(width, 330)
-	card.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	card.custom_minimum_size = Vector2(width, 280)
+	card.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	var items := UiKit.column(8)
 	items.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	card.add_child(items)
@@ -275,7 +273,7 @@ func _animal_card(entry: Dictionary, action: Callable, width: int) -> ChildButto
 	picture.texture = load(entry.illustration) as Texture2D
 	picture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	picture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	picture.custom_minimum_size.y = 240
+	picture.custom_minimum_size.y = 175
 	picture.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	picture.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	items.add_child(picture)

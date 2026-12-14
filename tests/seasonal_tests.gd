@@ -42,11 +42,22 @@ func run() -> void:
      var pair: Array=game.part().marker;click(game,Vector2(pair[0],pair[1]));await get_tree().create_timer(.12).timeout;await frames()
      expect(game.state==game.State.TRACE,"Mouse chooses marker and reaches enlarged guide")
      expect(AudioManager.local_voice_available(game.part_prompt(),locale),"Every seasonal actor has local language speech")
-     var path: PackedVector2Array=game.trace.points.duplicate();mouse(screen(game,path[0]),true)
-     for n: int in range(1,path.size()):move(screen(game,path[n]))
-     mouse(screen(game,path[-1]),false);await get_tree().create_timer(.24).timeout;await frames()
+     for stroke: int in range(game.part().strokes.size()):
+      var path: PackedVector2Array=game.trace.points.duplicate();mouse(screen(game,path[0]),true)
+      for n: int in range(1,path.size()):move(screen(game,path[n]))
+      mouse(screen(game,path[-1]),false)
+     await get_tree().create_timer(.24).timeout;await frames()
      expect(game.completed[i],"Actual mouse tracing reveals the chosen actor")
-     if i==0:expect(game.available_parts().size()==11,"Anchor unlocks eleven independently selectable markers")
+     if i == 0:
+      expect(game.available_parts().size()==11,"Anchor unlocks eleven independently selectable markers")
+      var discovery: Dictionary = game.get_idle_action()
+      var actor: Dictionary = game.parts[0]
+      expect(discovery.get("from") == screen(game, game.board.interaction_point(actor)), "First completed actor offers a tap")
+      var effects: int = game.board.effect_count
+      mouse(discovery.from, true);mouse(discovery.from, false)
+      expect(game.board.effect_count == effects + 1, "Tapping the hint triggers the actor")
+      var next_marker: Array = game.part().marker
+      expect(game.get_idle_action().get("from") == screen(game, Vector2(next_marker[0], next_marker[1])), "Next idle cue returns to drawing")
     expect(game.state==game.State.PLAY and not game.has_node("CompletionParty"),"Season remains open ended after all elements are drawn")
     for part: Dictionary in game.parts:
      var count: int=game.board.effect_count;click(game,Vector2(part.marker[0],part.marker[1]));expect(game.board.effect_count==count+1,"Every drawn actor responds to its actual mouse hit target")

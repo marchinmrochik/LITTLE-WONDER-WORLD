@@ -43,7 +43,7 @@ func _entry(id: String) -> Dictionary:
 
 func start_session() -> void:
 	session_awarded = false
-	if model.begin(SettingsManager.values.difficulty):
+	if model.begin(SkillLevels.difficulty()):
 		_show_question()
 
 func _clear_body() -> void:
@@ -65,38 +65,40 @@ func _show_question() -> void:
 	_clear_body()
 	state = State.QUESTION
 	selected_id = model.target
-	var heading := UiKit.row(16)
+	var heading := UiKit.row(12)
 	body.add_child(heading)
-	heading.add_child(UiKit.label("FEED_TITLE", 30, UiKit.GREEN))
-	heading.add_child(UiKit.spacer())
-	heading.add_child(UiKit.label("FEED_HINT", 25))
-	var prompt := UiKit.row(12)
-	prompt.alignment = BoxContainer.ALIGNMENT_CENTER
-	body.add_child(prompt)
-	message = UiKit.label("", 30)
+	heading.add_child(UiKit.title("FEED_TITLE"))
+	message = UiKit.paragraph("", 22)
 	message.text = LocalizationManager.text(_entry(model.target).prompt_key)
-	prompt.add_child(message)
-	var repeat := UiKit.button("", repeat_prompt, UiKit.MINT, "speaker")
+	message.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	message.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	heading.add_child(message)
+	var repeat := UiKit.compact_tool_button("VOICE_TEST", repeat_prompt, "speaker")
 	repeat.name = "RepeatPrompt"
-	repeat.custom_minimum_size.x = 76
-	prompt.add_child(repeat)
+	heading.add_child(repeat)
 	var center := CenterContainer.new()
 	center.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	body.add_child(center)
 	drop_zone = UiKit.card(UiKit.CREAM)
 	drop_zone.add_theme_stylebox_override("panel", UiKit.panel(UiKit.CREAM, 28, 12))
 	drop_zone.name = "FeedingTarget"
-	drop_zone.custom_minimum_size = Vector2(360, 230)
+	drop_zone.custom_minimum_size = Vector2(520, 230)
 	center.add_child(drop_zone)
+	var target := drop_zone
+	var fit := func() -> void:
+		target.custom_minimum_size.y = clampf(center.size.y - 12, 230, 340)
+	center.resized.connect(fit)
+	fit.call_deferred()
 	var target_content := UiKit.column(0)
 	target_content.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	drop_zone.add_child(target_content)
 	fox = FoxieView.new()
 	fox.custom_minimum_size = Vector2(240, 170)
+	fox.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	fox.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	target_content.add_child(fox)
 	fox.set_state("thinking")
-	var target_hint := UiKit.label("FEED_DROP", 23, UiKit.GREEN)
+	var target_hint := UiKit.label("FEED_HINT", 21, UiKit.GREEN)
 	target_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	target_content.add_child(target_hint)
 	var tray := UiKit.row(14)
@@ -127,7 +129,8 @@ func _food_card(entry: Dictionary) -> FoodCard:
 	var card := FoodCard.new()
 	card.name = "Food_" + entry.id
 	card.food_id = entry.id
-	card.custom_minimum_size = Vector2(200, 172)
+	# Expert shows six foods: smaller cards keep the tray on one line.
+	card.custom_minimum_size = Vector2(200, 172) if model.options.size() <= 5 else Vector2(168, 150)
 	card.focus_mode = Control.FOCUS_ALL
 	card.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	card.add_theme_stylebox_override("panel", UiKit.panel(UiKit.CREAM, 24, 10))
@@ -258,7 +261,7 @@ func _offer(id: String) -> void:
 	AudioManager.say("FEED_CORRECT" if result == "correct" else "FEED_TRY_AGAIN")
 	fox.set_state("happy" if result == "correct" else "encouraging")
 	if result == "correct":
-		AudioManager.play_sfx("sparkle")
+		AudioManager.play_sfx("correct")
 		_eat(id)
 	var duration := 1.1
 	if AudioManager.voice.playing:

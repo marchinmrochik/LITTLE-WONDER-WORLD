@@ -17,6 +17,12 @@ var count_label: Label
 var group := "all"
 var binding_signature := ""
 var filter_buttons: Dictionary={}
+# Optional custom filters: [[group id, label key], ...]; entries may carry their own "group".
+var groups: Array=[]:
+ set(value):
+  groups=value
+  if is_inside_tree():build_filters()
+var groups_row: HBoxContainer
 
 static func show_for(owner: Node,items: Array,callback: Callable,count: int=1) -> MaterialPicker:
  var root: Control=owner.get_tree().get_first_node_in_group("app_root")
@@ -33,10 +39,8 @@ func _ready() -> void:
  for side: String in ["left","right","top","bottom"]:margin.add_theme_constant_override("margin_"+side,40)
  var panel := UiKit.card();margin.add_child(panel);var column := UiKit.column(10);panel.add_child(column)
  var top := UiKit.row(12);column.add_child(top);top.add_child(UiKit.label("MATERIAL_CHOOSE",30,UiKit.GREEN));top.add_child(UiKit.spacer());top.add_child(UiKit.button("CANCEL",app.close_modal,UiKit.CREAM))
- var groups := UiKit.row(8);column.add_child(groups)
- for item: Array in [["all","MATERIAL_ALL"],["animals","WORLD_ANIMALS"],["food","MATERIAL_FOOD"],["shapes","SHAPES_TITLE"]]:
-  if item[0]!="all" and not entries.any(func(e: Dictionary) -> bool:return category(e)==item[0]):continue
-  var button := UiKit.button(item[1],filter_group.bind(item[0]),UiKit.MINT);button.add_theme_font_size_override("font_size",20);groups.add_child(button);filter_buttons[item[0]]=button
+ groups_row = UiKit.row(8);column.add_child(groups_row)
+ build_filters()
  scroll.name="MaterialScroll";scroll.size_flags_vertical=Control.SIZE_EXPAND_FILL;scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED;column.add_child(scroll)
  grid.size_flags_horizontal=Control.SIZE_EXPAND_FILL;scroll.add_child(grid)
  scroll.get_v_scroll_bar().value_changed.connect(func(_v: float) -> void:sync())
@@ -45,7 +49,17 @@ func _ready() -> void:
  bottom.add_child(UiKit.button("MATERIAL_RANDOM",func() -> void:finish([]),UiKit.CREAM))
  play_button=UiKit.button("PLAY",func() -> void:finish(chosen.duplicate()),UiKit.MINT);play_button.name="PlaySelected";bottom.add_child(play_button)
  filter_group("all")
+func build_filters() -> void:
+ for child: Node in groups_row.get_children():
+  groups_row.remove_child(child);child.queue_free()
+ filter_buttons.clear()
+ var options: Array=[["all","MATERIAL_ALL"]]+(groups if not groups.is_empty() else [["animals","WORLD_ANIMALS"],["food","MATERIAL_FOOD"],["shapes","SHAPES_TITLE"]])
+ for item: Array in options:
+  if item[0]!="all" and not entries.any(func(e: Dictionary) -> bool:return category(e)==item[0]):continue
+  var button := UiKit.button(item[1],filter_group.bind(item[0]),UiKit.MINT);button.name="Filter_"+str(item[0]);button.add_theme_font_size_override("font_size",20);groups_row.add_child(button);filter_buttons[item[0]]=button
+ if is_instance_valid(play_button):filter_group("all")
 func category(entry: Dictionary) -> String:
+ if entry.has("group"):return str(entry.group)
  var path: String=entry.get("illustration","")
  for kind: String in ["animals","food","shapes"]:
   if "/"+kind+"/" in path:return kind
@@ -75,7 +89,7 @@ func sync() -> void:
   if not button.visible:continue
   var index := first+i;var entry: Dictionary=filtered[index];button.set_meta("entry_id",str(entry.id));button.name="Material_"+str(index)
   button.position=Vector2((index%COLUMNS)*width/COLUMNS,floori(index/float(COLUMNS))*ROW_HEIGHT);button.size=Vector2(width/COLUMNS-10,ROW_HEIGHT-10)
-  var image: TextureRect=button.get_child(0).get_child(0);var texture: Texture2D=load(entry.illustration)
+  var image: TextureRect=button.get_child(0).get_child(0);var texture: Texture2D=entry.texture if entry.has("texture") else load(entry.illustration)
   if not entry.get("art_region",[]).is_empty():
    var region: Array=entry.art_region;var atlas := AtlasTexture.new();atlas.atlas=texture;atlas.region=Rect2(region[0],region[1],region[2],region[3]);texture=atlas
   image.texture=texture
@@ -89,7 +103,7 @@ func select(id: String) -> void:
  else:chosen.pop_front();chosen.append(id)
  for entry: Dictionary in entries:
   if str(entry.id)==id:
-   if speak_selection:AudioManager.say(entry.get("word_key",""))
+   if speak_selection and AudioManager.local_voice_available(entry.get("word_key",""),SettingsManager.values.locale):AudioManager.say(entry.get("word_key",""))
    break
  sync()
 func finish(ids: Array) -> void:

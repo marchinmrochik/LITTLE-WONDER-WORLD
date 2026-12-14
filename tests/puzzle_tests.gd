@@ -18,8 +18,8 @@ func _run() -> void:
 	ProgressManager.reload()
 	SettingsManager.set_value("reduced_motion", true)
 	SettingsManager.set_value("music_enabled", false)
-	_expect(ContentManager.puzzles.size() == 6, "Six puzzle pictures available")
-	_expect(AnimalCatalog.validate(ContentManager.puzzles, true, 6).is_empty(), "Original art and reused word resources validate")
+	_expect(ContentManager.puzzles.size() == 14, "Fourteen puzzle pictures available")
+	_expect(AnimalCatalog.validate(ContentManager.puzzles, true, 8).is_empty(), "Original art and reused word resources validate")
 	var ids: Array[String] = []
 	for entry: Dictionary in ContentManager.puzzles:
 		ids.append(entry.id)
@@ -77,7 +77,8 @@ func _run() -> void:
 		game.hint_button.pressed.emit()
 		_expect(game.template.visible, "Hint toggles back on")
 		game.find_child("RepeatWord", true, false).pressed.emit()
-		_expect(AudioManager.voice.stream.resource_path.ends_with("word_" + game.model.picture_id() + ".wav"), "Animal word reuses local English audio under both locales")
+		# Themed pictures (forest rabbit, pond fish) reuse the plain animal word recording.
+		_expect(AudioManager.voice.stream.resource_path == ContentManager.voice_path(game._entry().word_key, SettingsManager.values.locale), "Puzzle word plays its own recorded word")
 		# Verify actual AtlasTexture crops as well as the model's rectangle arithmetic.
 		for difficulty: String in ["easy", "normal", "advanced"]:
 			game.model.begin(difficulty, 42)

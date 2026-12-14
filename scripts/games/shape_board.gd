@@ -2,7 +2,7 @@ class_name ShapeBoard
 extends RefCounted
 
 const BOARD_COUNT := 3
-const COUNTS := {"easy": 2, "normal": 3, "advanced": 4}
+const COUNTS := {"easy": 2, "normal": 3, "advanced": 4, "expert": 6}
 var ids: Array[String] = []
 var boards: Array = []
 var sources: Array[String] = []

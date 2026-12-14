@@ -50,8 +50,8 @@ func _entry() -> Dictionary:
 
 func start_session() -> void:
 	session_awarded = false
-	if model.begin(SettingsManager.values.difficulty,0,chosen_picture):
-		hint_visible = SettingsManager.values.difficulty == "easy"
+	if model.begin(SkillLevels.difficulty(),0,chosen_picture):
+		hint_visible = SkillLevels.difficulty() == "easy"
 		_show_picture()
 
 func _clear_body() -> void:
@@ -73,32 +73,31 @@ func _clear_body() -> void:
 func _show_picture() -> void:
 	_clear_body()
 	state = State.BUILDING
-	atlas = load(_entry().illustration)
+	# The board shows the picture at about 1.5x its SVG size.
+	atlas = UiKit.sharp(_entry().illustration, 1.5)
 	var heading := UiKit.row(12)
 	body.add_child(heading)
-	heading.add_child(UiKit.label("PUZZLES_TITLE", 30, UiKit.GREEN))
-	heading.add_child(UiKit.spacer())
+	heading.add_child(UiKit.title("PUZZLES_TITLE"))
+	heading.add_child(UiKit.hint("PUZZLES_HINT"))
 	heading.add_child(UiKit.button("MATERIAL_CHOOSE",choose_material,UiKit.MINT))
-	heading.add_child(UiKit.label("PUZZLES_HINT", 25))
 	var prompt := UiKit.row(14)
 	prompt.alignment = BoxContainer.ALIGNMENT_CENTER
 	body.add_child(prompt)
 	fox = FoxieView.new()
-	fox.custom_minimum_size = Vector2(96, 76)
+	fox.custom_minimum_size = Vector2(56, 48)
 	prompt.add_child(fox)
 	fox.set_state("thinking")
-	message = UiKit.label("PUZZLES_INTRO", 28)
+	message = UiKit.label("PUZZLES_INTRO", 23)
 	message.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	prompt.add_child(message)
-	var repeat := UiKit.button("", repeat_instruction, UiKit.MINT, "speaker")
+	var repeat := UiKit.compact_tool_button("VOICE_TEST", repeat_instruction, "speaker")
 	repeat.name = "RepeatPrompt"
-	repeat.custom_minimum_size.x = 76
 	repeat.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	prompt.add_child(repeat)
 	var center := CenterContainer.new()
 	center.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	body.add_child(center)
-	var play_area := UiKit.row(44)
+	var play_area := UiKit.row(24)
 	center.add_child(play_area)
 	var frame := UiKit.card()
 	frame.name = "PuzzleBoard"
@@ -108,7 +107,7 @@ func _show_picture() -> void:
 	board_surface.custom_minimum_size = Vector2(360, 360)
 	frame.add_child(board_surface)
 	template = _picture(atlas)
-	template.modulate.a = 0.23
+	template.modulate.a = 0.42
 	board_surface.add_child(template)
 	template.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	template.visible = hint_visible
@@ -134,6 +133,9 @@ func _show_picture() -> void:
 	tray.add_theme_constant_override("h_separation", 12)
 	tray.add_theme_constant_override("v_separation", 12)
 	tray_center.add_child(tray)
+	center.resized.connect(_fit_board.bind(center, tray))
+	tray.minimum_size_changed.connect(func() -> void: _fit_board(center, tray))
+	_fit_board.call_deferred(center, tray)
 	for piece: int in model.tray_order:
 		var card := DragCard.new()
 		card.name = "Piece_" + str(piece)
@@ -208,6 +210,17 @@ func restart_picture() -> void:
 	model.reset_picture()
 	_show_picture()
 
+func _fit_board(area: Control, tray: Control) -> void:
+	if not is_instance_valid(area) or not area.is_inside_tree() or not is_instance_valid(tray):
+		return
+	var side := clampf(minf(area.size.y - 36, area.size.x - tray.get_combined_minimum_size().x - 60), 360, 560)
+	var dimensions := Vector2.ONE * floorf(side)
+	board_surface.custom_minimum_size = dimensions
+	for piece: int in slots:
+		var region := model.region(piece, dimensions)
+		slots[piece].position = region.position
+		slots[piece].size = region.size
+
 func begin_drag(piece: int, pointer: int, point: Vector2) -> void:
 	if not overlay_paused and not focus_paused and state == State.FEEDBACK and not model.picture_complete():
 		_finish_feedback()
@@ -218,7 +231,7 @@ func begin_drag(piece: int, pointer: int, point: Vector2) -> void:
 	drag_piece = piece
 	preview = _picture(_piece_texture(piece))
 	# Match the target aspect ratio, but keep the preview small enough for the tray.
-	var cell := model.region(piece, Vector2(360, 360)).size
+	var cell := model.region(piece, board_surface.size).size
 	preview.size = cell * minf(1.0, 180.0 / maxf(cell.x, cell.y))
 	preview.z_index = 20
 	add_child(preview)
@@ -270,7 +283,7 @@ func _release_piece(point: Vector2, traveled: bool) -> void:
 		source_cards[piece].modulate.a = 0.0
 		source_cards[piece].mouse_filter = Control.MOUSE_FILTER_IGNORE
 		source_cards[piece].focus_mode = Control.FOCUS_NONE
-		AudioManager.play_sfx("sparkle")
+		AudioManager.play_sfx("correct")
 		if SettingsManager.values.reduced_motion:
 			_reveal_piece(piece)
 		else:

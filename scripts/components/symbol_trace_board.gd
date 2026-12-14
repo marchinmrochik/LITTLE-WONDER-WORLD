@@ -9,7 +9,7 @@ func _ready() -> void:
 func camera_scale() -> float:return minf(size.x/600.0,size.y/660.0)
 func from_world(at: Vector2) -> Vector2:return (size-Vector2(400,640)*camera_scale())*.5+Vector2(0,120)*camera_scale()+at*camera_scale()
 func to_world(at: Vector2) -> Vector2:return (at-(size-Vector2(400,640)*camera_scale())*.5-Vector2(0,120)*camera_scale())/camera_scale()
-func tolerance() -> float:return {"easy":52.0,"normal":44.0,"advanced":36.0}[SettingsManager.values.difficulty]/camera_scale()
+func tolerance() -> float:return {"easy":52.0,"normal":44.0,"advanced":36.0}[SkillLevels.capped()]/camera_scale()
 func _process(delta: float) -> void:
  if lesson==null or lesson.paused():return
  age+=delta;queue_redraw()

@@ -5,6 +5,12 @@ var greeting: Label
 var pet_buttons: Dictionary={}
 var pet_scroll: TouchScroll
 
+func _switch_child(child: int) -> void:
+	if child != Profiles.current() and Profiles.switch_to(child):
+		get_tree().get_first_node_in_group("app_root").call_deferred("_show_route", "home")
+	AudioManager.play_sfx("sparkle")
+	AudioManager.say(CompanionCatalog.word_key(SettingsManager.values.companion))
+
 func _ready() -> void:
 	var center := CenterContainer.new()
 	var layout := UiKit.column(12);add_child(layout);layout.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -15,15 +21,41 @@ func _ready() -> void:
 	left.custom_minimum_size.x = 500
 	left.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	content.add_child(left)
-	var title := UiKit.label("WELCOME", 57)
+	# With several children the "who is playing" chips take the place of the short hint line.
+	var several := Profiles.count() > 1
+	var title := UiKit.label("WELCOME", 50 if several else 57)
 	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	left.add_child(title)
-	left.add_child(UiKit.paragraph("WELCOME_HINT", 25))
-	var play := UiKit.button("PLAY", func() -> void: GameManager.navigate("activities"), Color("ffe0a1"), "play")
+	if not several:
+		left.add_child(UiKit.paragraph("WELCOME_HINT", 25))
+	else:
+		var who := UiKit.row(10)
+		who.name = "WhoPlays"
+		left.add_child(who)
+		who.add_child(UiKit.label("WHO_PLAYS", 22, UiKit.GREEN))
+		for child: int in range(Profiles.count()):
+			var chip := PictureCard.make(CompanionCatalog.illustration(Profiles.companion_of(child)), 68, "Child_%d" % child, UiKit.MINT if child == Profiles.current() else Color("fffdf7"))
+			chip.pressed.connect(_switch_child.bind(child))
+			who.add_child(chip)
+		if not Profiles.asked:
+			Profiles.asked = true
+			AudioManager.say("WHO_PLAYS_SAY")
+	# Two ways in: today's short path, or every game in the catalog.
+	var daily := UiKit.button("DAILY_BUTTON", func() -> void: GameManager.navigate("daily"), Color("ffe0a1"), "play")
+	daily.name = "DailyButton"
+	daily.custom_minimum_size = Vector2(380, 96)
+	daily.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	daily.add_theme_font_size_override("font_size", 32)
+	var plan := DailyPlan.current()
+	var done: int = plan.stops.filter(func(stop: Dictionary) -> bool: return stop.done).size()
+	if done > 0:
+		daily.text += "   " + LocalizationManager.text("DAILY_PROGRESS").format({"done": done, "total": plan.stops.size()})
+	left.add_child(daily)
+	var play := UiKit.button("ALL_GAMES", func() -> void: GameManager.navigate("activities"), UiKit.MINT, "next")
 	play.name = "PlayButton"
-	play.custom_minimum_size = Vector2(310, 88)
+	play.custom_minimum_size = Vector2(300, 80)
 	play.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
-	play.add_theme_font_size_override("font_size", 32)
+	play.add_theme_font_size_override("font_size", 26)
 	left.add_child(play)
 	var right := UiKit.column(0)
 	content.add_child(right)
@@ -34,7 +66,7 @@ func _ready() -> void:
 	bubble.add_child(greeting)
 	var portrait_button := Button.new()
 	portrait_button.name = "FoxieButton"
-	portrait_button.custom_minimum_size = Vector2(360, 360)
+	portrait_button.custom_minimum_size = Vector2(360, 300)
 	portrait_button.flat = true
 	portrait_button.tooltip_text = LocalizationManager.text("SAY_HELLO")
 	var portrait_row := UiKit.row(8);right.add_child(portrait_row)
@@ -50,6 +82,11 @@ func _ready() -> void:
 		AudioManager.play_sfx("sparkle")
 		AudioManager.say(CompanionCatalog.word_key(SettingsManager.values.companion))
 	)
+
+	var friend := UiKit.button("PET_PLAY", func() -> void: GameManager.navigate("meadow"), UiKit.MINT, "play")
+	friend.name = "PlayWithFriend"
+	friend.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	right.add_child(friend)
 
 	layout.add_child(UiKit.label("PET_CHOOSE",24,UiKit.GREEN))
 	pet_scroll=TouchScroll.new();pet_scroll.name="PetScroll";pet_scroll.horizontal=true;pet_scroll.vertical_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED;pet_scroll.custom_minimum_size.y=120;layout.add_child(pet_scroll)

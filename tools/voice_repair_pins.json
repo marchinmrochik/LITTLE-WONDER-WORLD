@@ -3,8 +3,8 @@
   "note": "Repair recordings protected from accidental routine regeneration; human listening remains pending.",
   "clips": {
     "uk:FOX_HELLO": {
-      "sha256": "bdf6761c9d781313637e9abb9973c03a035190e53bce250cfbf2f2de1faced17",
-      "variant": "repair028",
+      "sha256": "5e6eff6cdf114f5ab655c59c5c5efda726a964cbd47afae68fa7477db19ac644",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:FOX_HAPPY": {
@@ -98,8 +98,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORD_CHICKEN": {
-      "sha256": "0ac1d134adfb69b0ca1333d390fe20d77a343e60eedfe751208e84c94fb9848a",
-      "variant": "repair028",
+      "sha256": "855e9142ab30b4785da05d5d7b087250faa4c316cdcbc23e1ef73a6724136b6a",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:FIND_CHICKEN": {
@@ -118,8 +118,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORD_BEAR": {
-      "sha256": "fe2a2b586aa8563b016a7c5bf710d2a922b156f93660cf2a6fd141a61fd9bd48",
-      "variant": "repair028",
+      "sha256": "09d92911b3b17e4c2c0a5097c382733c142d45d618cb592021eaefdb4b96bf19",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:FIND_BEAR": {
@@ -138,8 +138,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORD_ELEPHANT": {
-      "sha256": "1c5fdca0a56f80427d0a48ec01bc5ceecdb0c50d98e2bbd2e8a43675b7b22d28",
-      "variant": "repair028",
+      "sha256": "418e77614152c342236d07fe3d4801a0778f8d0187db2aac268fe945b9fbdd4f",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:FIND_ELEPHANT": {
@@ -183,8 +183,8 @@
       "listening_status": "unreviewed"
     },
     "uk:COLOR_WORD_BLUE": {
-      "sha256": "132887e4fc0e76df401968bc42015af89ad087fdf27cf5ceee21fb8029e63e72",
-      "variant": "repair028",
+      "sha256": "fbbbd25f01bb2c4f9fc46797faa1330cf38acd333b380748dbcb95f9b248c0fa",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:COLOR_FIND_BLUE": {
@@ -313,8 +313,8 @@
       "listening_status": "unreviewed"
     },
     "uk:FOOD_WORD_CHEESE": {
-      "sha256": "af08a9a6b961292dd0dc8a79d76cb2c17c26e1d60906cc20c9966edb2951e863",
-      "variant": "repair028",
+      "sha256": "dd42420bbbdc20c77038713435770dc7d841461d2b0b02f71f9b04b5c60b26ae",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:FOOD_GIVE_CHEESE": {
@@ -333,8 +333,8 @@
       "listening_status": "unreviewed"
     },
     "uk:FOOD_WORD_STRAWBERRY": {
-      "sha256": "96d01d5fb59bed3025d10067126b4d9e4b24c9a424ebf1c26df55ba48af7f3eb",
-      "variant": "repair028",
+      "sha256": "50b05638fd1735b494aad265d558aef036c05510894804d0c4704726e5bbe07f",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:FOOD_GIVE_STRAWBERRY": {
@@ -353,8 +353,8 @@
       "listening_status": "unreviewed"
     },
     "uk:FOOD_WORD_ORANGE": {
-      "sha256": "37492c9e976b90d5f67f846b572b48d0bff4f1fcae44c12572554dfb8b4e96db",
-      "variant": "repair028",
+      "sha256": "3b34899f8021f99bde1a51c7a39592e240b355b7eb3ef6348cee7f8c4ae1fb57",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:FOOD_GIVE_ORANGE": {
@@ -428,8 +428,8 @@
       "listening_status": "unreviewed"
     },
     "uk:SHAPE_WORD_SQUARE": {
-      "sha256": "491c759b9b78102956f9a0d4adc639ad2353709cadcac2f1fcd93df0ed340101",
-      "variant": "repair028",
+      "sha256": "e7bcc14fd85fa97909355527ffc196b6b3ad8f5af7a0de58c2d302d893ed678a",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:SHAPE_FIND_SQUARE": {
@@ -468,8 +468,8 @@
       "listening_status": "unreviewed"
     },
     "uk:SHAPE_WORD_HEART": {
-      "sha256": "eac04d19e846df4be9fcc5d9df303eed0d26a0811a654716b1ba3644c055504f",
-      "variant": "repair028",
+      "sha256": "5811edce5301c14db96fc5ebaa094b63d5a4aacea3d2bf79d6825b4d96b155df",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:SHAPE_FIND_HEART": {
@@ -548,8 +548,8 @@
       "listening_status": "unreviewed"
     },
     "uk:COUNT_NUMBER_3": {
-      "sha256": "f70f795a6dc2f48222a3f4f5f128b6088d79469c5a54a63bbf1e53faff337898",
-      "variant": "repair028",
+      "sha256": "82005d7ef0b8869290a6ca727ea6a07745bbe5afe71c6f67595b1188b0207e4c",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:COUNT_NUMBER_4": {
@@ -558,13 +558,13 @@
       "listening_status": "unreviewed"
     },
     "uk:COUNT_NUMBER_5": {
-      "sha256": "7a156c857f4a007f71f6790837bc773ddc6fd244b1c75887f777eca8a0eb1fe5",
-      "variant": "repair028",
+      "sha256": "6568b41cfa859465fc04052d11b623370d1e26b8216595d4cf6f45557f536059",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:COUNT_NUMBER_6": {
-      "sha256": "bc5d04664a4b1f5f04103d489dd4201a30e0b3c702467af7b0d6a3d9fda96e66",
-      "variant": "repair028",
+      "sha256": "461170bd31dd5c537f697db4ff30f19d0b2cb36c64d4a28917407e696f42fc9d",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:COUNT_NUMBER_7": {
@@ -573,18 +573,18 @@
       "listening_status": "unreviewed"
     },
     "uk:COUNT_NUMBER_8": {
-      "sha256": "41eea332fb3824815204a5e849f0ebbcea06d8d98ddb2d007b0d2f48ebb18b10",
-      "variant": "repair028",
+      "sha256": "79390f76ae51fe11fab01e8d9bd62a5889edb868ff45ac1b1a43453fc369bd20",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:COUNT_NUMBER_9": {
-      "sha256": "f8cf0b47c736f1c53e70212df4d77f4d822f28d49c1a05187f8569e918e80e17",
-      "variant": "repair028",
+      "sha256": "20c1b70ffcda21ad7e3d0dd7df3b8d0a561cc9e4aca90165baa1cf50783f96c9",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:COUNT_NUMBER_10": {
-      "sha256": "86c7c48756d058c1fd417d7321277e0a663865ae29022d6e254c2343e2acc282",
-      "variant": "repair028",
+      "sha256": "92aedacc305c0dd0263bea74e87a1a140b8dbbe96dde2758b7d23aeffc8ab240",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:COUNT_HOW_APPLES": {
@@ -838,13 +838,13 @@
       "listening_status": "unreviewed"
     },
     "uk:BOOK_WORD_BUTTERFLY": {
-      "sha256": "6af0e8efa15ecadfc58d748bc92648cb6e7409d030682a7b1ebd824fc9dbe8c8",
-      "variant": "repair028",
+      "sha256": "b35afcfad8c683ccb63d309749187d126c9f81d7cd958362306ea7785c1b4a67",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BOOK_WORD_FISH": {
-      "sha256": "9ee030b1e2a12bc144ec0ad6b999bbf6af96723223031023770ad1c6dac24c2c",
-      "variant": "repair028",
+      "sha256": "891af038636497b6d5c6bf200a9c73cfeeddcafa439cff9c9f82f9b263e755de",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BOOK_WORD_HOUSE": {
@@ -863,8 +863,8 @@
       "listening_status": "unreviewed"
     },
     "uk:BOOK_WORD_DINOSAUR": {
-      "sha256": "7ded3d10f3b1cdbcdd3a43e5057de60c6362ae0e767c37e91a95aba883605bd3",
-      "variant": "repair028",
+      "sha256": "44de55333f910ea5d67d70f5fee095fe08bf9696068c1b4128ce41868a11668b",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BOOK_WORD_RAINBOW": {
@@ -883,18 +883,18 @@
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_02": {
-      "sha256": "6518550d83af17df099d01e265b174e2ee639f72a22dcb8d2cdd176d6dc42343",
-      "variant": "repair028",
+      "sha256": "0a28c5e551aa63321890c9cc45b91a16741f9b5d193dd3333b040a99d8c380e0",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_03": {
-      "sha256": "1a980eae2c9db454970e835cfdba756e7446f6dec7492506b288ea2ef65e7e81",
-      "variant": "repair028",
+      "sha256": "fd91da431df210739664f3d2c590f27da30d984da79e1721ccb81080212224c0",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_04": {
-      "sha256": "ef2ecc011a815abb69cf9fb9bc74f2d4deae105403b147eb96a3e4c853e5f1e5",
-      "variant": "repair028",
+      "sha256": "4e98614824f19b94938676c957801fef7ad7b8ff63e4c46417bec38a124504d2",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_05": {
@@ -908,13 +908,13 @@
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_07": {
-      "sha256": "518b45cb5a065c461a5d6bdbe245a2676478ad6a6ee9a3e1dd9c275c28e2babb",
-      "variant": "repair028",
+      "sha256": "3c319282de09a33e007cb599b3c9ab38ec869ff5dac09b44782da8a51419c3e8",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_08": {
-      "sha256": "bce01f59137c33ad393a184355e96e5e58f2f66b8d37181b93dc0a6bd3edcb08",
-      "variant": "repair028",
+      "sha256": "4c43e7f220e290aa6a785a06060df96663dd46f04e4b5214755d4845e6cb4bf3",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_09": {
@@ -923,18 +923,18 @@
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_10": {
-      "sha256": "6326343d02d3bf1034a773461afb3613ffb914905ebcb24ba8b6cd8b7840a8ee",
-      "variant": "repair028",
+      "sha256": "b255a4afd1eeae446e2bb42df11f1ae1bc8eb6cfdb548beaf01e5d20964c51c7",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_11": {
-      "sha256": "d0d90f936bee0d9a075fc8565415fc987900edd8308ffc8c6a9e5834dd23ab15",
-      "variant": "repair028",
+      "sha256": "8ad37e82a5206b7229e2190e2e1154412359c9b18571068ada750513c72f74e4",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_12": {
-      "sha256": "d4d4db917e2d4d5f1279acb12334efaf7f18d3337ac9c141a1bb68320937a4d4",
-      "variant": "repair028",
+      "sha256": "455598b8d41cd32d47bea86cd0f3b0a2d8ea8d212cfde024bfb0ddaeb453ad29",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_13": {
@@ -958,18 +958,18 @@
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_17": {
-      "sha256": "a7022fc7ad08f6bd24d8ae1fc26b3ea8da49d5b317f4417cade02cfc1fbf107b",
-      "variant": "repair028",
+      "sha256": "d95f7692d4638656f049ee7bf626b1eeac10d2edee501793a98342034b9286f7",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_18": {
-      "sha256": "ada15b9ce0c9911f8aa43f8f40353e4b688f58ac35790774e6e635c293487f89",
-      "variant": "repair028",
+      "sha256": "ffae21393bac7c0acc532395da1db8a8d2e378e126bd5742dc26741aeb48be65",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:BLEND_UK_19": {
-      "sha256": "3a029f97d55834a1fdf97a5e45fe8ea29fe8b78c7855d28b82dd03d2e2cc63ab",
-      "variant": "repair028",
+      "sha256": "9e6f5a45bc764652c6430937b491ba8564a7d322658bedf2abbdf14c13f4020a",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_PLANTS_TREE_WORD": {
@@ -1033,8 +1033,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_PLANTS_BUSH_WORD": {
-      "sha256": "23e677b398d368b7b0a40078bf6943b40b5102e6670a288edbab89d19bc5cf28",
-      "variant": "repair028",
+      "sha256": "bf7be26c0993cb8d103c88ba069808209810d376ad50d4c36d7adba40565f416",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_PLANTS_BUSH_FIND": {
@@ -1053,8 +1053,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_EYEBROW_WORD": {
-      "sha256": "c2f65bed18e06dd8b9db090098caa788e3dcfae447ba3f9cd8d29d0453960cae",
-      "variant": "repair028",
+      "sha256": "24f610cbb6becfc565ed3e1f9907035edf7735b2d961dcd861d205c0ce03cdf0",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_EYEBROW_FIND": {
@@ -1063,8 +1063,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_EYE_WORD": {
-      "sha256": "b04ff7f7e1741393e1edb6ef2c496de2bae5f5acb35ab070a5308519b7d38ec7",
-      "variant": "repair028",
+      "sha256": "01e7c42a591c73afb92b51bf80d5731bd6559e0acce9066fad4da35512ef89e5",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_EYE_FIND": {
@@ -1073,8 +1073,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_NOSE_WORD": {
-      "sha256": "fbe014d37f7e66cd44b13a5abd92cceb07787502d4e4f84ea4cb795a94876bec",
-      "variant": "repair028",
+      "sha256": "4f19877b4c6466db31b1a9a27dfe93e284ecae84ecb697662df4fa04a4c08e84",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_NOSE_FIND": {
@@ -1083,8 +1083,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_MOUTH_WORD": {
-      "sha256": "f6743585a3e9f3227e47a3ce87dfd646bf584728cd658e60fb4d39063db1d044",
-      "variant": "repair028",
+      "sha256": "f3058f04d5ab661bf247a9bf5f428e9bda0b14e53b6646ff715bb3d952f694e6",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_MOUTH_FIND": {
@@ -1093,8 +1093,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_EAR_WORD": {
-      "sha256": "7920f11a0fc05645fc8ce03bc2f976d4f5cc686dd9276acf49a7a27b1a1ddeaa",
-      "variant": "repair028",
+      "sha256": "a0d7f6510acfc3dd7235a2f504a9d923cceb1fba1491002ab8730ad35471fc74",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_EAR_FIND": {
@@ -1103,8 +1103,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_CHEEK_WORD": {
-      "sha256": "4031e02cebe4b9640c4c52a3e88d4cf310bbf00cc1a3368298da8baab92b433b",
-      "variant": "repair028",
+      "sha256": "b261053c908d66a71913662348621522b7f5c82bfe64767852a8a805fa1a529d",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_CHEEK_FIND": {
@@ -1113,8 +1113,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_CHIN_WORD": {
-      "sha256": "b29b42b337d4543f48ef7c784cf50a77254870425a3c7ce2afafeacd1f266534",
-      "variant": "repair028",
+      "sha256": "7c0f1282a7d5056f55c341dcdfa66f9a743494a7e49b0b7732f4de7b345e7ccb",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_CHIN_FIND": {
@@ -1133,8 +1133,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_HEAD_WORD": {
-      "sha256": "ea60702de3634fd6c711c8b127d9de63ada543fb27f68cc6f9c7a711fc449c1e",
-      "variant": "repair028",
+      "sha256": "4614868b4c2848926cd7ca9266b49e83866966052db1f5a571fb4d365a53f507",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_HEAD_FIND": {
@@ -1143,8 +1143,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_FINGER_WORD": {
-      "sha256": "b31f176945dd6142f38591d10b00b8f5302608c5b75ef29a74677c4919682487",
-      "variant": "repair028",
+      "sha256": "a83541df558948b7e7a0c62f4ccaf1935a971115cfba4f1304ca86fe944c01c1",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_FINGER_FIND": {
@@ -1173,8 +1173,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_ARM_WORD": {
-      "sha256": "56df22196cf3664c8a702b310bbe21c140e16a57966d4b3e35d0053935188d00",
-      "variant": "repair028",
+      "sha256": "b4410e0cbec560dfe971575f4ccf56fcb8b836f70a61f8d916223f1acf6837fd",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_ARM_FIND": {
@@ -1183,8 +1183,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_SHOULDER_WORD": {
-      "sha256": "196a5356660401b525c5f0c08df94c56505d406800ba4f3a8ba83765a1e854ac",
-      "variant": "repair028",
+      "sha256": "5001cb2b9b63aa6ffda323768484d56904aad1158ebec342b8fa20635f4f0dc8",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_SHOULDER_FIND": {
@@ -1193,8 +1193,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_NECK_WORD": {
-      "sha256": "c45f149eb708409298c6a76b0f638eaec4e5b53175ccbd601d472d7a51a7e7fc",
-      "variant": "repair028",
+      "sha256": "7639c32337f96b5699590ac69c27ca13d4a09a0ae4160a9268633a03a73a9b4a",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_NECK_FIND": {
@@ -1203,8 +1203,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_BELLY_WORD": {
-      "sha256": "b9d232cf2c44f42199517f943297f52d66a853d45d862012c70859504a11f1ab",
-      "variant": "repair028",
+      "sha256": "159e6ebe6d52f422b4bc90d66cb5c88483d242e7bff3a9d05b6ed6f7882784c6",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_BELLY_FIND": {
@@ -1213,8 +1213,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_TORSO_WORD": {
-      "sha256": "d7b9ddeca587da8323e6f7e18c5070fce2800d6295ad01ae5dffc3e243e1bab4",
-      "variant": "repair028",
+      "sha256": "f229e88fa05011b836cbe5f9b5182d375d63fcd03c657b7588e68efa5b52c785",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_TORSO_FIND": {
@@ -1223,8 +1223,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_KNEE_WORD": {
-      "sha256": "58fba49c2fc7ed1fd2e753062d7200c71db75d31882c86150393633c0b93eb08",
-      "variant": "repair028",
+      "sha256": "b54a2eb2699c9639d09e1c35e7d37b03001b76ed132bbf9705d995a9842f9804",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_KNEE_FIND": {
@@ -1233,8 +1233,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_LEG_WORD": {
-      "sha256": "b885e1ad3679b1f8e852fc971506f6dde766563bedb8afa16705b9eb3409740c",
-      "variant": "repair028",
+      "sha256": "896749ea7a0f95534adf43e88a316a16b984caddbdc115d261d50ef0f8abc852",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_LEG_FIND": {
@@ -1243,8 +1243,8 @@
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_FOOT_WORD": {
-      "sha256": "f0fb023dd51707a9edc91c5ac52c1978e3f3069089ca332594f454311dcc959f",
-      "variant": "repair028",
+      "sha256": "d89653aedcfbd752d9f4563699e60de7d4b86ae4b4e3adaea383c3e1952bc479",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:WORLD_BODY_FOOT_FIND": {
@@ -1268,13 +1268,13 @@
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_02": {
-      "sha256": "61bc3181f04ba16dc42fa798c1dee785b8e22b0d72967b9f49f720b711677e0a",
-      "variant": "repair028",
+      "sha256": "ca352848bde516ef77822144e443faf9ec234c29ee2feab6f8feacac5f064d38",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_03": {
-      "sha256": "970f13a0898c3fe08caa3914712aad560aa745e18a3815dee3337c6bc00b0180",
-      "variant": "repair028",
+      "sha256": "6337536bd66fef5fbd89d2fdda5d26096acc2fd3066b77dfbedc867fcaefe21f",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_UK_04": {
@@ -1323,8 +1323,8 @@
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_10": {
-      "sha256": "31cd0bbdd426bc9442170ba596e22c290c88b6fe9d34956365f3dbb3ab91ff99",
-      "variant": "repair028",
+      "sha256": "22d7d5612305609247fe0ebf2295e978cea6af2faac02e5cc6f3c89caf665e52",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_11": {
@@ -1358,8 +1358,8 @@
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_17": {
-      "sha256": "2ae9352936a6a98dac568d11bc2429f5aff54846fbe2e67eff6a0c16a4130f61",
-      "variant": "repair028",
+      "sha256": "a00bda77acbebbfda8a1362cfff9cd41449709d387523bfe5e9116bd9dff035e",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_18": {
@@ -1368,8 +1368,8 @@
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_19": {
-      "sha256": "4ce3899d05459435dfdc334d4ce4fc68bd9e63f4198aaca97e07cc3e99cf570b",
-      "variant": "repair028",
+      "sha256": "ad1206b50cc1f4a95bdd1bb96200c20b9899676d926cd72051fcae52ff997150",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_20": {
@@ -1393,8 +1393,8 @@
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_24": {
-      "sha256": "f0f5ab92e08e80b2a4ced965595175c189440112b55e285169470d54179f3bfe",
-      "variant": "repair028",
+      "sha256": "55cc5492f286f9f19997280a4512834188481aa15af4c8a694f7d490357bfdba",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_25": {
@@ -1418,23 +1418,23 @@
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_28": {
-      "sha256": "d0af6cf2a0aa4c8ed8add58fb2750cef40c4c829ccf80985cadea7848b6a4423",
-      "variant": "repair028",
+      "sha256": "5a0f25dd05c27e3d38f9ff574c5820c2bb82e7d33d788de9901ed52a7bf33236",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_29": {
-      "sha256": "a11c206216538542383bfd4a524177cee1b33413e31abbc8184351c8615cf202",
-      "variant": "repair028",
+      "sha256": "3487f261782fb504531226c704eaffb7fb0c91573369e6cb9a13c7da28522eea",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_30": {
-      "sha256": "9351ab472205ad95871bb4f42665401856b07656c9a758f792e2457a149b7fff",
-      "variant": "repair028",
+      "sha256": "89acaf8e20793ad0f90854579d136e5d06977f1205e113ff561ad549db7581c4",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_31": {
-      "sha256": "fb12b38cebfbc04b1865596cd5920b173e7b8fb9de9f6a8a3240cd5381b68d34",
-      "variant": "repair028",
+      "sha256": "a5086d0972edaf9688e195bb7804c779d2bc7be47825f365798b7c0c2c85e7c7",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:ALPH_WORD_UK_32": {
@@ -1673,8 +1673,8 @@
       "listening_status": "unreviewed"
     },
     "uk:TRACE_NUMBER_ZERO": {
-      "sha256": "3c85bb086ca41cce879cf03122ad7761ff72a0efb8933b3769255c451a1653ce",
-      "variant": "repair028",
+      "sha256": "c97a0345aa1bc4c9903cdc18573cf2e80cc9df747518d37c1f5f3d429a1bc105",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "uk:PARTY_INTRO": {
@@ -1688,38 +1688,38 @@
       "listening_status": "unreviewed"
     },
     "en:COLOR_WORD_RED": {
-      "sha256": "7c2a628e243e3782d9d7674219bde73adf5a09091f4a9f62c6fe6039c5a651e5",
-      "variant": "repair028",
+      "sha256": "c5ba4165a56211f7660f986a9a0010618eba257b0f8302f86f024c8a114c765a",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:FOOD_WORD_BREAD": {
-      "sha256": "96861b0278134d9a9edc2fa3135bb570b7dfa25b09e7a154607519cb553cb80f",
-      "variant": "repair028",
+      "sha256": "37b6a9207ca9e899deed5813ef6956b0155b46b44976f308717331a49666cae8",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:COUNT_NUMBER_5": {
-      "sha256": "37abed2c04ab440480b5b52640c0d973c22bd828f3b9cb49db655ab86f6ff78e",
-      "variant": "repair028",
+      "sha256": "82f81af0355ccf1c96326781917842b9b90064c54ee9e6dc84ad123d743a0273",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_EYEBROW_WORD": {
-      "sha256": "1101effadb4d6dc95b4b7f18366e7831df0ffb44b74a181c4ed96e815c3c7060",
-      "variant": "repair028",
+      "sha256": "2587efec7bab5090ac404511df5422447f2a258f14a42fbda4fc29e5f06d363f",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_EYE_WORD": {
-      "sha256": "0868f953ad0ad3f82450d791a595cd18766110bc74a01fb242b3700cdb9391e4",
-      "variant": "repair028",
+      "sha256": "7daa3d929600406aa6231d748f879f793dd2cea365b2504585853135f6371bec",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_NOSE_WORD": {
-      "sha256": "10d382952d7abb0e6af0f8530c117b62aa128a2bcd9c3c1df31e59ef258a6d15",
-      "variant": "repair028",
+      "sha256": "f04f99e8f5cd83f7626dcfc8b1e8cd75ad487168fa091d5425ed53381a1a2e56",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_MOUTH_WORD": {
-      "sha256": "fc4b89d030f72dd2b97618a696174d306b328911b1719476fd23ab48c304717e",
-      "variant": "repair028",
+      "sha256": "3e312f488d1a5f987211c19e34d085de39dad7485ba0c3558031b31aebe13534",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_EAR_WORD": {
@@ -1728,13 +1728,13 @@
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_CHEEK_WORD": {
-      "sha256": "42398a566364f1bc14a4f8629e5947c69ca273af4243bc2bb22990ed66aa2ecf",
-      "variant": "repair028",
+      "sha256": "cad6c123c345958a780e4472d86aebcb7c416949cd4eb1e6c145a2ce39df4b7b",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_CHIN_WORD": {
-      "sha256": "e6daf7e4a89d82b85f7ab49d556fd0281379cdf22b00c1a3b51f36e1662cae75",
-      "variant": "repair028",
+      "sha256": "ed1e55c687c821dd2621a530d71c1e7069d77ee6cacdac9ea40a3a25493ee728",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_HAIR_WORD": {
@@ -1743,23 +1743,23 @@
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_HEAD_WORD": {
-      "sha256": "ca07a28a5d6e21a409b11bf35d049d4c0e53e52a2ecd485412d1a64ad3c324c7",
-      "variant": "repair028",
+      "sha256": "7a81bf184a114ee7eae59ca73ccb700c0ef669497e4e43106942af5b1e527e53",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_FINGER_WORD": {
-      "sha256": "3e8887ea22de758a44a7595319008391c3b96cafaf6243c0dc9c53e2dadc8ca5",
-      "variant": "repair028",
+      "sha256": "21e515c5e79849b93b87f8309e9b61c2a8f9e12453306235a209a79945d0246c",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_HAND_WORD": {
-      "sha256": "7a4a0f49e0241c6325d5c84a3901763a176ed1c3e20ca6c8b86179c81eaf9915",
-      "variant": "repair028",
+      "sha256": "b9597be16023ef17d083364d4ac63281b9c635ee3debfce42c9bd85d32ff17dc",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_ELBOW_WORD": {
-      "sha256": "7110f00edc22567db497c1a01ba3407ff661602ac42e8e05d991db4c7b3499c4",
-      "variant": "repair028",
+      "sha256": "71c1734e86f4f80a5b6ccbd2fae6c2fe309d3c08fc2d26b74b9bebc48a13b957",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_ARM_WORD": {
@@ -1768,8 +1768,8 @@
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_SHOULDER_WORD": {
-      "sha256": "3b868699931b725110ab96356ceaac71bb91d4c52f27688a67fed8aa073ded36",
-      "variant": "repair028",
+      "sha256": "c653ecaa98d727e03dae2e275bd45b218fa5e36125668f194ead09bed7827c9c",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_NECK_WORD": {
@@ -1778,28 +1778,28 @@
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_BELLY_WORD": {
-      "sha256": "5e49dadb4b0a92728864e7e0bde4a3afb795ba08b05ddff293297da602f223b1",
-      "variant": "repair028",
+      "sha256": "ee2ef331808e9e01fda2a22c82b83d3259560659684318ce79a6424ec156dbe9",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_TORSO_WORD": {
-      "sha256": "90fb68dc6ae259e0ec5e45f2ac69533a3530d149c04629106a6dce29bd1da080",
-      "variant": "repair028",
+      "sha256": "8afa24ceac2242b31783e6587cceb818f6ae6c71a2db71ed81a57f865fcb5039",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_KNEE_WORD": {
-      "sha256": "0ff3206c041fe4e215811cf980faff6ce2f3bf5ad84cc60472bf7931c4d766c7",
-      "variant": "repair028",
+      "sha256": "0af3039092dbb573948475ba8308ebd183ea6009e4bcf01e89302e9be801ce11",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_LEG_WORD": {
-      "sha256": "beca7d905ed14fec79d0b5c8775be0466d90648de1a02acd61a067da9ca17893",
-      "variant": "repair028",
+      "sha256": "218f3da54db6409301fcad4263cdcd10ff2568b1d06aeff701b484bda4399dbf",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     },
     "en:WORLD_BODY_FOOT_WORD": {
-      "sha256": "61fc6edaeb768f95c3243ef437321714f7e923919a7dbb1b7c9fc022763b58c3",
-      "variant": "repair028",
+      "sha256": "7d69cc3a39b784c86f5b55a086172113164454d94adaed1968e9b08b150f89f5",
+      "variant": "repair030",
       "listening_status": "unreviewed"
     }
   }

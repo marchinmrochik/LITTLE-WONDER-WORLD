@@ -9,6 +9,9 @@ const DEFAULTS := {
 	"companion": "fox", "body_character": "boy",
 	"music_volume": 0.25, "voice_volume": 0.8, "sfx_volume": 0.55,
 	"music_enabled": true, "reduced_motion": false, "system_voice_enabled": false,
+	"session_minutes": 0,
+	# auto: each skill finds its own level; fixed: every game uses "difficulty".
+	"level_mode": "auto",
 }
 
 var values: Dictionary = DEFAULTS.duplicate(true)
@@ -53,7 +56,7 @@ func save() -> bool:
 func is_valid_document(value: Dictionary) -> bool:
 	if value.get("version") != 1:
 		return false
-	if value.get("locale") not in ["en", "uk"] or value.get("difficulty") not in ["easy", "normal", "advanced"]:
+	if value.get("locale") not in ["en", "uk"] or value.get("difficulty") not in ["easy", "normal", "advanced", "expert"] or value.get("level_mode", "auto") not in ["auto", "fixed"]:
 		return false
 	if value.get("companion","fox") not in ["fox","cat","dog","rabbit","bear","lion","elephant","duck","pig","sheep","horse"] or value.get("body_character","boy") not in ["boy","girl"]:
 		return false
@@ -66,4 +69,6 @@ func is_valid_document(value: Dictionary) -> bool:
 			return false
 	if not value.get("english_ukrainian_translation",false) is bool:return false
 	if not value.get("coloring_reference",false) is bool:return false
+	# A soft play limit chosen by a parent: off, 15, 20 or 30 minutes.
+	if int(value.get("session_minutes", 0)) not in [0, 15, 20, 30] or not (value.get("session_minutes", 0) is int or value.get("session_minutes", 0) is float):return false
 	return true

@@ -2,7 +2,7 @@ class_name AnimalRound
 extends RefCounted
 
 const ROUND_COUNT := 5
-const CHOICES := {"easy": 2, "normal": 3, "advanced": 4}
+const CHOICES := {"easy": 2, "normal": 3, "advanced": 4, "expert": 6}
 
 var ids: Array[String] = []
 var targets: Array[String] = []

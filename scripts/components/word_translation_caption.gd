@@ -15,6 +15,7 @@ func _ready() -> void:
   label.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;label.mouse_filter=Control.MOUSE_FILTER_IGNORE;label.add_theme_font_size_override("font_size",20 if label==ukrainian else 18);label.add_theme_color_override("font_color",UiKit.GREEN if label==ukrainian else UiKit.INK);column.add_child(label)
  card.hide();AudioManager.speech_requested.connect(_on_speech);SettingsManager.changed.connect(_setting_changed)
 func enabled() -> bool:
+ if not is_inside_tree():return false
  var app: Variant=get_tree().get_first_node_in_group("app_root")
  if app!=null and is_instance_valid(app.current_view) and app.current_view.get("hide_word_caption")==true:return false
  return SettingsManager.values.english_ukrainian_translation and SettingsManager.values.locale=="en" and (GameManager.games.has(GameManager.current_route) or GameManager.current_route=="world_topic")

@@ -66,6 +66,94 @@
       "word_audio": "res://assets/audio/voice/en/word_elephant.wav",
       "prompt_audio": "res://assets/audio/voice/en/find_elephant.wav",
       "animal_sound": ""
+    },
+    {
+      "id": "forest_rabbit",
+      "english": "Rabbit",
+      "ukrainian": "Кролик",
+      "illustration": "res://assets/ui/reference_games/forest_puzzle.svg",
+      "word_key": "WORD_RABBIT",
+      "prompt_key": "FIND_RABBIT",
+      "word_audio": "res://assets/audio/voice/en/word_rabbit.wav",
+      "prompt_audio": "res://assets/audio/voice/en/find_rabbit.wav",
+      "animal_sound": ""
+    },
+    {
+      "id": "pond_fish",
+      "english": "Fish",
+      "ukrainian": "Рибка",
+      "illustration": "res://assets/ui/reference_games/pond_puzzle.svg",
+      "word_key": "BOOK_WORD_FISH",
+      "prompt_key": "BOOK_WORD_FISH",
+      "word_audio": "res://assets/audio/voice/en/book_word_fish.wav",
+      "prompt_audio": "res://assets/audio/voice/en/book_word_fish.wav",
+      "animal_sound": ""
+    },
+    {
+      "id": "cow",
+      "english": "Cow",
+      "ukrainian": "Корова",
+      "illustration": "res://assets/objects/animals/cow.svg",
+      "word_key": "WORD_COW",
+      "prompt_key": "FIND_COW",
+      "word_audio": "res://assets/audio/voice/en/word_cow.wav",
+      "prompt_audio": "res://assets/audio/voice/en/find_cow.wav",
+      "animal_sound": ""
+    },
+    {
+      "id": "pig",
+      "english": "Pig",
+      "ukrainian": "Свинка",
+      "illustration": "res://assets/objects/animals/pig.svg",
+      "word_key": "WORD_PIG",
+      "prompt_key": "FIND_PIG",
+      "word_audio": "res://assets/audio/voice/en/word_pig.wav",
+      "prompt_audio": "res://assets/audio/voice/en/find_pig.wav",
+      "animal_sound": ""
+    },
+    {
+      "id": "sheep",
+      "english": "Sheep",
+      "ukrainian": "Вівця",
+      "illustration": "res://assets/objects/animals/sheep.svg",
+      "word_key": "WORD_SHEEP",
+      "prompt_key": "FIND_SHEEP",
+      "word_audio": "res://assets/audio/voice/en/word_sheep.wav",
+      "prompt_audio": "res://assets/audio/voice/en/find_sheep.wav",
+      "animal_sound": ""
+    },
+    {
+      "id": "horse",
+      "english": "Horse",
+      "ukrainian": "Кінь",
+      "illustration": "res://assets/objects/animals/horse.svg",
+      "word_key": "WORD_HORSE",
+      "prompt_key": "FIND_HORSE",
+      "word_audio": "res://assets/audio/voice/en/word_horse.wav",
+      "prompt_audio": "res://assets/audio/voice/en/find_horse.wav",
+      "animal_sound": ""
+    },
+    {
+      "id": "duck",
+      "english": "Duck",
+      "ukrainian": "Качка",
+      "illustration": "res://assets/objects/animals/duck.svg",
+      "word_key": "WORD_DUCK",
+      "prompt_key": "FIND_DUCK",
+      "word_audio": "res://assets/audio/voice/en/word_duck.wav",
+      "prompt_audio": "res://assets/audio/voice/en/find_duck.wav",
+      "animal_sound": ""
+    },
+    {
+      "id": "chicken",
+      "english": "Chicken",
+      "ukrainian": "Курка",
+      "illustration": "res://assets/objects/animals/chicken.svg",
+      "word_key": "WORD_CHICKEN",
+      "prompt_key": "FIND_CHICKEN",
+      "word_audio": "res://assets/audio/voice/en/word_chicken.wav",
+      "prompt_audio": "res://assets/audio/voice/en/find_chicken.wav",
+      "animal_sound": ""
     }
   ]
 }

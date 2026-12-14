@@ -21,7 +21,7 @@ var storage_path: String:
  get:return ArtworkManager.directory+"/draw-word-task.json"
 func _ready() -> void:
  add_child(root);root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
- root.add_child(top);top.add_child(UiKit.label("CROC_TITLE",27,UiKit.GREEN));top.add_child(UiKit.spacer())
+ root.add_child(top);top.add_child(UiKit.title("CROC_TITLE"));top.add_child(UiKit.spacer())
  top.add_child(UiKit.button("CROC_OPTIONS",show_setup,UiKit.CREAM));top.add_child(UiKit.button("MATERIAL_CHOOSE",choose_task,UiKit.MINT,"gallery"))
  root.add_child(clue);clue.custom_minimum_size.y=64
  host.size_flags_vertical=Control.SIZE_EXPAND_FILL;root.add_child(host)
@@ -64,9 +64,7 @@ func show_setup() -> void:
  var categories := OptionButton.new();categories.name="DrawWordCategory"
  for id: String in DrawWordDeck.CATEGORIES:categories.add_item(LocalizationManager.text("CROC_CAT_"+id.to_upper()))
  categories.select(DrawWordDeck.CATEGORIES.find(group));categories.item_selected.connect(func(index: int) -> void:group=DrawWordDeck.CATEGORIES[index];show_setup());column.add_child(categories)
- var levels := DifficultyStrip.new();column.add_child(levels)
- for level: String in levels.buttons:levels.buttons[level].pressed.connect(show_setup)
- deck.configure(SettingsManager.values.locale,SettingsManager.values.difficulty,group)
+ deck.configure(SettingsManager.values.locale,SkillLevels.capped(),group)
  var row := UiKit.row(10);column.add_child(row)
  var start := UiKit.button("CROC_RANDOM",func() -> void:request_change(func() -> void:task=deck.next();begin_task()),UiKit.MINT,"replay");start.disabled=not deck.available();row.add_child(start)
  var choose := UiKit.button("MATERIAL_CHOOSE",choose_task,UiKit.CREAM,"gallery");choose.disabled=not deck.available();row.add_child(choose)
@@ -80,6 +78,7 @@ func request_change(action: Callable) -> void:
  var app: Variant=get_tree().get_first_node_in_group("app_root")
  app._show_confirmation("CROC_NEXT_TITLE","CROC_NEXT_HINT","CROC_SAVE_NEXT",func() -> void:
   var id := ArtworkManager.save_artwork(editor.canvas.document.image)
+  if not id.is_empty():ProgressManager.record_creation("draw_word")
   if id.is_empty():
    app._show_confirmation("CROC_SAVE_BLOCKED","DRAW_FULL" if ArtworkManager.last_error==ERR_OUT_OF_MEMORY else "SAVE_ERROR","KEEP_PLAYING",start_drawing);set_overlay_paused(true);return
   blank_page();action.call()
@@ -89,7 +88,7 @@ func blank_page() -> void:
  editor.canvas.document.load_image(image);editor.canvas.refresh();editor.unpublished=true;editor.flush_draft();editor._update_controls()
 func choose_task() -> void:
  if overlay_paused or focus_paused:return
- if deck.pool.is_empty():deck.configure(SettingsManager.values.locale,SettingsManager.values.difficulty,group)
+ if deck.pool.is_empty():deck.configure(SettingsManager.values.locale,SkillLevels.capped(),group)
  if not deck.available():show_setup();return
  var picker := MaterialPicker.show_for(self,deck.pool,func(ids: Array) -> void:
   request_change(func() -> void:

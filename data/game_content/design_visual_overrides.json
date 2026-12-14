@@ -129,7 +129,7 @@
     },
     "story/autumn/leaves": {
       "texture": "res://assets/illustrations/stories/leaves.svg",
-      "source_note": "Project-original companion-style SVG artwork; tools/prepare_story_illustrations.py"
+      "source_note": "Project-original hand-authored SVG artwork"
     },
     "story/autumn/hedgehog": {
       "texture": "res://assets/illustrations/stories/hedgehog.svg",
@@ -137,7 +137,7 @@
     },
     "story/autumn/mushrooms": {
       "texture": "res://assets/illustrations/stories/mushrooms.svg",
-      "source_note": "Project-original companion-style SVG artwork; tools/prepare_story_illustrations.py"
+      "source_note": "Project-original hand-authored SVG artwork"
     },
     "story/autumn/pumpkin": {
       "texture": "res://assets/illustrations/stories/pumpkin.svg",

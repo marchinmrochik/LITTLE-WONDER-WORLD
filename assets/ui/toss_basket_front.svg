@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="140" viewBox="0 0 294 140">
+ <defs>
+  <linearGradient id="wicker" x2="12%" y2="100%"><stop stop-color="#ffdb9f"/><stop offset="1" stop-color="#d69659"/></linearGradient>
+  <clipPath id="body"><path d="M12 18Q147 42 282 18C274 59 263 105 239 123C211 143 83 143 55 123C31 105 20 59 12 18Z"/></clipPath>
+ </defs>
+ <path d="M12 18Q147 42 282 18C274 59 263 105 239 123C211 143 83 143 55 123C31 105 20 59 12 18Z" fill="url(#wicker)"/>
+ <path d="M12 18Q147 42 282 18C274 59 263 105 239 123C211 143 83 143 55 123C31 105 20 59 12 18Z" fill="none" stroke="#a66b4d" stroke-width="4"/>
+ <g clip-path="url(#body)" fill="none" stroke="#b87b59" stroke-width="4" opacity=".58">
+  <path d="M4 45Q147 79 289 45M10 68Q147 106 284 68M21 90Q147 128 273 90M34 111Q147 144 258 111"/>
+  <path d="M30 40q13 58 53 93m-15-84q7 46 35 86m0-80q5 47 19 84m20-79v79m39-82q-5 47-19 82m54-90q-7 46-35 86m73-95q-13 58-53 93"/>
+  <path d="M35 51Q147 82 259 51M43 76Q147 104 251 76M55 100Q147 123 239 100" stroke="#fff0cf" stroke-width="2"/>
+ </g>
+ <path d="M14 19Q147 46 280 19" fill="none" stroke="#9d634e" stroke-width="14" stroke-linecap="round"/>
+ <path d="M14 16Q147 43 280 16" fill="none" stroke="#ffe0a7" stroke-width="9" stroke-linecap="round"/>
+</svg>

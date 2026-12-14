@@ -4,10 +4,40 @@
     "tap": "res://assets/audio/sfx/tap.wav",
     "sparkle": "res://assets/audio/sfx/sparkle.wav",
     "rest": "res://assets/audio/sfx/rest.wav",
-    "balloon_pop": "res://assets/audio/sfx/balloon_pop.wav"
+    "balloon_pop": "res://assets/audio/sfx/balloon_pop.wav",
+    "pick": "res://assets/audio/sfx/pick.wav",
+    "drop": "res://assets/audio/sfx/drop.wav",
+    "snap": "res://assets/audio/sfx/snap.wav",
+    "correct": "res://assets/audio/sfx/correct.wav",
+    "try": "res://assets/audio/sfx/try.wav",
+    "hint": "res://assets/audio/sfx/hint.wav",
+    "page": "res://assets/audio/sfx/page.wav",
+    "star1": "res://assets/audio/sfx/star1.wav",
+    "star2": "res://assets/audio/sfx/star2.wav",
+    "star3": "res://assets/audio/sfx/star3.wav",
+    "confetti": "res://assets/audio/sfx/confetti.wav",
+    "sticker": "res://assets/audio/sfx/sticker.wav",
+    "whoosh": "res://assets/audio/sfx/whoosh.wav",
+    "bubble": "res://assets/audio/sfx/bubble.wav",
+    "drum": "res://assets/audio/sfx/drum.wav",
+    "clap": "res://assets/audio/sfx/clap.wav",
+    "boing": "res://assets/audio/sfx/boing.wav",
+    "chalk": "res://assets/audio/sfx/chalk.wav",
+    "breathe_in": "res://assets/audio/sfx/breathe_in.wav",
+    "breathe_out": "res://assets/audio/sfx/breathe_out.wav",
+    "rain": "res://assets/audio/sfx/rain.wav",
+    "wind": "res://assets/audio/sfx/wind.wav",
+    "snow": "res://assets/audio/sfx/snow.wav",
+    "open": "res://assets/audio/sfx/open.wav"
   },
   "music": {
-    "meadow": "res://assets/audio/music/meadow.wav"
+    "meadow": "res://assets/audio/music/meadow.wav",
+    "home": "res://assets/audio/music/home.wav",
+    "creative": "res://assets/audio/music/creative.wav",
+    "thinking": "res://assets/audio/music/thinking.wav",
+    "learning": "res://assets/audio/music/learning.wav",
+    "lullaby": "res://assets/audio/music/lullaby.wav",
+    "movement": "res://assets/audio/music/movement.wav"
   },
   "voice": {
     "FOX_HELLO": {
@@ -1717,6 +1747,966 @@
     "TRACE_NUMBER_ZERO": {
       "en": "res://assets/audio/voice/en/trace_number_zero.wav",
       "uk": "res://assets/audio/voice/uk/trace_number_zero.wav"
+    },
+    "PLACE_HINT_BUILD": {
+      "en": "res://assets/audio/voice/en/place_hint_build.wav",
+      "uk": "res://assets/audio/voice/uk/place_hint_build.wav"
+    },
+    "PLACE_HINT_SORT": {
+      "en": "res://assets/audio/voice/en/place_hint_sort.wav",
+      "uk": "res://assets/audio/voice/uk/place_hint_sort.wav"
+    },
+    "PLACE_HINT_SIZE": {
+      "en": "res://assets/audio/voice/en/place_hint_size.wav",
+      "uk": "res://assets/audio/voice/uk/place_hint_size.wav"
+    },
+    "PLACE_HINT_PATTERN": {
+      "en": "res://assets/audio/voice/en/place_hint_pattern.wav",
+      "uk": "res://assets/audio/voice/uk/place_hint_pattern.wav"
+    },
+    "PLACE_HINT_COLOR": {
+      "en": "res://assets/audio/voice/en/place_hint_color.wav",
+      "uk": "res://assets/audio/voice/uk/place_hint_color.wav"
+    },
+    "PLACE_TRY": {
+      "en": "res://assets/audio/voice/en/place_try.wav",
+      "uk": "res://assets/audio/voice/uk/place_try.wav"
+    },
+    "PLACE_DONE": {
+      "en": "res://assets/audio/voice/en/place_done.wav",
+      "uk": "res://assets/audio/voice/uk/place_done.wav"
+    },
+    "HIDE_WATCH": {
+      "en": "res://assets/audio/voice/en/hide_watch.wav",
+      "uk": "res://assets/audio/voice/uk/hide_watch.wav"
+    },
+    "HIDE_REMEMBER": {
+      "en": "res://assets/audio/voice/en/hide_remember.wav",
+      "uk": "res://assets/audio/voice/uk/hide_remember.wav"
+    },
+    "HIDE_FIND": {
+      "en": "res://assets/audio/voice/en/hide_find.wav",
+      "uk": "res://assets/audio/voice/uk/hide_find.wav"
+    },
+    "HIDE_FOUND": {
+      "en": "res://assets/audio/voice/en/hide_found.wav",
+      "uk": "res://assets/audio/voice/uk/hide_found.wav"
+    },
+    "HIDE_TRY": {
+      "en": "res://assets/audio/voice/en/hide_try.wav",
+      "uk": "res://assets/audio/voice/uk/hide_try.wav"
+    },
+    "HIDE_DONE": {
+      "en": "res://assets/audio/voice/en/hide_done.wav",
+      "uk": "res://assets/audio/voice/uk/hide_done.wav"
+    },
+    "GRID_HINT_NUMBER": {
+      "en": "res://assets/audio/voice/en/grid_hint_number.wav",
+      "uk": "res://assets/audio/voice/uk/grid_hint_number.wav"
+    },
+    "GRID_HINT_COPY": {
+      "en": "res://assets/audio/voice/en/grid_hint_copy.wav",
+      "uk": "res://assets/audio/voice/uk/grid_hint_copy.wav"
+    },
+    "GRID_TRY": {
+      "en": "res://assets/audio/voice/en/grid_try.wav",
+      "uk": "res://assets/audio/voice/uk/grid_try.wav"
+    },
+    "GRID_DONE": {
+      "en": "res://assets/audio/voice/en/grid_done.wav",
+      "uk": "res://assets/audio/voice/uk/grid_done.wav"
+    },
+    "WONDER_ZONE_FARM": {
+      "en": "res://assets/audio/voice/en/wonder_zone_farm.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_zone_farm.wav"
+    },
+    "WONDER_ZONE_FOREST": {
+      "en": "res://assets/audio/voice/en/wonder_zone_forest.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_zone_forest.wav"
+    },
+    "WONDER_ZONE_FRUIT": {
+      "en": "res://assets/audio/voice/en/wonder_zone_fruit.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_zone_fruit.wav"
+    },
+    "WONDER_ZONE_VEGETABLES": {
+      "en": "res://assets/audio/voice/en/wonder_zone_vegetables.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_zone_vegetables.wav"
+    },
+    "WONDER_ZONE_SKY": {
+      "en": "res://assets/audio/voice/en/wonder_zone_sky.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_zone_sky.wav"
+    },
+    "WONDER_ZONE_WATER": {
+      "en": "res://assets/audio/voice/en/wonder_zone_water.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_zone_water.wav"
+    },
+    "WONDER_ZONE_SUMMER": {
+      "en": "res://assets/audio/voice/en/wonder_zone_summer.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_zone_summer.wav"
+    },
+    "WONDER_ZONE_WINTER": {
+      "en": "res://assets/audio/voice/en/wonder_zone_winter.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_zone_winter.wav"
+    },
+    "WONDER_WORD_HEDGEHOG": {
+      "en": "res://assets/audio/voice/en/wonder_word_hedgehog.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_hedgehog.wav"
+    },
+    "WONDER_WORD_SQUIRREL": {
+      "en": "res://assets/audio/voice/en/wonder_word_squirrel.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_squirrel.wav"
+    },
+    "WONDER_WORD_RACCOON": {
+      "en": "res://assets/audio/voice/en/wonder_word_raccoon.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_raccoon.wav"
+    },
+    "WONDER_WORD_BIRD": {
+      "en": "res://assets/audio/voice/en/wonder_word_bird.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_bird.wav"
+    },
+    "WONDER_WORD_BEE": {
+      "en": "res://assets/audio/voice/en/wonder_word_bee.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_bee.wav"
+    },
+    "WONDER_WORD_KITE": {
+      "en": "res://assets/audio/voice/en/wonder_word_kite.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_kite.wav"
+    },
+    "WONDER_WORD_WHALE": {
+      "en": "res://assets/audio/voice/en/wonder_word_whale.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_whale.wav"
+    },
+    "WONDER_WORD_TURTLE": {
+      "en": "res://assets/audio/voice/en/wonder_word_turtle.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_turtle.wav"
+    },
+    "WONDER_WORD_FROG": {
+      "en": "res://assets/audio/voice/en/wonder_word_frog.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_frog.wav"
+    },
+    "WONDER_WORD_PENGUIN": {
+      "en": "res://assets/audio/voice/en/wonder_word_penguin.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_penguin.wav"
+    },
+    "WONDER_WORD_SUN": {
+      "en": "res://assets/audio/voice/en/wonder_word_sun.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_sun.wav"
+    },
+    "WONDER_WORD_MOON": {
+      "en": "res://assets/audio/voice/en/wonder_word_moon.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_moon.wav"
+    },
+    "WONDER_WORD_SNOWMAN": {
+      "en": "res://assets/audio/voice/en/wonder_word_snowman.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_snowman.wav"
+    },
+    "WONDER_WORD_SLED": {
+      "en": "res://assets/audio/voice/en/wonder_word_sled.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_sled.wav"
+    },
+    "WONDER_WORD_SNOWFLAKE": {
+      "en": "res://assets/audio/voice/en/wonder_word_snowflake.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_snowflake.wav"
+    },
+    "WONDER_WORD_BOOTS": {
+      "en": "res://assets/audio/voice/en/wonder_word_boots.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_boots.wav"
+    },
+    "WONDER_WORD_ICE_CREAM": {
+      "en": "res://assets/audio/voice/en/wonder_word_ice_cream.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_ice_cream.wav"
+    },
+    "WONDER_WORD_MUSHROOM": {
+      "en": "res://assets/audio/voice/en/wonder_word_mushroom.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_mushroom.wav"
+    },
+    "WONDER_WORD_PUMPKIN": {
+      "en": "res://assets/audio/voice/en/wonder_word_pumpkin.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_pumpkin.wav"
+    },
+    "WONDER_WORD_GIFT": {
+      "en": "res://assets/audio/voice/en/wonder_word_gift.wav",
+      "uk": "res://assets/audio/voice/uk/wonder_word_gift.wav"
+    },
+    "TRACE_SHAPE_LINE": {
+      "en": "res://assets/audio/voice/en/trace_shape_line.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_line.wav"
+    },
+    "TRACE_SHAPE_RAINBOW": {
+      "en": "res://assets/audio/voice/en/trace_shape_rainbow.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_rainbow.wav"
+    },
+    "TRACE_SHAPE_SMILE": {
+      "en": "res://assets/audio/voice/en/trace_shape_smile.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_smile.wav"
+    },
+    "TRACE_SHAPE_ZIGZAG": {
+      "en": "res://assets/audio/voice/en/trace_shape_zigzag.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_zigzag.wav"
+    },
+    "TRACE_SHAPE_WAVE": {
+      "en": "res://assets/audio/voice/en/trace_shape_wave.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_wave.wav"
+    },
+    "TRACE_SHAPE_CROSS": {
+      "en": "res://assets/audio/voice/en/trace_shape_cross.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_cross.wav"
+    },
+    "TRACE_SHAPE_LOOPS": {
+      "en": "res://assets/audio/voice/en/trace_shape_loops.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_loops.wav"
+    },
+    "TRACE_SHAPE_SPIRAL": {
+      "en": "res://assets/audio/voice/en/trace_shape_spiral.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_spiral.wav"
+    },
+    "TRACE_SHAPE_CLOUD": {
+      "en": "res://assets/audio/voice/en/trace_shape_cloud.wav",
+      "uk": "res://assets/audio/voice/uk/trace_shape_cloud.wav"
+    },
+    "PRAISE_1": {
+      "en": "res://assets/audio/voice/en/praise_1.wav",
+      "uk": "res://assets/audio/voice/uk/praise_1.wav"
+    },
+    "PRAISE_2": {
+      "en": "res://assets/audio/voice/en/praise_2.wav",
+      "uk": "res://assets/audio/voice/uk/praise_2.wav"
+    },
+    "PRAISE_3": {
+      "en": "res://assets/audio/voice/en/praise_3.wav",
+      "uk": "res://assets/audio/voice/uk/praise_3.wav"
+    },
+    "PRAISE_4": {
+      "en": "res://assets/audio/voice/en/praise_4.wav",
+      "uk": "res://assets/audio/voice/uk/praise_4.wav"
+    },
+    "PRAISE_5": {
+      "en": "res://assets/audio/voice/en/praise_5.wav",
+      "uk": "res://assets/audio/voice/uk/praise_5.wav"
+    },
+    "PRAISE_6": {
+      "en": "res://assets/audio/voice/en/praise_6.wav",
+      "uk": "res://assets/audio/voice/uk/praise_6.wav"
+    },
+    "PRAISE_7": {
+      "en": "res://assets/audio/voice/en/praise_7.wav",
+      "uk": "res://assets/audio/voice/uk/praise_7.wav"
+    },
+    "PRAISE_8": {
+      "en": "res://assets/audio/voice/en/praise_8.wav",
+      "uk": "res://assets/audio/voice/uk/praise_8.wav"
+    },
+    "PRAISE_9": {
+      "en": "res://assets/audio/voice/en/praise_9.wav",
+      "uk": "res://assets/audio/voice/uk/praise_9.wav"
+    },
+    "PRAISE_10": {
+      "en": "res://assets/audio/voice/en/praise_10.wav",
+      "uk": "res://assets/audio/voice/uk/praise_10.wav"
+    },
+    "RETRY_SOFT_1": {
+      "en": "res://assets/audio/voice/en/retry_soft_1.wav",
+      "uk": "res://assets/audio/voice/uk/retry_soft_1.wav"
+    },
+    "RETRY_SOFT_2": {
+      "en": "res://assets/audio/voice/en/retry_soft_2.wav",
+      "uk": "res://assets/audio/voice/uk/retry_soft_2.wav"
+    },
+    "RETRY_SOFT_3": {
+      "en": "res://assets/audio/voice/en/retry_soft_3.wav",
+      "uk": "res://assets/audio/voice/uk/retry_soft_3.wav"
+    },
+    "RETRY_SOFT_4": {
+      "en": "res://assets/audio/voice/en/retry_soft_4.wav",
+      "uk": "res://assets/audio/voice/uk/retry_soft_4.wav"
+    },
+    "ANIMAL_SAY_CAT": {
+      "en": "res://assets/audio/voice/en/animal_say_cat.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_cat.wav"
+    },
+    "ANIMAL_SAY_DOG": {
+      "en": "res://assets/audio/voice/en/animal_say_dog.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_dog.wav"
+    },
+    "ANIMAL_SAY_COW": {
+      "en": "res://assets/audio/voice/en/animal_say_cow.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_cow.wav"
+    },
+    "ANIMAL_SAY_PIG": {
+      "en": "res://assets/audio/voice/en/animal_say_pig.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_pig.wav"
+    },
+    "ANIMAL_SAY_SHEEP": {
+      "en": "res://assets/audio/voice/en/animal_say_sheep.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_sheep.wav"
+    },
+    "ANIMAL_SAY_HORSE": {
+      "en": "res://assets/audio/voice/en/animal_say_horse.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_horse.wav"
+    },
+    "ANIMAL_SAY_DUCK": {
+      "en": "res://assets/audio/voice/en/animal_say_duck.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_duck.wav"
+    },
+    "ANIMAL_SAY_CHICKEN": {
+      "en": "res://assets/audio/voice/en/animal_say_chicken.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_chicken.wav"
+    },
+    "ANIMAL_SAY_RABBIT": {
+      "en": "res://assets/audio/voice/en/animal_say_rabbit.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_rabbit.wav"
+    },
+    "ANIMAL_SAY_BEAR": {
+      "en": "res://assets/audio/voice/en/animal_say_bear.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_bear.wav"
+    },
+    "ANIMAL_SAY_LION": {
+      "en": "res://assets/audio/voice/en/animal_say_lion.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_lion.wav"
+    },
+    "ANIMAL_SAY_ELEPHANT": {
+      "en": "res://assets/audio/voice/en/animal_say_elephant.wav",
+      "uk": "res://assets/audio/voice/uk/animal_say_elephant.wav"
+    },
+    "STICKERS_TITLE": {
+      "en": "res://assets/audio/voice/en/stickers_title.wav",
+      "uk": "res://assets/audio/voice/uk/stickers_title.wav"
+    },
+    "STICKER_NEW": {
+      "en": "res://assets/audio/voice/en/sticker_new.wav",
+      "uk": "res://assets/audio/voice/uk/sticker_new.wav"
+    },
+    "STICKERS_LOCKED": {
+      "en": "res://assets/audio/voice/en/stickers_locked.wav",
+      "uk": "res://assets/audio/voice/uk/stickers_locked.wav"
+    },
+    "FIRST_SOUND_TITLE": {
+      "en": "res://assets/audio/voice/en/first_sound_title.wav",
+      "uk": "res://assets/audio/voice/uk/first_sound_title.wav"
+    },
+    "FIRST_SOUND_ASK": {
+      "en": "res://assets/audio/voice/en/first_sound_ask.wav",
+      "uk": "res://assets/audio/voice/uk/first_sound_ask.wav"
+    },
+    "FIRST_SOUND_DONE": {
+      "en": "res://assets/audio/voice/en/first_sound_done.wav",
+      "uk": "res://assets/audio/voice/uk/first_sound_done.wav"
+    },
+    "CLAPS_TITLE": {
+      "en": "res://assets/audio/voice/en/claps_title.wav",
+      "uk": "res://assets/audio/voice/uk/claps_title.wav"
+    },
+    "CLAPS_ASK": {
+      "en": "res://assets/audio/voice/en/claps_ask.wav",
+      "uk": "res://assets/audio/voice/uk/claps_ask.wav"
+    },
+    "CLAPS_LISTEN": {
+      "en": "res://assets/audio/voice/en/claps_listen.wav",
+      "uk": "res://assets/audio/voice/uk/claps_listen.wav"
+    },
+    "CLAPS_DONE": {
+      "en": "res://assets/audio/voice/en/claps_done.wav",
+      "uk": "res://assets/audio/voice/uk/claps_done.wav"
+    },
+    "PATTERN_TITLE": {
+      "en": "res://assets/audio/voice/en/pattern_title.wav",
+      "uk": "res://assets/audio/voice/uk/pattern_title.wav"
+    },
+    "PATTERN_ASK": {
+      "en": "res://assets/audio/voice/en/pattern_ask.wav",
+      "uk": "res://assets/audio/voice/uk/pattern_ask.wav"
+    },
+    "PATTERN_DONE": {
+      "en": "res://assets/audio/voice/en/pattern_done.wav",
+      "uk": "res://assets/audio/voice/uk/pattern_done.wav"
+    },
+    "SEQ_TITLE": {
+      "en": "res://assets/audio/voice/en/seq_title.wav",
+      "uk": "res://assets/audio/voice/uk/seq_title.wav"
+    },
+    "SEQ_ASK": {
+      "en": "res://assets/audio/voice/en/seq_ask.wav",
+      "uk": "res://assets/audio/voice/uk/seq_ask.wav"
+    },
+    "SEQ_DONE": {
+      "en": "res://assets/audio/voice/en/seq_done.wav",
+      "uk": "res://assets/audio/voice/uk/seq_done.wav"
+    },
+    "SEQ_STORY_PLANT": {
+      "en": "res://assets/audio/voice/en/seq_story_plant.wav",
+      "uk": "res://assets/audio/voice/uk/seq_story_plant.wav"
+    },
+    "SEQ_STORY_SNOWMAN": {
+      "en": "res://assets/audio/voice/en/seq_story_snowman.wav",
+      "uk": "res://assets/audio/voice/uk/seq_story_snowman.wav"
+    },
+    "SEQ_STORY_DAY": {
+      "en": "res://assets/audio/voice/en/seq_story_day.wav",
+      "uk": "res://assets/audio/voice/uk/seq_story_day.wav"
+    },
+    "SEQ_STORY_ICECREAM": {
+      "en": "res://assets/audio/voice/en/seq_story_icecream.wav",
+      "uk": "res://assets/audio/voice/uk/seq_story_icecream.wav"
+    },
+    "SEQ_STORY_EGG": {
+      "en": "res://assets/audio/voice/en/seq_story_egg.wav",
+      "uk": "res://assets/audio/voice/uk/seq_story_egg.wav"
+    },
+    "SEQ_STORY_BALLOON": {
+      "en": "res://assets/audio/voice/en/seq_story_balloon.wav",
+      "uk": "res://assets/audio/voice/uk/seq_story_balloon.wav"
+    },
+    "SEQ_STORY_CAKE": {
+      "en": "res://assets/audio/voice/en/seq_story_cake.wav",
+      "uk": "res://assets/audio/voice/uk/seq_story_cake.wav"
+    },
+    "MOVE_TITLE": {
+      "en": "res://assets/audio/voice/en/move_title.wav",
+      "uk": "res://assets/audio/voice/uk/move_title.wav"
+    },
+    "MOVE_INTRO": {
+      "en": "res://assets/audio/voice/en/move_intro.wav",
+      "uk": "res://assets/audio/voice/uk/move_intro.wav"
+    },
+    "MOVE_JUMP": {
+      "en": "res://assets/audio/voice/en/move_jump.wav",
+      "uk": "res://assets/audio/voice/uk/move_jump.wav"
+    },
+    "MOVE_STRETCH": {
+      "en": "res://assets/audio/voice/en/move_stretch.wav",
+      "uk": "res://assets/audio/voice/uk/move_stretch.wav"
+    },
+    "MOVE_STOMP": {
+      "en": "res://assets/audio/voice/en/move_stomp.wav",
+      "uk": "res://assets/audio/voice/uk/move_stomp.wav"
+    },
+    "MOVE_FLAP": {
+      "en": "res://assets/audio/voice/en/move_flap.wav",
+      "uk": "res://assets/audio/voice/uk/move_flap.wav"
+    },
+    "MOVE_SPIN": {
+      "en": "res://assets/audio/voice/en/move_spin.wav",
+      "uk": "res://assets/audio/voice/uk/move_spin.wav"
+    },
+    "MOVE_REST": {
+      "en": "res://assets/audio/voice/en/move_rest.wav",
+      "uk": "res://assets/audio/voice/uk/move_rest.wav"
+    },
+    "MOVE_DONE": {
+      "en": "res://assets/audio/voice/en/move_done.wav",
+      "uk": "res://assets/audio/voice/uk/move_done.wav"
+    },
+    "BREATHE_TITLE": {
+      "en": "res://assets/audio/voice/en/breathe_title.wav",
+      "uk": "res://assets/audio/voice/uk/breathe_title.wav"
+    },
+    "BREATHE_INTRO": {
+      "en": "res://assets/audio/voice/en/breathe_intro.wav",
+      "uk": "res://assets/audio/voice/uk/breathe_intro.wav"
+    },
+    "BREATHE_IN": {
+      "en": "res://assets/audio/voice/en/breathe_in.wav",
+      "uk": "res://assets/audio/voice/uk/breathe_in.wav"
+    },
+    "BREATHE_OUT": {
+      "en": "res://assets/audio/voice/en/breathe_out.wav",
+      "uk": "res://assets/audio/voice/uk/breathe_out.wav"
+    },
+    "BREATHE_DONE": {
+      "en": "res://assets/audio/voice/en/breathe_done.wav",
+      "uk": "res://assets/audio/voice/uk/breathe_done.wav"
+    },
+    "REST_TIME": {
+      "en": "res://assets/audio/voice/en/rest_time.wav",
+      "uk": "res://assets/audio/voice/uk/rest_time.wav"
+    },
+    "FEEL_TITLE": {
+      "en": "res://assets/audio/voice/en/feel_title.wav",
+      "uk": "res://assets/audio/voice/uk/feel_title.wav"
+    },
+    "FEEL_FIND_HAPPY": {
+      "en": "res://assets/audio/voice/en/feel_find_happy.wav",
+      "uk": "res://assets/audio/voice/uk/feel_find_happy.wav"
+    },
+    "FEEL_FIND_SAD": {
+      "en": "res://assets/audio/voice/en/feel_find_sad.wav",
+      "uk": "res://assets/audio/voice/uk/feel_find_sad.wav"
+    },
+    "FEEL_FIND_ANGRY": {
+      "en": "res://assets/audio/voice/en/feel_find_angry.wav",
+      "uk": "res://assets/audio/voice/uk/feel_find_angry.wav"
+    },
+    "FEEL_FIND_SCARED": {
+      "en": "res://assets/audio/voice/en/feel_find_scared.wav",
+      "uk": "res://assets/audio/voice/uk/feel_find_scared.wav"
+    },
+    "FEEL_FIND_SURPRISED": {
+      "en": "res://assets/audio/voice/en/feel_find_surprised.wav",
+      "uk": "res://assets/audio/voice/uk/feel_find_surprised.wav"
+    },
+    "FEEL_FIND_SLEEPY": {
+      "en": "res://assets/audio/voice/en/feel_find_sleepy.wav",
+      "uk": "res://assets/audio/voice/uk/feel_find_sleepy.wav"
+    },
+    "FEEL_NAME_HAPPY": {
+      "en": "res://assets/audio/voice/en/feel_name_happy.wav",
+      "uk": "res://assets/audio/voice/uk/feel_name_happy.wav"
+    },
+    "FEEL_NAME_SAD": {
+      "en": "res://assets/audio/voice/en/feel_name_sad.wav",
+      "uk": "res://assets/audio/voice/uk/feel_name_sad.wav"
+    },
+    "FEEL_NAME_ANGRY": {
+      "en": "res://assets/audio/voice/en/feel_name_angry.wav",
+      "uk": "res://assets/audio/voice/uk/feel_name_angry.wav"
+    },
+    "FEEL_NAME_SCARED": {
+      "en": "res://assets/audio/voice/en/feel_name_scared.wav",
+      "uk": "res://assets/audio/voice/uk/feel_name_scared.wav"
+    },
+    "FEEL_NAME_SURPRISED": {
+      "en": "res://assets/audio/voice/en/feel_name_surprised.wav",
+      "uk": "res://assets/audio/voice/uk/feel_name_surprised.wav"
+    },
+    "FEEL_NAME_SLEEPY": {
+      "en": "res://assets/audio/voice/en/feel_name_sleepy.wav",
+      "uk": "res://assets/audio/voice/uk/feel_name_sleepy.wav"
+    },
+    "FEEL_HELP_SAD": {
+      "en": "res://assets/audio/voice/en/feel_help_sad.wav",
+      "uk": "res://assets/audio/voice/uk/feel_help_sad.wav"
+    },
+    "FEEL_HELP_SCARED": {
+      "en": "res://assets/audio/voice/en/feel_help_scared.wav",
+      "uk": "res://assets/audio/voice/uk/feel_help_scared.wav"
+    },
+    "FEEL_HELP_ANGRY": {
+      "en": "res://assets/audio/voice/en/feel_help_angry.wav",
+      "uk": "res://assets/audio/voice/uk/feel_help_angry.wav"
+    },
+    "FEEL_STORY_ICECREAM": {
+      "en": "res://assets/audio/voice/en/feel_story_icecream.wav",
+      "uk": "res://assets/audio/voice/uk/feel_story_icecream.wav"
+    },
+    "FEEL_STORY_GIFT": {
+      "en": "res://assets/audio/voice/en/feel_story_gift.wav",
+      "uk": "res://assets/audio/voice/uk/feel_story_gift.wav"
+    },
+    "FEEL_STORY_THUNDER": {
+      "en": "res://assets/audio/voice/en/feel_story_thunder.wav",
+      "uk": "res://assets/audio/voice/uk/feel_story_thunder.wav"
+    },
+    "FEEL_STORY_TOY": {
+      "en": "res://assets/audio/voice/en/feel_story_toy.wav",
+      "uk": "res://assets/audio/voice/uk/feel_story_toy.wav"
+    },
+    "FEEL_STORY_POP": {
+      "en": "res://assets/audio/voice/en/feel_story_pop.wav",
+      "uk": "res://assets/audio/voice/uk/feel_story_pop.wav"
+    },
+    "FEEL_STORY_NIGHT": {
+      "en": "res://assets/audio/voice/en/feel_story_night.wav",
+      "uk": "res://assets/audio/voice/uk/feel_story_night.wav"
+    },
+    "FEEL_DONE": {
+      "en": "res://assets/audio/voice/en/feel_done.wav",
+      "uk": "res://assets/audio/voice/uk/feel_done.wav"
+    },
+    "BOOKS_TITLE": {
+      "en": "res://assets/audio/voice/en/books_title.wav",
+      "uk": "res://assets/audio/voice/uk/books_title.wav"
+    },
+    "BOOKS_PICK": {
+      "en": "res://assets/audio/voice/en/books_pick.wav",
+      "uk": "res://assets/audio/voice/uk/books_pick.wav"
+    },
+    "BOOKS_END": {
+      "en": "res://assets/audio/voice/en/books_end.wav",
+      "uk": "res://assets/audio/voice/uk/books_end.wav"
+    },
+    "BOOK_RAIN_1": {
+      "en": "res://assets/audio/voice/en/book_rain_1.wav",
+      "uk": "res://assets/audio/voice/uk/book_rain_1.wav"
+    },
+    "BOOK_RAIN_2": {
+      "en": "res://assets/audio/voice/en/book_rain_2.wav",
+      "uk": "res://assets/audio/voice/uk/book_rain_2.wav"
+    },
+    "BOOK_RAIN_3": {
+      "en": "res://assets/audio/voice/en/book_rain_3.wav",
+      "uk": "res://assets/audio/voice/uk/book_rain_3.wav"
+    },
+    "BOOK_RAIN_4": {
+      "en": "res://assets/audio/voice/en/book_rain_4.wav",
+      "uk": "res://assets/audio/voice/uk/book_rain_4.wav"
+    },
+    "BOOK_RAIN_5": {
+      "en": "res://assets/audio/voice/en/book_rain_5.wav",
+      "uk": "res://assets/audio/voice/uk/book_rain_5.wav"
+    },
+    "BOOK_RAIN_6": {
+      "en": "res://assets/audio/voice/en/book_rain_6.wav",
+      "uk": "res://assets/audio/voice/uk/book_rain_6.wav"
+    },
+    "BOOK_SEED_1": {
+      "en": "res://assets/audio/voice/en/book_seed_1.wav",
+      "uk": "res://assets/audio/voice/uk/book_seed_1.wav"
+    },
+    "BOOK_SEED_2": {
+      "en": "res://assets/audio/voice/en/book_seed_2.wav",
+      "uk": "res://assets/audio/voice/uk/book_seed_2.wav"
+    },
+    "BOOK_SEED_3": {
+      "en": "res://assets/audio/voice/en/book_seed_3.wav",
+      "uk": "res://assets/audio/voice/uk/book_seed_3.wav"
+    },
+    "BOOK_SEED_4": {
+      "en": "res://assets/audio/voice/en/book_seed_4.wav",
+      "uk": "res://assets/audio/voice/uk/book_seed_4.wav"
+    },
+    "BOOK_SEED_5": {
+      "en": "res://assets/audio/voice/en/book_seed_5.wav",
+      "uk": "res://assets/audio/voice/uk/book_seed_5.wav"
+    },
+    "BOOK_SEED_6": {
+      "en": "res://assets/audio/voice/en/book_seed_6.wav",
+      "uk": "res://assets/audio/voice/uk/book_seed_6.wav"
+    },
+    "BOOK_PARTY_1": {
+      "en": "res://assets/audio/voice/en/book_party_1.wav",
+      "uk": "res://assets/audio/voice/uk/book_party_1.wav"
+    },
+    "BOOK_PARTY_2": {
+      "en": "res://assets/audio/voice/en/book_party_2.wav",
+      "uk": "res://assets/audio/voice/uk/book_party_2.wav"
+    },
+    "BOOK_PARTY_3": {
+      "en": "res://assets/audio/voice/en/book_party_3.wav",
+      "uk": "res://assets/audio/voice/uk/book_party_3.wav"
+    },
+    "BOOK_PARTY_4": {
+      "en": "res://assets/audio/voice/en/book_party_4.wav",
+      "uk": "res://assets/audio/voice/uk/book_party_4.wav"
+    },
+    "BOOK_PARTY_5": {
+      "en": "res://assets/audio/voice/en/book_party_5.wav",
+      "uk": "res://assets/audio/voice/uk/book_party_5.wav"
+    },
+    "BOOK_PARTY_6": {
+      "en": "res://assets/audio/voice/en/book_party_6.wav",
+      "uk": "res://assets/audio/voice/uk/book_party_6.wav"
+    },
+    "FRIEND_TITLE": {
+      "en": "res://assets/audio/voice/en/friend_title.wav",
+      "uk": "res://assets/audio/voice/uk/friend_title.wav"
+    },
+    "FRIEND_HINT": {
+      "en": "res://assets/audio/voice/en/friend_hint.wav",
+      "uk": "res://assets/audio/voice/uk/friend_hint.wav"
+    },
+    "FRIEND_INTRO": {
+      "en": "res://assets/audio/voice/en/friend_intro.wav",
+      "uk": "res://assets/audio/voice/uk/friend_intro.wav"
+    },
+    "FRIEND_HELLO": {
+      "en": "res://assets/audio/voice/en/friend_hello.wav",
+      "uk": "res://assets/audio/voice/uk/friend_hello.wav"
+    },
+    "MAP_SAY_ALL": {
+      "en": "res://assets/audio/voice/en/map_say_all.wav",
+      "uk": "res://assets/audio/voice/uk/map_say_all.wav"
+    },
+    "MAP_SAY_WORDS": {
+      "en": "res://assets/audio/voice/en/map_say_words.wav",
+      "uk": "res://assets/audio/voice/uk/map_say_words.wav"
+    },
+    "MAP_SAY_LETTERS": {
+      "en": "res://assets/audio/voice/en/map_say_letters.wav",
+      "uk": "res://assets/audio/voice/uk/map_say_letters.wav"
+    },
+    "MAP_SAY_THINKING": {
+      "en": "res://assets/audio/voice/en/map_say_thinking.wav",
+      "uk": "res://assets/audio/voice/uk/map_say_thinking.wav"
+    },
+    "MAP_SAY_CREATING": {
+      "en": "res://assets/audio/voice/en/map_say_creating.wav",
+      "uk": "res://assets/audio/voice/uk/map_say_creating.wav"
+    },
+    "LEVEL_UP_WORDS": {
+      "en": "res://assets/audio/voice/en/level_up_words.wav",
+      "uk": "res://assets/audio/voice/uk/level_up_words.wav"
+    },
+    "LEVEL_UP_LETTERS": {
+      "en": "res://assets/audio/voice/en/level_up_letters.wav",
+      "uk": "res://assets/audio/voice/uk/level_up_letters.wav"
+    },
+    "LEVEL_UP_NUMBERS": {
+      "en": "res://assets/audio/voice/en/level_up_numbers.wav",
+      "uk": "res://assets/audio/voice/uk/level_up_numbers.wav"
+    },
+    "LEVEL_UP_LOGIC": {
+      "en": "res://assets/audio/voice/en/level_up_logic.wav",
+      "uk": "res://assets/audio/voice/uk/level_up_logic.wav"
+    },
+    "LEVEL_UP_MEMORY": {
+      "en": "res://assets/audio/voice/en/level_up_memory.wav",
+      "uk": "res://assets/audio/voice/uk/level_up_memory.wav"
+    },
+    "LEVEL_UP_CREATIVE": {
+      "en": "res://assets/audio/voice/en/level_up_creative.wav",
+      "uk": "res://assets/audio/voice/uk/level_up_creative.wav"
+    },
+    "LEVEL_UP_MORE": {
+      "en": "res://assets/audio/voice/en/level_up_more.wav",
+      "uk": "res://assets/audio/voice/uk/level_up_more.wav"
+    },
+    "DAILY_TITLE": {
+      "en": "res://assets/audio/voice/en/daily_title.wav",
+      "uk": "res://assets/audio/voice/uk/daily_title.wav"
+    },
+    "DAILY_HELLO": {
+      "en": "res://assets/audio/voice/en/daily_hello.wav",
+      "uk": "res://assets/audio/voice/uk/daily_hello.wav"
+    },
+    "DAILY_NEXT": {
+      "en": "res://assets/audio/voice/en/daily_next.wav",
+      "uk": "res://assets/audio/voice/uk/daily_next.wav"
+    },
+    "DAILY_SWAP": {
+      "en": "res://assets/audio/voice/en/daily_swap.wav",
+      "uk": "res://assets/audio/voice/uk/daily_swap.wav"
+    },
+    "DAILY_OPEN_SURPRISE": {
+      "en": "res://assets/audio/voice/en/daily_open_surprise.wav",
+      "uk": "res://assets/audio/voice/uk/daily_open_surprise.wav"
+    },
+    "DAILY_SURPRISE": {
+      "en": "res://assets/audio/voice/en/daily_surprise.wav",
+      "uk": "res://assets/audio/voice/uk/daily_surprise.wav"
+    },
+    "BREAK_TITLE": {
+      "en": "res://assets/audio/voice/en/break_title.wav",
+      "uk": "res://assets/audio/voice/uk/break_title.wav"
+    },
+    "BREAK_HELLO": {
+      "en": "res://assets/audio/voice/en/break_hello.wav",
+      "uk": "res://assets/audio/voice/uk/break_hello.wav"
+    },
+    "MAP_SAY_NUMBERS": {
+      "en": "res://assets/audio/voice/en/map_say_numbers.wav",
+      "uk": "res://assets/audio/voice/uk/map_say_numbers.wav"
+    },
+    "DAILY_ALL_DONE": {
+      "en": "res://assets/audio/voice/en/daily_all_done.wav",
+      "uk": "res://assets/audio/voice/uk/daily_all_done.wav"
+    },
+    "CLOTHES_SCARVES": {
+      "en": "res://assets/audio/voice/en/clothes_scarves.wav",
+      "uk": "res://assets/audio/voice/uk/clothes_scarves.wav"
+    },
+    "CLOTHES_BOOTS": {
+      "en": "res://assets/audio/voice/en/clothes_boots.wav",
+      "uk": "res://assets/audio/voice/uk/clothes_boots.wav"
+    },
+    "CLOTHES_HINT": {
+      "en": "res://assets/audio/voice/en/clothes_hint.wav",
+      "uk": "res://assets/audio/voice/uk/clothes_hint.wav"
+    },
+    "CLOTHES_RETRY": {
+      "en": "res://assets/audio/voice/en/clothes_retry.wav",
+      "uk": "res://assets/audio/voice/uk/clothes_retry.wav"
+    },
+    "CLOTHES_DONE": {
+      "en": "res://assets/audio/voice/en/clothes_done.wav",
+      "uk": "res://assets/audio/voice/uk/clothes_done.wav"
+    },
+    "TRAIL_BEE": {
+      "en": "res://assets/audio/voice/en/trail_bee.wav",
+      "uk": "res://assets/audio/voice/uk/trail_bee.wav"
+    },
+    "TRAIL_FROG": {
+      "en": "res://assets/audio/voice/en/trail_frog.wav",
+      "uk": "res://assets/audio/voice/uk/trail_frog.wav"
+    },
+    "TRAIL_BUTTERFLY": {
+      "en": "res://assets/audio/voice/en/trail_butterfly.wav",
+      "uk": "res://assets/audio/voice/uk/trail_butterfly.wav"
+    },
+    "TRAIL_HINT": {
+      "en": "res://assets/audio/voice/en/trail_hint.wav",
+      "uk": "res://assets/audio/voice/uk/trail_hint.wav"
+    },
+    "TRAIL_RESUME": {
+      "en": "res://assets/audio/voice/en/trail_resume.wav",
+      "uk": "res://assets/audio/voice/uk/trail_resume.wav"
+    },
+    "TRAIL_DONE": {
+      "en": "res://assets/audio/voice/en/trail_done.wav",
+      "uk": "res://assets/audio/voice/uk/trail_done.wav"
+    },
+    "BOOK_SNOW_1": {
+      "en": "res://assets/audio/voice/en/book_snow_1.wav",
+      "uk": "res://assets/audio/voice/uk/book_snow_1.wav"
+    },
+    "BOOK_SNOW_2": {
+      "en": "res://assets/audio/voice/en/book_snow_2.wav",
+      "uk": "res://assets/audio/voice/uk/book_snow_2.wav"
+    },
+    "BOOK_SNOW_3": {
+      "en": "res://assets/audio/voice/en/book_snow_3.wav",
+      "uk": "res://assets/audio/voice/uk/book_snow_3.wav"
+    },
+    "BOOK_SNOW_4": {
+      "en": "res://assets/audio/voice/en/book_snow_4.wav",
+      "uk": "res://assets/audio/voice/uk/book_snow_4.wav"
+    },
+    "BOOK_SNOW_5": {
+      "en": "res://assets/audio/voice/en/book_snow_5.wav",
+      "uk": "res://assets/audio/voice/uk/book_snow_5.wav"
+    },
+    "BOOK_SNOW_6": {
+      "en": "res://assets/audio/voice/en/book_snow_6.wav",
+      "uk": "res://assets/audio/voice/uk/book_snow_6.wav"
+    },
+    "BOOK_AUTUMN_1": {
+      "en": "res://assets/audio/voice/en/book_autumn_1.wav",
+      "uk": "res://assets/audio/voice/uk/book_autumn_1.wav"
+    },
+    "BOOK_AUTUMN_2": {
+      "en": "res://assets/audio/voice/en/book_autumn_2.wav",
+      "uk": "res://assets/audio/voice/uk/book_autumn_2.wav"
+    },
+    "BOOK_AUTUMN_3": {
+      "en": "res://assets/audio/voice/en/book_autumn_3.wav",
+      "uk": "res://assets/audio/voice/uk/book_autumn_3.wav"
+    },
+    "BOOK_AUTUMN_4": {
+      "en": "res://assets/audio/voice/en/book_autumn_4.wav",
+      "uk": "res://assets/audio/voice/uk/book_autumn_4.wav"
+    },
+    "BOOK_AUTUMN_5": {
+      "en": "res://assets/audio/voice/en/book_autumn_5.wav",
+      "uk": "res://assets/audio/voice/uk/book_autumn_5.wav"
+    },
+    "BOOK_AUTUMN_6": {
+      "en": "res://assets/audio/voice/en/book_autumn_6.wav",
+      "uk": "res://assets/audio/voice/uk/book_autumn_6.wav"
+    },
+    "BOOK_NEST_1": {
+      "en": "res://assets/audio/voice/en/book_nest_1.wav",
+      "uk": "res://assets/audio/voice/uk/book_nest_1.wav"
+    },
+    "BOOK_NEST_2": {
+      "en": "res://assets/audio/voice/en/book_nest_2.wav",
+      "uk": "res://assets/audio/voice/uk/book_nest_2.wav"
+    },
+    "BOOK_NEST_3": {
+      "en": "res://assets/audio/voice/en/book_nest_3.wav",
+      "uk": "res://assets/audio/voice/uk/book_nest_3.wav"
+    },
+    "BOOK_NEST_4": {
+      "en": "res://assets/audio/voice/en/book_nest_4.wav",
+      "uk": "res://assets/audio/voice/uk/book_nest_4.wav"
+    },
+    "BOOK_NEST_5": {
+      "en": "res://assets/audio/voice/en/book_nest_5.wav",
+      "uk": "res://assets/audio/voice/uk/book_nest_5.wav"
+    },
+    "BOOK_NEST_6": {
+      "en": "res://assets/audio/voice/en/book_nest_6.wav",
+      "uk": "res://assets/audio/voice/uk/book_nest_6.wav"
+    },
+    "ECHO_LISTEN": {
+      "en": "res://assets/audio/voice/en/echo_listen.wav",
+      "uk": "res://assets/audio/voice/uk/echo_listen.wav"
+    },
+    "ECHO_YOUR_TURN": {
+      "en": "res://assets/audio/voice/en/echo_your_turn.wav",
+      "uk": "res://assets/audio/voice/uk/echo_your_turn.wav"
+    },
+    "ECHO_AGAIN": {
+      "en": "res://assets/audio/voice/en/echo_again.wav",
+      "uk": "res://assets/audio/voice/uk/echo_again.wav"
+    },
+    "ECHO_LONGER": {
+      "en": "res://assets/audio/voice/en/echo_longer.wav",
+      "uk": "res://assets/audio/voice/uk/echo_longer.wav"
+    },
+    "ECHO_DONE": {
+      "en": "res://assets/audio/voice/en/echo_done.wav",
+      "uk": "res://assets/audio/voice/uk/echo_done.wav"
+    },
+    "WHO_PLAYS_SAY": {
+      "en": "res://assets/audio/voice/en/who_plays_say.wav",
+      "uk": "res://assets/audio/voice/uk/who_plays_say.wav"
+    },
+    "MEADOW_HINT": {
+      "en": "res://assets/audio/voice/en/meadow_hint.wav",
+      "uk": "res://assets/audio/voice/uk/meadow_hint.wav"
+    },
+    "PET_MISSED": {
+      "en": "res://assets/audio/voice/en/pet_missed.wav",
+      "uk": "res://assets/audio/voice/uk/pet_missed.wav"
+    },
+    "PET_TICKLE": {
+      "en": "res://assets/audio/voice/en/pet_tickle.wav",
+      "uk": "res://assets/audio/voice/uk/pet_tickle.wav"
+    },
+    "PET_LOVE": {
+      "en": "res://assets/audio/voice/en/pet_love.wav",
+      "uk": "res://assets/audio/voice/uk/pet_love.wav"
+    },
+    "PET_FEED_HINT": {
+      "en": "res://assets/audio/voice/en/pet_feed_hint.wav",
+      "uk": "res://assets/audio/voice/uk/pet_feed_hint.wav"
+    },
+    "PET_YUM": {
+      "en": "res://assets/audio/voice/en/pet_yum.wav",
+      "uk": "res://assets/audio/voice/uk/pet_yum.wav"
+    },
+    "PET_FAVORITE": {
+      "en": "res://assets/audio/voice/en/pet_favorite.wav",
+      "uk": "res://assets/audio/voice/uk/pet_favorite.wav"
+    },
+    "PET_FULL": {
+      "en": "res://assets/audio/voice/en/pet_full.wav",
+      "uk": "res://assets/audio/voice/uk/pet_full.wav"
+    },
+    "PET_WASH_SOAP": {
+      "en": "res://assets/audio/voice/en/pet_wash_soap.wav",
+      "uk": "res://assets/audio/voice/uk/pet_wash_soap.wav"
+    },
+    "PET_WASH_RINSE": {
+      "en": "res://assets/audio/voice/en/pet_wash_rinse.wav",
+      "uk": "res://assets/audio/voice/uk/pet_wash_rinse.wav"
+    },
+    "PET_WASH_DONE": {
+      "en": "res://assets/audio/voice/en/pet_wash_done.wav",
+      "uk": "res://assets/audio/voice/uk/pet_wash_done.wav"
+    },
+    "PET_BALL_HINT": {
+      "en": "res://assets/audio/voice/en/pet_ball_hint.wav",
+      "uk": "res://assets/audio/voice/uk/pet_ball_hint.wav"
+    },
+    "PET_CATCH": {
+      "en": "res://assets/audio/voice/en/pet_catch.wav",
+      "uk": "res://assets/audio/voice/uk/pet_catch.wav"
+    },
+    "PET_DRESS_HINT": {
+      "en": "res://assets/audio/voice/en/pet_dress_hint.wav",
+      "uk": "res://assets/audio/voice/uk/pet_dress_hint.wav"
+    },
+    "PET_DRESS_NICE": {
+      "en": "res://assets/audio/voice/en/pet_dress_nice.wav",
+      "uk": "res://assets/audio/voice/uk/pet_dress_nice.wav"
+    },
+    "PET_SLEEP": {
+      "en": "res://assets/audio/voice/en/pet_sleep.wav",
+      "uk": "res://assets/audio/voice/uk/pet_sleep.wav"
+    },
+    "PET_WAKE": {
+      "en": "res://assets/audio/voice/en/pet_wake.wav",
+      "uk": "res://assets/audio/voice/uk/pet_wake.wav"
     }
   },
   "study_locales": {

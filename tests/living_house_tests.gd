@@ -87,7 +87,11 @@ func run() -> void:
 	game.set_overlay_paused(false);await get_tree().create_timer(.5).timeout;expect(game.state==game.State.TRACE,"Closing the overlay resumes the zoom")
 	var first: Vector2=game.trace.current_point();touch(global_point(game,first),true);drag(global_point(game,first.lerp(game.trace.points[1],.4)))
 	var fraction: float=game.trace.fraction;game.set_overlay_paused(true);drag(global_point(game,game.trace.points[1]));expect(game.trace.fraction==fraction and game.board.pointer_owner==-2,"Pausing releases a held finger without losing accepted ink")
-	game.set_overlay_paused(false);touch(global_point(game,first),false);trace_line(game);await frames();expect(game.state==game.State.REVEAL,"Tracing resumes from the saved green point after interruption")
+	game.set_overlay_paused(false);touch(global_point(game,first),false);trace_line(game);await frames()
+	# Advanced adds a detail stroke after the outline; finish it too.
+	for extra: int in range(3):
+		if game.state==game.State.TRACE:trace_line(game);await frames()
+	expect(game.state==game.State.REVEAL,"Tracing resumes from the saved green point after interruption")
 	game.restart();game.zoom_part();await get_tree().create_timer(.5).timeout;await frames()
 	var start: Vector2=game.trace.current_point();touch(global_point(game,start),true);drag(global_point(game,start.lerp(game.trace.points[1],.4)));touch(global_point(game,start),false)
 	var saved_fraction: float=game.trace.fraction;game.handle_back();await frames();app.current_view.find_child("HouseStory",true,false).pressed.emit();await frames();game=app.current_view;game.focus_paused=false
