@@ -49,7 +49,7 @@ static func pop(node: Control) -> void:
 # A row of stars that fill as rounds are won.
 # Round progress as a little garden: every right answer makes a seed bloom into a flower, and the
 # last one opens a gift. It reads as a story ("my garden grows") instead of a row of grey stars.
-const SEED := "res://assets/objects/world/seed.svg"
+const SEED := "res://assets/ui/pet/sprout.svg"
 const BLOOMS := ["res://assets/objects/world/flower.svg", "res://assets/objects/coloring/flower.svg", "res://assets/illustrations/stories/flowers.svg"]
 const GOAL := "res://assets/illustrations/stories/gift.svg"
 
@@ -72,7 +72,7 @@ static func star_row(count: int) -> HBoxContainer:
 static func _show_slot(slot: TextureRect, on: bool) -> void:
 	slot.set_meta("on", on)
 	slot.texture = UiKit.trimmed(str(slot.get_meta("bloom")) if on else SEED)
-	slot.modulate = Color.WHITE if on else Color(1, 1, 1, 0.55)
+	slot.modulate = Color.WHITE if on else Color(1, 1, 1, 0.7)
 
 static func fill_stars(row: HBoxContainer, won: int) -> void:
 	for index: int in range(row.get_child_count()):

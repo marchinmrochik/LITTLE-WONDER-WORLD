@@ -1,6 +1,6 @@
 # Version history
 
-## Unreleased
+## 0.33.0
 
 - Today's path has six stops (learn, think, practise again, create, learn, think); four with a 15-minute limit. A path already started today grows to six.
 - Round progress is a little garden: each right answer makes a seed bloom, and the last one opens a gift.

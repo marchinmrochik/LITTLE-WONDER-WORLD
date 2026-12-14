@@ -1,4 +1,5 @@
-"""Original flat artwork for the pet corner: tool icons and things to wear.
+"""Original flat artwork for the pet corner (tool icons and things to wear) and the sprout
+of the round-progress garden.
 
 Writes assets/ui/pet/*.svg in the project's soft style (rounded shapes, warm outlines).
 Run again after editing; Godot imports the files as DPITexture (see tools/texture_sharpness.py).
@@ -51,6 +52,12 @@ ART = {
  <path d="M118 34C58 26 34 96 74 132c30 26 80 18 98-20C122 134 82 84 118 34Z" fill="#9f93cf" {W}/>
  <path d="M146 40l6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2Z" fill="#f6cd5a" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>
  <circle cx="160" cy="104" r="6" fill="#f6cd5a"/><circle cx="44" cy="52" r="5" fill="#f6cd5a"/>''',
+    # Round progress: an empty place in the little garden (it blooms into a flower)
+    'sprout': f'''
+ <ellipse cx="100" cy="164" rx="58" ry="16" fill="#c9a77c" {W}/>
+ <path d="M100 160V104" fill="none" stroke="#5f9e5a" stroke-width="9" stroke-linecap="round"/>
+ <path d="M100 118Q66 116 54 84Q90 80 100 112Z" fill="#8cc47a" {W}/>
+ <path d="M100 108Q128 98 140 66Q106 64 100 100Z" fill="#a6d48f" {W}/>''',
     # Things in the hand
     'sponge': f'''
  <rect x="30" y="58" width="140" height="92" rx="26" fill="#f6d461" {W}/>

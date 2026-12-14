@@ -1,6 +1,6 @@
 # Little Wonder World
 
-**Offline learning through play for ages 3–5** · **v0.32.0** · **English and Ukrainian**
+**Offline learning through play for ages 3–5** · **v0.33.0** · **English and Ukrainian**
 
 Choose an animal companion and explore a meadow full of short games, drawing activities and music. Spoken instructions and vocabulary are available offline.
 
