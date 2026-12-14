@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Games get one header line instead of two: Back, the friend and the grown-ups button sit in the game's own title row, so the play area is taller.
+- Less reading for the child: a shorter greeting and a larger friend on home, no sticker counters on the games map (grown-ups still see them), and the helping hand appears after four seconds on a new screen.
+- Today's path shows one swap button, on the next stone only; the next stone glows and gently pulses, and the friend waits on the path below it.
+- Buttons stand out from the background with a soft shadow and spring back when pressed; the grown-ups button is quieter; the sun behind the header is softer.
+- Animal cards keep their picture-card shape on harder levels instead of stretching into tall strips.
+
 - Today's path: home opens with a short daily path of four stops (learn, think, practise again, create; three with a 15-minute limit). The "again" stop is the game that went hardest lately. A stop can be swapped, finished games tick off automatically, and the walked path opens a surprise picture that stays in the garden on the friends' meadow. All games remain one tap away in the catalog.
 - Levels grow with the child: each skill (words, letters, numbers, logic, memory, creative) has its own level from Easy to Expert. Two strong sessions on different days move it up with a little celebration; two hard ones move it down. Grown-ups can keep the level fixed instead.
 - A new Expert level in every game that has levels: more pictures and choices, numbers to 20, longer patterns and stories with a card that does not belong, six pairs, faster cups and more.

@@ -2,6 +2,9 @@ class_name IdleGuide
 extends Control
 
 const WAIT_SECONDS := 10.0
+# On a screen just opened the hand shows sooner, so a child who does not read sees what to do.
+const FIRST_WAIT_SECONDS := 4.0
+var fresh := true
 var app: Control
 var idle := 0.0
 var age := 0.0
@@ -15,6 +18,9 @@ func _ready() -> void:
 	z_index = 100
 	finger = preload("res://assets/ui/finger.svg")
 
+func new_screen() -> void:
+	fresh = true
+
 func reset() -> void:
 	idle = 0
 	age = 0
@@ -23,10 +29,10 @@ func reset() -> void:
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
-		if event.pressed and not event.canceled: contacts[event.index] = true
+		if event.pressed and not event.canceled: contacts[event.index] = true; fresh = false
 		else: contacts.erase(event.index)
 	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.device != InputEvent.DEVICE_ID_EMULATION:
-		if event.pressed: contacts[-1] = true
+		if event.pressed: contacts[-1] = true; fresh = false
 		else: contacts.erase(-1)
 	if event is InputEventMouseMotion and event.relative.length() < 1:
 		return
@@ -48,8 +54,9 @@ func _process(delta: float) -> void:
 		queue_redraw()
 		return
 	idle += delta
-	if idle >= WAIT_SECONDS:
+	if idle >= (FIRST_WAIT_SECONDS if fresh else WAIT_SECONDS):
 		action = next_action()
+		fresh = false
 		if not action.is_empty() and is_instance_valid(app.current_view) and app.current_view.has_method("on_idle_hint_shown"):
 			app.current_view.on_idle_hint_shown()
 		idle = 0

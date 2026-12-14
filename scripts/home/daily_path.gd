@@ -1,7 +1,8 @@
 extends Control
 # Today's path: three or four stops along a winding path. A stop opens its game; a finished game
 # ticks the stop and brings the child back here. When every stop is done, a surprise opens and
-# stays on the friends' meadow. A stop can be swapped once for another game of the same kind.
+# stays on the friends' meadow. Only the next stop can be swapped (once) for another game of the
+# same kind, so there is one small extra button on the screen, not one under every stone.
 
 const STOP_SIDE := 170.0
 
@@ -48,6 +49,7 @@ func build() -> void:
 	stops_box.clear()
 	cards.clear()
 	var stops: Array = plan().stops
+	var next := next_stop()
 	for index: int in range(stops.size()):
 		var stop: Dictionary = stops[index]
 		var box := UiKit.column(6)
@@ -55,7 +57,9 @@ func build() -> void:
 		box.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		stage.add_child(box)
 		var card := PictureCard.make(DailyPlan.ART.get(stop.route, "res://assets/ui/star.svg"), STOP_SIDE, "StopCard_%d" % index,
-			Color("e7f4dc") if stop.done else Color("fffdf7"))
+			Color("e7f4dc") if stop.done else Color("fff1c9") if index == next else Color("fffdf7"))
+		if index != next and not stop.done:
+			card.modulate = Color(1, 1, 1, 0.82)
 		card.pressed.connect(open_stop.bind(index))
 		box.add_child(card)
 		if stop.done:
@@ -67,11 +71,12 @@ func build() -> void:
 			card.add_child(tick)
 			tick.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
 			tick.position += Vector2(-60, -6)
-		elif not swapped.has(index):
+		elif index == next and not swapped.has(index):
 			var swap := UiKit.compact_tool_button("DAILY_SWAP", swap_stop.bind(index), "replay")
 			swap.name = "Swap_%d" % index
-			swap.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-			box.add_child(swap)
+			swap.custom_minimum_size = Vector2(64, 64)
+			card.add_child(swap)
+			swap.position = Vector2(STOP_SIDE - 44, -20)
 		stops_box.append(box)
 		cards.append(card)
 	fox = TextureRect.new()
@@ -108,12 +113,28 @@ func layout() -> void:
 		surprise.position = Vector2(110.0 + span - STOP_SIDE * 0.5, stage.size.y * (0.38 if count % 2 == 0 else 0.62) - STOP_SIDE * 0.5)
 	var next := next_stop()
 	if is_instance_valid(fox):
-		var anchor: Vector2 = (stops_box[next].position if next >= 0 else surprise.position) + Vector2(STOP_SIDE - 40, -60)
+		# The friend waits on the path just below the next stone (or the surprise).
+		var anchor: Vector2 = (stops_box[next].position if next >= 0 else surprise.position) + Vector2(STOP_SIDE * 0.5 - 48, STOP_SIDE + 2)
 		fox.position = anchor
+	_pulse(next)
 	if is_instance_valid(reward_view):
 		reward_view.position = Vector2(stage.size.x * 0.5 - 200, 10)
 		reward_view.size = Vector2(400, stage.size.y - 20)
 	stage.queue_redraw()
+
+var pulse: Tween
+
+# The next stone gently grows and shrinks so the child knows where to tap.
+func _pulse(next: int) -> void:
+	if pulse != null:
+		pulse.kill()
+	var target: Control = cards[next] if next >= 0 and next < cards.size() else surprise if is_instance_valid(surprise) and surprise.visible else null
+	if target == null or SettingsManager.values.reduced_motion:
+		return
+	target.pivot_offset = Vector2.ONE * STOP_SIDE * 0.5
+	pulse = create_tween().set_loops()
+	pulse.tween_property(target, "scale", Vector2.ONE * 1.07, 0.7).set_trans(Tween.TRANS_SINE)
+	pulse.tween_property(target, "scale", Vector2.ONE, 0.7).set_trans(Tween.TRANS_SINE)
 
 func centers() -> PackedVector2Array:
 	var points := PackedVector2Array()

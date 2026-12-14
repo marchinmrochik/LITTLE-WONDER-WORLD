@@ -89,14 +89,24 @@ static func button(key: String, action: Callable, color: Color = Color("fffdf7")
 	var result := ChildButton.new()
 	result.text = LocalizationManager.text(key)
 	result.custom_minimum_size = Vector2(0, CHILD_BUTTON_HEIGHT)
-	result.add_theme_stylebox_override("normal", panel(color, 22, 18))
-	result.add_theme_stylebox_override("hover", panel(color.lightened(0.07), 22, 18))
+	result.add_theme_stylebox_override("normal", raised(color))
+	result.add_theme_stylebox_override("hover", raised(color.lightened(0.07)))
 	result.add_theme_stylebox_override("pressed", panel(color.darkened(0.07), 22, 18))
 	if not icon.is_empty():
 		result.icon = load("res://assets/ui/" + icon + ".svg") as Texture2D
 		result.expand_icon = false
 	result.pressed.connect(action)
 	return result
+
+# Things to tap stand out from the pale background: a soft shadow under them, pressed flat.
+static func raised(color: Color, radius: int = 22, padding: int = 18) -> StyleBoxFlat:
+	var box := panel(color, radius, padding)
+	box.shadow_color = Color(0.2, 0.32, 0.27, 0.2)
+	box.shadow_size = 4
+	box.shadow_offset = Vector2(0, 3)
+	box.border_width_bottom = 2
+	box.border_color = color.darkened(0.12)
+	return box
 
 static func column(separation: int = 18) -> VBoxContainer:
 	var result := VBoxContainer.new()

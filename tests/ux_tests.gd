@@ -44,7 +44,9 @@ func _run() -> void:
 				elif v.get("focus_paused") != null: v.focus_paused=false
 				var guide: IdleGuide=app.idle_guide
 				guide.reset()
-				guide._process(9.9)
+				guide.new_screen()
+				# On a screen just opened the hand comes after four seconds, later ones after ten.
+				guide._process(3.9)
 				expect(guide.action.is_empty(),"No early guide: "+route)
 				guide._process(0.2)
 				expect(not guide.action.is_empty(),"One concrete idle action: "+route+":"+difficulty)

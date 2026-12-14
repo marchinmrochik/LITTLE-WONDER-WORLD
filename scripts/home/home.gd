@@ -21,14 +21,12 @@ func _ready() -> void:
 	left.custom_minimum_size.x = 500
 	left.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	content.add_child(left)
-	# With several children the "who is playing" chips take the place of the short hint line.
+	# A short greeting: the friend and the two big buttons do the talking.
 	var several := Profiles.count() > 1
-	var title := UiKit.label("WELCOME", 50 if several else 57)
+	var title := UiKit.label("WELCOME", 44)
 	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	left.add_child(title)
-	if not several:
-		left.add_child(UiKit.paragraph("WELCOME_HINT", 25))
-	else:
+	if several:
 		var who := UiKit.row(10)
 		who.name = "WhoPlays"
 		left.add_child(who)
@@ -66,7 +64,7 @@ func _ready() -> void:
 	bubble.add_child(greeting)
 	var portrait_button := Button.new()
 	portrait_button.name = "FoxieButton"
-	portrait_button.custom_minimum_size = Vector2(360, 300)
+	portrait_button.custom_minimum_size = Vector2(420, 350)
 	portrait_button.flat = true
 	portrait_button.tooltip_text = LocalizationManager.text("SAY_HELLO")
 	var portrait_row := UiKit.row(8);right.add_child(portrait_row)

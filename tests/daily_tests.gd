@@ -117,14 +117,15 @@ func check_path() -> void:
 		expect(view.find_child("StopCard_%d" % index, true, false) != null, "Stop %d is on the path" % index)
 	var surprise: Control = view.find_child("Surprise", true, false)
 	expect(surprise != null and not surprise.visible, "The surprise waits until the path is walked")
-	# Swap the second stop for another game of the same kind.
-	var before: String = stops[1].route
+	# Only the next stone can be swapped, for another game of the same kind, once.
+	expect(view.find_child("Swap_0", true, false) != null and view.find_child("Swap_1", true, false) == null, "Only the next stone has a swap button")
+	var before: String = stops[0].route
 	spoken.clear()
-	await press(view.find_child("Swap_1", true, false))
+	await press(view.find_child("Swap_0", true, false))
 	view = app.current_view
-	var after: String = DailyPlan.current().stops[1].route
-	expect(after != before and after in DailyPlan.THINK and heard("DAILY_SWAP"), "A stop can be swapped for another thinking game")
-	expect(view.find_child("Swap_1", true, false) == null, "Each stop is swapped at most once")
+	var after: String = DailyPlan.current().stops[0].route
+	expect(after != before and after in DailyPlan.LEARN and heard("DAILY_SWAP"), "The next stone can be swapped for another learning game")
+	expect(view.find_child("Swap_0", true, false) == null, "Each stop is swapped at most once")
 	# Open the first stop, finish its game, come back to the path.
 	var first: String = DailyPlan.current().stops[0].route
 	await press(view.find_child("StopCard_0", true, false))

@@ -4,6 +4,10 @@ var safe := MarginContainer.new()
 var column := UiKit.column(8)
 var header := UiKit.row()
 var slot := Control.new()
+# In games the Back button, the friend and the grown-ups button float over the game's own title
+# row, so a game gets one header line instead of two.
+var float_layer := Control.new()
+var header_floating := false
 var current_view: Control
 var modal: Control
 var transition: Tween
@@ -36,6 +40,9 @@ func _ready() -> void:
 	column.add_child(header)
 	slot.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	column.add_child(slot)
+	float_layer.name = "HeaderLayer"
+	float_layer.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	safe.add_child(float_layer)
 	get_viewport().size_changed.connect(_safe_layout)
 	GameManager.route_changed.connect(_show_route)
 	LocalizationManager.locale_changed.connect(func() -> void: call_deferred("_refresh_locale"))
@@ -75,6 +82,8 @@ func _show_route(route: String) -> void:
 	_safe_layout()
 	var compact := _compact_route(route)
 	idle_guide.reset()
+	idle_guide.new_screen()
+	_dock_header()
 	close_modal()
 	if transition != null:
 		transition.kill()
@@ -115,6 +124,8 @@ func _show_route(route: String) -> void:
 				hold_button.text = ""
 				hold_button.accessibility_name = LocalizationManager.text("PARENT_SETTINGS_BUTTON")
 				hold_button.custom_minimum_size = Vector2(48, 48)
+				# A quiet grown-ups button: visible, but not something that calls a child to tap it.
+				hold_button.modulate = Color(1, 1, 1, 0.6)
 				for style: String in ["normal", "hover", "pressed"]:
 					hold_button.add_theme_stylebox_override(style, UiKit.panel(UiKit.CREAM, 17, 7))
 			hold_button.hold_completed.connect(open_parent_gate)
@@ -125,10 +136,62 @@ func _show_route(route: String) -> void:
 	current_view.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	if current_view.has_signal("reset_requested"):
 		current_view.connect("reset_requested", confirm_reset)
+	if compact and header.visible:
+		_float_header.call_deferred(current_view)
 	if not SettingsManager.values.reduced_motion:
 		current_view.modulate.a = 0
 		transition = create_tween()
 		transition.tween_property(current_view, "modulate:a", 1.0, 0.18)
+
+# Puts the app header back above the screen (before a new screen is built).
+func _dock_header() -> void:
+	if header_floating:
+		float_layer.remove_child(header)
+		column.add_child(header)
+		column.move_child(header, 0)
+	header_floating = false
+	header.mouse_filter = Control.MOUSE_FILTER_PASS
+	header.offset_top = 0
+
+# Lays the header over the game's title row when that row starts the screen; the row gets room
+# on both sides for Back, the friend and the grown-ups button.
+func _float_header(view: Control) -> void:
+	await get_tree().process_frame
+	if view != current_view or not is_instance_valid(view) or header_floating:
+		return
+	var title := view.find_child("ScreenTitle", true, false) as Control
+	var row := title.get_parent() as HBoxContainer if title != null else null
+	if row == null or row.get_global_rect().position.y - view.get_global_rect().position.y > 30:
+		return
+	var back := header.find_child("BackButton", false, false) as Control
+	if back == null:
+		return
+	# The translation caption already fills the middle of the header and lets touches through,
+	# so Back and the friend stay on the left and the grown-ups button on the right.
+	column.remove_child(header)
+	float_layer.add_child(header)
+	header.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
+	header.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	header_floating = true
+	var separation := row.get_theme_constant("separation")
+	var left := Control.new()
+	left.name = "HeaderRoomLeft"
+	left.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	row.add_child(left)
+	row.move_child(left, 0)
+	var right := Control.new()
+	right.name = "HeaderRoomRight"
+	right.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	row.add_child(right)
+	await get_tree().process_frame
+	if not is_instance_valid(row) or not is_instance_valid(back):
+		return
+	left.custom_minimum_size.x = back.size.x + 64 + header.get_theme_constant("separation") * 2 - separation + 4
+	var corner := hold_button.size.x if is_instance_valid(hold_button) else 0.0
+	right.custom_minimum_size.x = corner + header.get_theme_constant("separation") - separation + 4
+	await get_tree().process_frame
+	if is_instance_valid(row):
+		header.offset_top = maxf(0.0, (row.size.y - header.size.y) * 0.5)
 
 # The travelling companion cheers for right answers and encourages after a miss.
 func _guide_reacts(id: String) -> void:

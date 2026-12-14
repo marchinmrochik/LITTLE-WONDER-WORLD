@@ -50,7 +50,7 @@ var entries: Array = BASE_ENTRIES.duplicate()
 var all_entries: Array = []
 var filter := "all"
 var clearing_buttons: Dictionary = {}
-# Five clearings of the activity map; each shows how many of its stickers are collected.
+# The clearings of the activity map (sticker counts are shown to grown-ups, not here).
 const CLEARINGS := [
 	{"id": "all", "title": "MAP_ALL", "art": "res://assets/ui/star.svg"},
 	{"id": "english", "title": "MAP_WORDS", "art": "res://assets/objects/animals/cat.svg"},
@@ -95,8 +95,6 @@ func _ready() -> void:
 		chip.add_theme_constant_override("icon_max_width", 40)
 		chip.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		chip.add_theme_font_size_override("font_size", 19)
-		var tally := StickerBook.count_in(clearing.id)
-		chip.text = "%s  %d/%d" % [LocalizationManager.text(clearing.title), tally.x, tally.y]
 		clearing_buttons[clearing.id] = chip
 		map.add_child(chip)
 	scroll.name = "ActivitiesScroll"
@@ -120,6 +118,8 @@ func _ready() -> void:
 	top.add_child(stickers)
 	var preview := UiKit.button("WONDER_PREVIEW", func() -> void: GameManager.navigate("wonder_preview"), UiKit.CREAM)
 	preview.name = "WonderPreviewButton"
+	preview.icon = UiKit.trimmed("res://assets/ui/rainbow.svg")
+	preview.add_theme_constant_override("icon_max_width", 40)
 	top.add_child(preview)
 	# The child comes back to the clearing they were looking at.
 	if GameManager.activities_filter != "all" and clearing_buttons.has(GameManager.activities_filter):

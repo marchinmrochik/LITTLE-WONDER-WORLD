@@ -259,8 +259,9 @@ func _show_complete() -> void:
 func _animal_card(entry: Dictionary, action: Callable, width: int) -> ChildButton:
 	var card := UiKit.button("", action, UiKit.CREAM)
 	card.name = "Animal_" + entry.id
-	card.custom_minimum_size = Vector2(width, 280)
-	card.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	# Cards keep a picture-card shape instead of stretching into tall strips.
+	card.custom_minimum_size = Vector2(width, 300 if width > 172 else 270)
+	card.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	var items := UiKit.column(8)
 	items.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	card.add_child(items)
